@@ -16,12 +16,12 @@
    "t2": 4392.0708,
    "be_moved": false,
    "t1_hit": false,
-   "highest": 3800.0,
+   "highest": 3828.56,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1796842800,
-   "last_price": 3756.35,
-   "atr": 22.200026028766008,
+   "last_bar_t": 1796889600,
+   "last_price": 3739.51,
+   "atr": 22.625775127534144,
    "confidence_at_entry": 81.3
   }
  },
@@ -819,8 +819,12 @@
   {
    "t": 1796848619,
    "equity": 9686.3
+  },
+  {
+   "t": 1796894657,
+   "equity": 9679.77
   }
  ],
  "created_at": 1792358441,
- "last_run": 1796848619
+ "last_run": 1796894657
 }
