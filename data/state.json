@@ -1,39 +1,6 @@
 {
- "cash": 8929.766808243552,
- "positions": {
-  "PAXG": {
-   "ticker": "PAXG",
-   "narrative": "Other",
-   "opened_at": 1796428110,
-   "entry": 3754.9612099999995,
-   "qty": 0.19363348692695206,
-   "initial_qty": 0.38726697385390413,
-   "entry_fee": 8.725034788412964,
-   "stop": 3754.9612099999995,
-   "initial_stop": 3590.9948,
-   "r": 163.96640999999954,
-   "t1": 4071.6404,
-   "t2": 4392.0708,
-   "be_moved": false,
-   "t1_hit": false,
-   "highest": 3828.56,
-   "realized_pnl": -33.267540231121174,
-   "exits": [
-    {
-     "t": 1796959005,
-     "qty": 0.19363348692695206,
-     "price": 3627.44892,
-     "reason": "REDUCE signal (half)",
-     "pnl": -33.27
-    }
-   ],
-   "last_bar_t": 1796954400,
-   "last_price": 3631.08,
-   "atr": 21.42117531633906,
-   "confidence_at_entry": 81.3,
-   "reduced": true
-  }
- },
+ "cash": 9628.019161083683,
+ "positions": {},
  "closed": [
   {
    "ticker": "ENA",
@@ -93,6 +60,18 @@
    "pnl_usd": -85.28,
    "pnl_pct": -10.54,
    "r_multiple": -0.87,
+   "exit_reason": "Stop loss"
+  },
+  {
+   "ticker": "PAXG",
+   "narrative": "Other",
+   "opened_at": 1796428110,
+   "closed_at": 1797021739,
+   "entry": 3754.9612099999995,
+   "initial_qty": 0.38726697385390413,
+   "pnl_usd": -66.46,
+   "pnl_pct": -4.57,
+   "r_multiple": -1.05,
    "exit_reason": "Stop loss"
   }
  ],
@@ -836,8 +815,12 @@
   {
    "t": 1796959005,
    "equity": 9632.87
+  },
+  {
+   "t": 1797021739,
+   "equity": 9628.02
   }
  ],
  "created_at": 1792358441,
- "last_run": 1796959005
+ "last_run": 1797021739
 }
