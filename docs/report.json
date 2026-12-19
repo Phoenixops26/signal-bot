@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T14:00:55Z",
+ "generated_at": "2026-12-19T18:15:39Z",
  "mode": "paper",
  "data_source": "Coinbase Exchange public market data",
  "disclaimer": "Paper trading only. Signals are mechanical outputs of a scoring model, not financial advice. No real orders are placed.",
@@ -8,40 +8,40 @@
   "universe_size": 99,
   "benchmarks": {
    "BTC": {
-    "price": 47272.4,
-    "change_24h_pct": 5.74,
-    "change_7d_pct": -1.52
+    "price": 46691.0,
+    "change_24h_pct": 2.36,
+    "change_7d_pct": -2.47
    },
    "ETH": {
-    "price": 1563.62,
-    "change_24h_pct": 7.08,
-    "change_7d_pct": 6.28
+    "price": 1536.03,
+    "change_24h_pct": 2.76,
+    "change_7d_pct": 5.0
    },
    "SOL": {
-    "price": 60.27,
-    "change_24h_pct": 8.56,
-    "change_7d_pct": 3.97
+    "price": 60.17,
+    "change_24h_pct": 5.9,
+    "change_7d_pct": 3.96
    }
   },
-  "breadth_pct_in_uptrend": 52.5
+  "breadth_pct_in_uptrend": 54.5
  },
  "narratives": [
   {
    "narrative": "Artificial Intelligence",
-   "score": 73.5,
+   "score": 73.4,
    "members": [
     "FET",
     "TAO",
     "VIRTUAL"
    ],
-   "momentum": 70.4,
+   "momentum": 71.8,
    "breadth": 66.7,
-   "volume": 84.6,
-   "avg_7d_return_pct": 17.16
+   "volume": 82.2,
+   "avg_7d_return_pct": 16.81
   },
   {
    "narrative": "DeFi",
-   "score": 65.7,
+   "score": 64.7,
    "members": [
     "AAVE",
     "AERO",
@@ -54,14 +54,14 @@
     "UNI",
     "YFI"
    ],
-   "momentum": 61.1,
+   "momentum": 60.9,
    "breadth": 70.0,
-   "volume": 67.6,
-   "avg_7d_return_pct": 13.16
+   "volume": 64.3,
+   "avg_7d_return_pct": 12.95
   },
   {
    "narrative": "Meme",
-   "score": 63.6,
+   "score": 62.6,
    "members": [
     "BONK",
     "DOGE",
@@ -73,24 +73,24 @@
     "TRUMP",
     "WIF"
    ],
-   "momentum": 54.3,
+   "momentum": 53.7,
    "breadth": 77.8,
-   "volume": 62.0,
-   "avg_7d_return_pct": 9.64
+   "volume": 59.4,
+   "avg_7d_return_pct": 8.69
   },
   {
    "narrative": "Layer 2",
-   "score": 57.7,
+   "score": 55.3,
    "members": [
     "ARB",
     "OP",
     "POL",
     "STRK"
    ],
-   "momentum": 53.8,
+   "momentum": 49.2,
    "breadth": 50.0,
-   "volume": 70.4,
-   "avg_7d_return_pct": 10.21
+   "volume": 68.7,
+   "avg_7d_return_pct": 7.86
   },
   {
    "narrative": "Other",
@@ -113,8 +113,7 @@
     "FLR",
     "ICNT",
     "IRYS",
-    "JASMY",
-    "KAT",
+    "L3",
     "LIGHTER",
     "MAMO",
     "MANTLE",
@@ -124,12 +123,14 @@
     "PAXG",
     "PNUT",
     "PONS",
+    "PRO",
     "PROS",
     "PUMP",
     "PYTH",
     "RITUAL",
     "SKR",
     "SPK",
+    "STX",
     "TRUST",
     "USELESS",
     "VTHO",
@@ -140,14 +141,14 @@
     "ZEC",
     "ZRO"
    ],
-   "momentum": 51.2,
-   "breadth": 51.2,
-   "volume": 55.6,
-   "avg_7d_return_pct": 10.06
+   "momentum": 52.0,
+   "breadth": 54.5,
+   "volume": 55.9,
+   "avg_7d_return_pct": 9.28
   },
   {
    "narrative": "Layer 1",
-   "score": 46.6,
+   "score": 45.0,
    "members": [
     "ADA",
     "ALGO",
@@ -172,197 +173,199 @@
     "XLM",
     "XRP"
    ],
-   "momentum": 41.8,
+   "momentum": 40.7,
    "breadth": 45.5,
-   "volume": 54.1,
-   "avg_7d_return_pct": 4.94
+   "volume": 50.3,
+   "avg_7d_return_pct": 4.48
   },
   {
    "narrative": "Real World Assets",
-   "score": 41.7,
+   "score": 39.4,
    "members": [
     "LINK",
     "ONDO",
-    "PLUME",
     "SYRUP"
    ],
-   "momentum": 39.5,
-   "breadth": 25.0,
-   "volume": 61.4,
-   "avg_7d_return_pct": 4.69
+   "momentum": 37.4,
+   "breadth": 33.3,
+   "volume": 48.0,
+   "avg_7d_return_pct": 3.85
   },
   {
    "narrative": "DePIN",
-   "score": 39.7,
+   "score": 38.5,
    "members": [
     "AKT",
     "FIL",
     "HNT",
     "RENDER"
    ],
-   "momentum": 36.7,
+   "momentum": 37.2,
    "breadth": 25.0,
-   "volume": 58.2,
-   "avg_7d_return_pct": 5.0
+   "volume": 53.7,
+   "avg_7d_return_pct": 4.92
   }
  ],
  "signals_summary": {
   "STRONG BUY": 0,
-  "BUY": 4,
-  "HOLD": 75,
-  "REDUCE": 16,
+  "BUY": 2,
+  "HOLD": 76,
+  "REDUCE": 17,
   "SELL": 4
  },
  "signals_by_type": {
   "STRONG BUY": [],
   "BUY": [
-   "VVV",
    "TAO",
-   "UNI",
-   "LINK"
+   "UNI"
   ],
   "HOLD": [
+   "BIRB",
+   "MAMO",
    "VIRTUAL",
    "MORPHO",
-   "BIRB",
-   "USELESS",
-   "MAMO",
-   "STRK",
-   "WLD",
-   "ARB",
    "ARX",
+   "BONK",
+   "VVV",
+   "PRO",
+   "STRK",
    "TRUST",
+   "WLD",
+   "ENA",
+   "L3",
+   "VET",
+   "USELESS",
    "AERO",
    "PUMP",
-   "BONK",
-   "PEPE",
-   "APT",
-   "ENA",
-   "LIGHTER",
-   "MON",
-   "SKY",
-   "ALLO",
-   "VET",
    "ICNT",
+   "SKY",
+   "LIGHTER",
+   "PEPE",
+   "ALLO",
+   "APT",
+   "YFI",
+   "ETC",
+   "MON",
+   "DOGE",
    "FARTCOIN",
-   "SPX",
+   "LINK",
    "IRYS",
    "FIL",
-   "DOGE",
-   "YFI",
-   "ALGO",
-   "ETC",
-   "SKR",
-   "AAVE",
    "ADA",
-   "SPK",
-   "WIF",
-   "BNKR",
-   "PYTH",
-   "SUI",
    "LTC",
-   "PONS",
-   "HYPE",
+   "SKR",
+   "ARB",
+   "SPX",
+   "PENGU",
+   "PYTH",
+   "WIF",
    "ZRO",
+   "WLFI",
+   "SPK",
+   "ASTER",
+   "BNKR",
    "DRV",
    "DOT",
-   "PENGU",
    "AVAX",
-   "CRV",
-   "DATA",
-   "JASMY",
-   "OP",
-   "SEI",
-   "JTO",
+   "AAVE",
    "VTHO",
+   "SHIB",
+   "FIGHT",
    "TRUMP",
+   "CRV",
+   "OP",
+   "HYPE",
+   "DATA",
+   "ALGO",
+   "SUI",
+   "SEI",
+   "NMR",
+   "ONDO",
+   "XRP",
+   "HBAR",
+   "JTO",
+   "ATOM",
    "INJ",
    "BCH",
-   "NMR",
-   "SHIB",
-   "TIA",
-   "ONDO",
-   "QNT",
-   "HBAR",
-   "WLFI",
-   "TON",
-   "FET",
-   "XRP",
-   "ASTER",
    "BNB",
-   "ICP",
-   "PLUME",
-   "SYRUP",
-   "ATOM",
-   "XLM",
+   "STX",
+   "HNT",
+   "TIA",
+   "FET",
+   "TON",
+   "RENDER",
    "DASH",
-   "RENDER"
+   "ICP"
   ],
   "REDUCE": [
-   "XPL",
-   "AKT",
-   "FIGHT",
-   "BILL",
-   "FLR",
-   "MANTLE",
    "POL",
-   "HNT",
-   "KAT",
    "ALEO",
-   "CRO",
-   "NEAR",
-   "ZEC",
+   "FLR",
+   "XPL",
+   "BILL",
+   "QNT",
+   "PONS",
+   "XLM",
+   "MANTLE",
+   "COMP",
    "O",
-   "PAXG",
-   "COMP"
+   "AKT",
+   "SYRUP",
+   "CRO",
+   "ZEC",
+   "NEAR",
+   "CAP"
   ],
   "SELL": [
-   "RITUAL",
    "PROS",
-   "CAP",
+   "PAXG",
+   "RITUAL",
    "PNUT"
   ]
  },
  "opportunities": [
   {
    "rank": 1,
-   "ticker": "VVV",
+   "ticker": "BIRB",
    "narrative": "Other",
-   "signal": "BUY",
-   "confidence": 76.4,
-   "entry": 28.3584,
-   "stop_loss": 27.0516,
-   "target_1": 29.87,
-   "target_2": 33.5858,
-   "risk_reward": 2.58,
-   "stop_distance_pct": 4.61,
+   "signal": "HOLD",
+   "confidence": 76.6,
+   "entry": 0.08573,
+   "stop_loss": 0.0754424,
+   "target_1": 0.106305,
+   "target_2": 0.12688,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 12.0,
    "scores": {
     "trend": 100.0,
-    "relative_strength": 88.8,
+    "relative_strength": 98.0,
     "narrative": 50.0,
-    "volume_expansion": 62.8,
-    "risk_profile": 47.7,
-    "composite": 76.4
+    "volume_expansion": 76.8,
+    "risk_profile": 5.7,
+    "composite": 76.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 17.22,
-    "vs_ETH": 12.01,
-    "vs_SOL": 12.8,
-    "vs_sector": 11.89
+    "vs_BTC": 31.08,
+    "vs_ETH": 26.44,
+    "vs_SOL": 25.81,
+    "vs_sector": 23.81
    },
    "market": {
-    "price": 28.3584,
-    "change_24h_pct": 3.78,
-    "change_7d_pct": 28.48,
-    "change_30d_pct": 29.72,
-    "volume_24h_usd": 8644622,
-    "volume_vs_7d_avg": 1.31,
-    "volatility_atr_1h_pct": 1.61,
-    "spread_pct": 0.037
+    "price": 0.08573,
+    "change_24h_pct": 14.64,
+    "change_7d_pct": 41.14,
+    "change_30d_pct": 23.03,
+    "volume_24h_usd": 597090,
+    "volume_vs_7d_avg": 1.75,
+    "volatility_atr_1h_pct": 2.75,
+    "spread_pct": 0.419
    },
    "risk_filter": {
-    "passed": true,
-    "reasons": []
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $597,090 24h volume",
+     "Wide spread: 0.42%"
+    ]
    }
   },
   {
@@ -370,36 +373,36 @@
    "ticker": "TAO",
    "narrative": "Artificial Intelligence",
    "signal": "BUY",
-   "confidence": 76.0,
-   "entry": 179.65,
-   "stop_loss": 158.092,
-   "target_1": 222.766,
-   "target_2": 265.882,
+   "confidence": 75.4,
+   "entry": 181.09,
+   "stop_loss": 159.648,
+   "target_1": 223.975,
+   "target_2": 266.859,
    "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
+   "stop_distance_pct": 11.84,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 84.7,
-    "narrative": 73.5,
-    "volume_expansion": 84.5,
-    "risk_profile": 49.6,
-    "composite": 76.0
+    "relative_strength": 82.7,
+    "narrative": 73.4,
+    "volume_expansion": 80.1,
+    "risk_profile": 55.0,
+    "composite": 75.4
    },
    "relative_strength_pct": {
-    "vs_BTC": 18.09,
-    "vs_ETH": 12.87,
-    "vs_SOL": 13.66,
+    "vs_BTC": 18.39,
+    "vs_ETH": 13.75,
+    "vs_SOL": 13.12,
     "vs_sector": 0.0
    },
    "market": {
-    "price": 179.65,
-    "change_24h_pct": 14.98,
-    "change_7d_pct": 22.46,
-    "change_30d_pct": -6.56,
-    "volume_24h_usd": 11559717,
-    "volume_vs_7d_avg": 2.05,
-    "volatility_atr_1h_pct": 1.43,
-    "spread_pct": 0.061
+    "price": 181.09,
+    "change_24h_pct": 11.37,
+    "change_7d_pct": 22.18,
+    "change_30d_pct": -5.73,
+    "volume_24h_usd": 10564600,
+    "volume_vs_7d_avg": 1.87,
+    "volatility_atr_1h_pct": 1.45,
+    "spread_pct": -2.51
    },
    "risk_filter": {
     "passed": true,
@@ -408,1887 +411,1913 @@
   },
   {
    "rank": 3,
-   "ticker": "VIRTUAL",
-   "narrative": "Artificial Intelligence",
-   "signal": "HOLD",
-   "confidence": 75.7,
-   "entry": 0.3175,
-   "stop_loss": 0.2794,
-   "target_1": 0.3937,
-   "target_2": 0.4699,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 85.7,
-    "narrative": 73.5,
-    "volume_expansion": 100.0,
-    "risk_profile": 20.5,
-    "composite": 75.7
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 19.87,
-    "vs_ETH": 14.65,
-    "vs_SOL": 15.45,
-    "vs_sector": 1.78
-   },
-   "market": {
-    "price": 0.3175,
-    "change_24h_pct": 18.89,
-    "change_7d_pct": 22.83,
-    "change_30d_pct": -24.21,
-    "volume_24h_usd": 400456,
-    "volume_vs_7d_avg": 8.53,
-    "volatility_atr_1h_pct": 2.17,
-    "spread_pct": 0.188
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $400,456 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 4,
-   "ticker": "MORPHO",
-   "narrative": "DeFi",
-   "signal": "HOLD",
-   "confidence": 75.4,
-   "entry": 1.6867,
-   "stop_loss": 1.4843,
-   "target_1": 2.09151,
-   "target_2": 2.49632,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 94.9,
-    "narrative": 65.7,
-    "volume_expansion": 80.9,
-    "risk_profile": 38.5,
-    "composite": 75.4
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 24.06,
-    "vs_ETH": 18.84,
-    "vs_SOL": 19.64,
-    "vs_sector": 14.9
-   },
-   "market": {
-    "price": 1.6867,
-    "change_24h_pct": 15.49,
-    "change_7d_pct": 32.07,
-    "change_30d_pct": 2.86,
-    "volume_24h_usd": 1004145,
-    "volume_vs_7d_avg": 1.9,
-    "volatility_atr_1h_pct": 1.56,
-    "spread_pct": 0.137
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $1,004,145 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 5,
-   "ticker": "BIRB",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 75.3,
-   "entry": 0.08798,
-   "stop_loss": 0.0774224,
-   "target_1": 0.109095,
-   "target_2": 0.13021,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 100.0,
-    "relative_strength": 98.0,
-    "narrative": 50.0,
-    "volume_expansion": 67.6,
-    "risk_profile": 6.4,
-    "composite": 75.3
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 32.48,
-    "vs_ETH": 27.27,
-    "vs_SOL": 28.06,
-    "vs_sector": 27.15
-   },
-   "market": {
-    "price": 0.08798,
-    "change_24h_pct": 19.95,
-    "change_7d_pct": 43.14,
-    "change_30d_pct": 25.88,
-    "volume_24h_usd": 516273,
-    "volume_vs_7d_avg": 1.44,
-    "volatility_atr_1h_pct": 2.44,
-    "spread_pct": 0.375
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $516,273 24h volume",
-     "Wide spread: 0.37%"
-    ]
-   }
-  },
-  {
-   "rank": 6,
-   "ticker": "USELESS",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 72.7,
-   "entry": 0.1013,
-   "stop_loss": 0.089144,
-   "target_1": 0.125612,
-   "target_2": 0.149924,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 93.9,
-    "narrative": 50.0,
-    "volume_expansion": 95.8,
-    "risk_profile": 23.7,
-    "composite": 72.7
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 23.0,
-    "vs_ETH": 17.78,
-    "vs_SOL": 18.57,
-    "vs_sector": 17.66
-   },
-   "market": {
-    "price": 0.1013,
-    "change_24h_pct": 12.0,
-    "change_7d_pct": 32.63,
-    "change_30d_pct": 2.19,
-    "volume_24h_usd": 3252870,
-    "volume_vs_7d_avg": 2.59,
-    "volatility_atr_1h_pct": 2.04,
-    "spread_pct": 0.178
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $3,252,870 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 7,
    "ticker": "MAMO",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 72.3,
-   "entry": 0.005674,
-   "stop_loss": 0.00499312,
+   "confidence": 75.3,
+   "entry": 0.005347,
+   "stop_loss": 0.00470536,
    "target_1": 0.006599,
-   "target_2": 0.00839752,
-   "risk_reward": 2.68,
+   "target_2": 0.00791356,
+   "risk_reward": 2.98,
    "stop_distance_pct": 12.0,
    "scores": {
     "trend": 75.0,
     "relative_strength": 99.0,
     "narrative": 50.0,
     "volume_expansion": 100.0,
-    "risk_profile": 0.7,
-    "composite": 72.3
+    "risk_profile": 30.7,
+    "composite": 75.3
    },
    "relative_strength_pct": {
-    "vs_BTC": 59.12,
-    "vs_ETH": 53.91,
-    "vs_SOL": 54.7,
-    "vs_sector": 53.79
+    "vs_BTC": 48.35,
+    "vs_ETH": 43.71,
+    "vs_SOL": 43.08,
+    "vs_sector": 41.08
    },
    "market": {
-    "price": 0.005674,
-    "change_24h_pct": 58.34,
-    "change_7d_pct": 61.94,
-    "change_30d_pct": 28.19,
-    "volume_24h_usd": 885651,
-    "volume_vs_7d_avg": 3.35,
-    "volatility_atr_1h_pct": 9.43,
-    "spread_pct": 1.816
+    "price": 0.005347,
+    "change_24h_pct": 47.79,
+    "change_7d_pct": 47.83,
+    "change_30d_pct": 20.21,
+    "volume_24h_usd": 894714,
+    "volume_vs_7d_avg": 3.64,
+    "volatility_atr_1h_pct": 10.56,
+    "spread_pct": -4.348
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $885,651 24h volume",
-     "Wide spread: 1.82%",
-     "Abnormal selling: 5 heavy-volume dump bar(s) in 24h"
+     "Low liquidity: $894,714 24h volume",
+     "Abnormal selling: 4 heavy-volume dump bar(s) in 24h"
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "ticker": "VIRTUAL",
+   "narrative": "Artificial Intelligence",
+   "signal": "HOLD",
+   "confidence": 74.6,
+   "entry": 0.3192,
+   "stop_loss": 0.280896,
+   "target_1": 0.395808,
+   "target_2": 0.472416,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 12.0,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 84.7,
+    "narrative": 73.4,
+    "volume_expansion": 100.0,
+    "risk_profile": 12.9,
+    "composite": 74.6
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 19.06,
+    "vs_ETH": 14.42,
+    "vs_SOL": 13.79,
+    "vs_sector": 0.67
+   },
+   "market": {
+    "price": 0.3192,
+    "change_24h_pct": 12.99,
+    "change_7d_pct": 22.21,
+    "change_30d_pct": -23.8,
+    "volume_24h_usd": 398574,
+    "volume_vs_7d_avg": 8.88,
+    "volatility_atr_1h_pct": 1.93,
+    "spread_pct": 1.097
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $398,574 24h volume",
+     "Wide spread: 1.10%"
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "ticker": "MORPHO",
+   "narrative": "DeFi",
+   "signal": "HOLD",
+   "confidence": 73.7,
+   "entry": 1.7262,
+   "stop_loss": 1.51906,
+   "target_1": 2.14049,
+   "target_2": 2.55478,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 12.0,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 96.9,
+    "narrative": 64.7,
+    "volume_expansion": 82.6,
+    "risk_profile": 16.4,
+    "composite": 73.7
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 27.72,
+    "vs_ETH": 23.08,
+    "vs_SOL": 22.45,
+    "vs_sector": 17.38
+   },
+   "market": {
+    "price": 1.7262,
+    "change_24h_pct": 16.87,
+    "change_7d_pct": 34.05,
+    "change_30d_pct": 5.35,
+    "volume_24h_usd": 992390,
+    "volume_vs_7d_avg": 1.97,
+    "volatility_atr_1h_pct": 1.65,
+    "spread_pct": 1.564
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $992,390 24h volume",
+     "Wide spread: 1.56%"
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "ticker": "ARX",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 73.2,
+   "entry": 0.2062,
+   "stop_loss": 0.195252,
+   "target_1": 0.228097,
+   "target_2": 0.249993,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 5.31,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 87.8,
+    "narrative": 50.0,
+    "volume_expansion": 100.0,
+    "risk_profile": 37.9,
+    "composite": 73.2
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 17.1,
+    "vs_ETH": 12.47,
+    "vs_SOL": 11.83,
+    "vs_sector": 9.83
+   },
+   "market": {
+    "price": 0.2062,
+    "change_24h_pct": 0.49,
+    "change_7d_pct": 27.28,
+    "change_30d_pct": 13.55,
+    "volume_24h_usd": 278414,
+    "volume_vs_7d_avg": 3.42,
+    "volatility_atr_1h_pct": 2.65,
+    "spread_pct": 0.0
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $278,414 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "ticker": "BONK",
+   "narrative": "Meme",
+   "signal": "HOLD",
+   "confidence": 72.6,
+   "entry": 2.05e-06,
+   "stop_loss": 1.92035e-06,
+   "target_1": 2.3093e-06,
+   "target_2": 2.5686e-06,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 6.32,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 60.2,
+    "narrative": 62.6,
+    "volume_expansion": 100.0,
+    "risk_profile": 75.7,
+    "composite": 72.6
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 7.88,
+    "vs_ETH": 3.25,
+    "vs_SOL": 2.62,
+    "vs_sector": 0.45
+   },
+   "market": {
+    "price": 2.05e-06,
+    "change_24h_pct": 5.67,
+    "change_7d_pct": 8.47,
+    "change_30d_pct": -11.26,
+    "volume_24h_usd": 664683,
+    "volume_vs_7d_avg": 4.6,
+    "volatility_atr_1h_pct": 1.01,
+    "spread_pct": -0.491
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $664,683 24h volume"
     ]
    }
   },
   {
    "rank": 8,
-   "ticker": "STRK",
-   "narrative": "Layer 2",
+   "ticker": "VVV",
+   "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 72.2,
-   "entry": 0.04626,
-   "stop_loss": 0.0409741,
-   "target_1": 0.0568318,
-   "target_2": 0.0674036,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 11.43,
+   "confidence": 72.3,
+   "entry": 28.124,
+   "stop_loss": 27.0986,
+   "target_1": 29.87,
+   "target_2": 32.2255,
+   "risk_reward": 2.85,
+   "stop_distance_pct": 3.65,
    "scores": {
     "trend": 100.0,
-    "relative_strength": 89.8,
-    "narrative": 57.7,
-    "volume_expansion": 42.0,
-    "risk_profile": 19.2,
-    "composite": 72.2
+    "relative_strength": 85.7,
+    "narrative": 50.0,
+    "volume_expansion": 56.8,
+    "risk_profile": 23.6,
+    "composite": 72.3
    },
    "relative_strength_pct": {
-    "vs_BTC": 18.15,
-    "vs_ETH": 12.93,
-    "vs_SOL": 13.73,
-    "vs_sector": 11.85
+    "vs_BTC": 16.38,
+    "vs_ETH": 11.75,
+    "vs_SOL": 11.11,
+    "vs_sector": 9.11
    },
    "market": {
-    "price": 0.04626,
-    "change_24h_pct": 12.06,
-    "change_7d_pct": 24.51,
-    "change_30d_pct": 46.96,
-    "volume_24h_usd": 3755525,
-    "volume_vs_7d_avg": 0.85,
-    "volatility_atr_1h_pct": 2.74,
-    "spread_pct": 0.151
+    "price": 28.124,
+    "change_24h_pct": 0.18,
+    "change_7d_pct": 26.29,
+    "change_30d_pct": 28.36,
+    "volume_24h_usd": 6702311,
+    "volume_vs_7d_avg": 1.15,
+    "volatility_atr_1h_pct": 1.5,
+    "spread_pct": 0.597
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $3,755,525 24h volume"
+     "Wide spread: 0.60%"
     ]
    }
   },
   {
    "rank": 9,
-   "ticker": "UNI",
-   "narrative": "DeFi",
-   "signal": "BUY",
-   "confidence": 72.2,
-   "entry": 4.4879,
-   "stop_loss": 4.02776,
-   "target_1": 5.40818,
-   "target_2": 6.32846,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 10.25,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 80.6,
-    "narrative": 65.7,
-    "volume_expansion": 70.5,
-    "risk_profile": 58.2,
-    "composite": 72.2
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 13.82,
-    "vs_ETH": 8.6,
-    "vs_SOL": 9.4,
-    "vs_sector": 4.66
-   },
-   "market": {
-    "price": 4.4879,
-    "change_24h_pct": 10.39,
-    "change_7d_pct": 18.41,
-    "change_30d_pct": -8.83,
-    "volume_24h_usd": 6079586,
-    "volume_vs_7d_avg": 1.53,
-    "volatility_atr_1h_pct": 1.24,
-    "spread_pct": 0.053
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 10,
-   "ticker": "WLD",
+   "ticker": "PRO",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 71.9,
-   "entry": 0.256,
-   "stop_loss": 0.22528,
-   "target_1": 0.31744,
-   "target_2": 0.37888,
-   "risk_reward": 3.0,
+   "confidence": 71.8,
+   "entry": 0.2326,
+   "stop_loss": 0.204688,
+   "target_1": 0.2685,
+   "target_2": 0.344248,
+   "risk_reward": 2.64,
    "stop_distance_pct": 12.0,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 91.8,
-    "narrative": 50.0,
-    "volume_expansion": 87.7,
-    "risk_profile": 32.9,
-    "composite": 71.9
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 20.68,
-    "vs_ETH": 15.46,
-    "vs_SOL": 16.25,
-    "vs_sector": 15.34
-   },
-   "market": {
-    "price": 0.256,
-    "change_24h_pct": 14.77,
-    "change_7d_pct": 26.91,
-    "change_30d_pct": 1.07,
-    "volume_24h_usd": 3364786,
-    "volume_vs_7d_avg": 2.19,
-    "volatility_atr_1h_pct": 2.04,
-    "spread_pct": 0.078
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $3,364,786 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 11,
-   "ticker": "ARB",
-   "narrative": "Layer 2",
-   "signal": "HOLD",
-   "confidence": 71.2,
-   "entry": 0.11042,
-   "stop_loss": 0.102863,
-   "target_1": 0.11823,
-   "target_2": 0.140648,
-   "risk_reward": 2.52,
-   "stop_distance_pct": 6.84,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 70.4,
-    "narrative": 57.7,
-    "volume_expansion": 85.3,
-    "risk_profile": 67.9,
-    "composite": 71.2
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 8.77,
-    "vs_ETH": 3.55,
-    "vs_SOL": 4.35,
-    "vs_sector": 2.48
-   },
-   "market": {
-    "price": 0.11042,
-    "change_24h_pct": 6.19,
-    "change_7d_pct": 12.79,
-    "change_30d_pct": -9.57,
-    "volume_24h_usd": 928261,
-    "volume_vs_7d_avg": 2.08,
-    "volatility_atr_1h_pct": 1.07,
-    "spread_pct": 0.063
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $928,261 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 12,
-   "ticker": "ARX",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 71.2,
-   "entry": 0.211,
-   "stop_loss": 0.18568,
-   "target_1": 0.26164,
-   "target_2": 0.31228,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 92.9,
+    "relative_strength": 83.7,
     "narrative": 50.0,
     "volume_expansion": 100.0,
-    "risk_profile": 5.0,
-    "composite": 71.2
+    "risk_profile": 33.6,
+    "composite": 71.8
    },
    "relative_strength_pct": {
-    "vs_BTC": 22.0,
-    "vs_ETH": 16.79,
-    "vs_SOL": 17.58,
-    "vs_sector": 16.67
+    "vs_BTC": 15.86,
+    "vs_ETH": 11.23,
+    "vs_SOL": 10.59,
+    "vs_sector": 8.59
    },
    "market": {
-    "price": 0.211,
-    "change_24h_pct": 13.52,
-    "change_7d_pct": 29.96,
-    "change_30d_pct": 16.19,
-    "volume_24h_usd": 367814,
-    "volume_vs_7d_avg": 5.31,
-    "volatility_atr_1h_pct": 2.67,
-    "spread_pct": 0.427
+    "price": 0.2326,
+    "change_24h_pct": 22.49,
+    "change_7d_pct": 10.55,
+    "change_30d_pct": -8.35,
+    "volume_24h_usd": 169978,
+    "volume_vs_7d_avg": 4.88,
+    "volatility_atr_1h_pct": 2.84,
+    "spread_pct": 0.0
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $367,814 24h volume",
-     "Wide spread: 0.43%"
-    ]
-   }
-  },
-  {
-   "rank": 13,
-   "ticker": "TRUST",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 71.1,
-   "entry": 0.0772,
-   "stop_loss": 0.067936,
-   "target_1": 0.09062,
-   "target_2": 0.114256,
-   "risk_reward": 2.72,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 100.0,
-    "relative_strength": 74.5,
-    "narrative": 50.0,
-    "volume_expansion": 80.0,
-    "risk_profile": 5.1,
-    "composite": 71.1
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 9.58,
-    "vs_ETH": 4.36,
-    "vs_SOL": 5.16,
-    "vs_sector": 4.24
-   },
-   "market": {
-    "price": 0.0772,
-    "change_24h_pct": 16.56,
-    "change_7d_pct": 7.22,
-    "change_30d_pct": 37.49,
-    "volume_24h_usd": 914725,
-    "volume_vs_7d_avg": 1.87,
-    "volatility_atr_1h_pct": 2.75,
-    "spread_pct": 0.285
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $914,725 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 14,
-   "ticker": "AERO",
-   "narrative": "DeFi",
-   "signal": "HOLD",
-   "confidence": 71.0,
-   "entry": 0.39922,
-   "stop_loss": 0.351314,
-   "target_1": 0.495033,
-   "target_2": 0.590846,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 82.7,
-    "narrative": 65.7,
-    "volume_expansion": 67.0,
-    "risk_profile": 46.8,
-    "composite": 71.0
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 14.84,
-    "vs_ETH": 9.62,
-    "vs_SOL": 10.41,
-    "vs_sector": 5.68
-   },
-   "market": {
-    "price": 0.39922,
-    "change_24h_pct": 14.07,
-    "change_7d_pct": 17.65,
-    "change_30d_pct": -4.03,
-    "volume_24h_usd": 3924717,
-    "volume_vs_7d_avg": 1.43,
-    "volatility_atr_1h_pct": 1.46,
-    "spread_pct": 0.075
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $3,924,717 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 15,
-   "ticker": "PUMP",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 69.5,
-   "entry": 0.00287,
-   "stop_loss": 0.00257705,
-   "target_1": 0.0034559,
-   "target_2": 0.0040418,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 10.21,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 86.7,
-    "narrative": 50.0,
-    "volume_expansion": 69.6,
-    "risk_profile": 48.8,
-    "composite": 69.5
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 16.95,
-    "vs_ETH": 11.73,
-    "vs_SOL": 12.53,
-    "vs_sector": 11.62
-   },
-   "market": {
-    "price": 0.00287,
-    "change_24h_pct": 9.77,
-    "change_7d_pct": 24.04,
-    "change_30d_pct": 8.47,
-    "volume_24h_usd": 2326859,
-    "volume_vs_7d_avg": 1.5,
-    "volatility_atr_1h_pct": 1.31,
-    "spread_pct": 0.105
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $2,326,859 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 16,
-   "ticker": "BONK",
-   "narrative": "Meme",
-   "signal": "HOLD",
-   "confidence": 69.5,
-   "entry": 2.05e-06,
-   "stop_loss": 1.88055e-06,
-   "target_1": 2.3889e-06,
-   "target_2": 2.7278e-06,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 8.27,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 60.2,
-    "narrative": 63.6,
-    "volume_expansion": 100.0,
-    "risk_profile": 42.1,
-    "composite": 69.5
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 6.86,
-    "vs_ETH": 1.64,
-    "vs_SOL": 2.43,
-    "vs_sector": 0.65
-   },
-   "market": {
-    "price": 2.05e-06,
-    "change_24h_pct": 7.89,
-    "change_7d_pct": 8.47,
-    "change_30d_pct": -11.26,
-    "volume_24h_usd": 1005663,
-    "volume_vs_7d_avg": 4.38,
-    "volatility_atr_1h_pct": 1.1,
-    "spread_pct": 0.489
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $1,005,663 24h volume",
-     "Wide spread: 0.49%"
-    ]
-   }
-  },
-  {
-   "rank": 17,
-   "ticker": "PEPE",
-   "narrative": "Meme",
-   "signal": "HOLD",
-   "confidence": 69.1,
-   "entry": 4.18e-06,
-   "stop_loss": 3.73125e-06,
-   "target_1": 5.0775e-06,
-   "target_2": 5.975e-06,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 10.74,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 79.6,
-    "narrative": 63.6,
-    "volume_expansion": 79.8,
-    "risk_profile": 20.0,
-    "composite": 69.1
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 12.56,
-    "vs_ETH": 7.34,
-    "vs_SOL": 8.14,
-    "vs_sector": 6.35
-   },
-   "market": {
-    "price": 4.18e-06,
-    "change_24h_pct": 11.17,
-    "change_7d_pct": 15.79,
-    "change_30d_pct": 12.67,
-    "volume_24h_usd": 4728180,
-    "volume_vs_7d_avg": 1.86,
-    "volatility_atr_1h_pct": 1.64,
-    "spread_pct": 0.478
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $4,728,180 24h volume",
-     "Wide spread: 0.48%"
-    ]
-   }
-  },
-  {
-   "rank": 18,
-   "ticker": "APT",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 68.9,
-   "entry": 0.3752,
-   "stop_loss": 0.345265,
-   "target_1": 0.43507,
-   "target_2": 0.49494,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 7.98,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 72.4,
-    "narrative": 46.6,
-    "volume_expansion": 86.7,
-    "risk_profile": 60.1,
-    "composite": 68.9
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 8.66,
-    "vs_ETH": 3.45,
-    "vs_SOL": 4.24,
-    "vs_sector": 3.8
-   },
-   "market": {
-    "price": 0.3752,
-    "change_24h_pct": 7.91,
-    "change_7d_pct": 11.47,
-    "change_30d_pct": -8.69,
-    "volume_24h_usd": 403201,
-    "volume_vs_7d_avg": 2.15,
-    "volatility_atr_1h_pct": 1.11,
-    "spread_pct": 0.107
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $403,201 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 19,
-   "ticker": "ENA",
-   "narrative": "DeFi",
-   "signal": "HOLD",
-   "confidence": 68.7,
-   "entry": 0.12494,
-   "stop_loss": 0.111967,
-   "target_1": 0.150885,
-   "target_2": 0.176831,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 10.38,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 87.8,
-    "narrative": 65.7,
-    "volume_expansion": 47.9,
-    "risk_profile": 39.8,
-    "composite": 68.7
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 18.15,
-    "vs_ETH": 12.93,
-    "vs_SOL": 13.72,
-    "vs_sector": 8.99
-   },
-   "market": {
-    "price": 0.12494,
-    "change_24h_pct": 9.56,
-    "change_7d_pct": 26.17,
-    "change_30d_pct": 18.83,
-    "volume_24h_usd": 2220895,
-    "volume_vs_7d_avg": 0.96,
-    "volatility_atr_1h_pct": 1.67,
-    "spread_pct": 0.08
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $2,220,895 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 20,
-   "ticker": "LIGHTER",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 68.5,
-   "entry": 2.558,
-   "stop_loss": 2.41586,
-   "target_1": 2.84228,
-   "target_2": 3.12656,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 5.56,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 90.8,
-    "narrative": 50.0,
-    "volume_expansion": 57.8,
-    "risk_profile": 46.1,
-    "composite": 68.5
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 19.96,
-    "vs_ETH": 14.75,
-    "vs_SOL": 15.54,
-    "vs_sector": 14.63
-   },
-   "market": {
-    "price": 2.558,
-    "change_24h_pct": 5.28,
-    "change_7d_pct": 32.05,
-    "change_30d_pct": -6.67,
-    "volume_24h_usd": 1453751,
-    "volume_vs_7d_avg": 1.18,
-    "volatility_atr_1h_pct": 1.36,
-    "spread_pct": 0.117
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $1,453,751 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 21,
-   "ticker": "MON",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 68.4,
-   "entry": 0.008895,
-   "stop_loss": 0.00802865,
-   "target_1": 0.0106277,
-   "target_2": 0.0123604,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 9.74,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 96.9,
-    "narrative": 50.0,
-    "volume_expansion": 57.8,
-    "risk_profile": 30.4,
-    "composite": 68.4
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 27.42,
-    "vs_ETH": 22.2,
-    "vs_SOL": 22.99,
-    "vs_sector": 22.08
-   },
-   "market": {
-    "price": 0.008895,
-    "change_24h_pct": 9.93,
-    "change_7d_pct": 41.37,
-    "change_30d_pct": -34.83,
-    "volume_24h_usd": 3733931,
-    "volume_vs_7d_avg": 1.18,
-    "volatility_atr_1h_pct": 2.44,
-    "spread_pct": 0.067
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $3,733,931 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 22,
-   "ticker": "SKY",
-   "narrative": "DeFi",
-   "signal": "HOLD",
-   "confidence": 67.6,
-   "entry": 0.04871,
-   "stop_loss": 0.0442278,
-   "target_1": 0.0576745,
-   "target_2": 0.066639,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 9.2,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 76.5,
-    "narrative": 65.7,
-    "volume_expansion": 56.5,
-    "risk_profile": 43.1,
-    "composite": 67.6
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 11.88,
-    "vs_ETH": 6.66,
-    "vs_SOL": 7.46,
-    "vs_sector": 2.72
-   },
-   "market": {
-    "price": 0.04871,
-    "change_24h_pct": 3.11,
-    "change_7d_pct": 20.02,
-    "change_30d_pct": 3.32,
-    "volume_24h_usd": 308799,
-    "volume_vs_7d_avg": 1.14,
-    "volatility_atr_1h_pct": 1.65,
-    "spread_pct": 0.062
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $308,799 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 23,
-   "ticker": "ALLO",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 67.5,
-   "entry": 0.1754,
-   "stop_loss": 0.154352,
-   "target_1": 0.2138,
-   "target_2": 0.259592,
-   "risk_reward": 2.91,
-   "stop_distance_pct": 12.0,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 95.9,
-    "narrative": 50.0,
-    "volume_expansion": 57.1,
-    "risk_profile": 25.0,
-    "composite": 67.5
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 25.64,
-    "vs_ETH": 20.42,
-    "vs_SOL": 21.22,
-    "vs_sector": 20.31
-   },
-   "market": {
-    "price": 0.1754,
-    "change_24h_pct": 15.17,
-    "change_7d_pct": 34.92,
-    "change_30d_pct": 23.43,
-    "volume_24h_usd": 379119,
-    "volume_vs_7d_avg": 1.16,
-    "volatility_atr_1h_pct": 2.02,
-    "spread_pct": 0.172
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $379,119 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 24,
-   "ticker": "VET",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 67.4,
-   "entry": 0.004292,
-   "stop_loss": 0.00391333,
-   "target_1": 0.00504933,
-   "target_2": 0.00580666,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 8.82,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 68.4,
-    "narrative": 46.6,
-    "volume_expansion": 92.1,
-    "risk_profile": 46.7,
-    "composite": 67.4
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 8.08,
-    "vs_ETH": 2.86,
-    "vs_SOL": 3.65,
-    "vs_sector": 3.21
-   },
-   "market": {
-    "price": 0.004292,
-    "change_24h_pct": 9.24,
-    "change_7d_pct": 9.6,
-    "change_30d_pct": -9.76,
-    "volume_24h_usd": 288071,
-    "volume_vs_7d_avg": 2.4,
-    "volatility_atr_1h_pct": 1.29,
-    "spread_pct": 0.14
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $288,071 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 25,
-   "ticker": "ICNT",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 66.6,
-   "entry": 0.5074,
-   "stop_loss": 0.483543,
-   "target_1": 0.555115,
-   "target_2": 0.602829,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 4.7,
-   "scores": {
-    "trend": 85.0,
-    "relative_strength": 100.0,
-    "narrative": 50.0,
-    "volume_expansion": 29.3,
-    "risk_profile": 16.9,
-    "composite": 66.6
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 62.09,
-    "vs_ETH": 56.87,
-    "vs_SOL": 57.66,
-    "vs_sector": 56.75
-   },
-   "market": {
-    "price": 0.5074,
-    "change_24h_pct": -2.37,
-    "change_7d_pct": 107.36,
-    "change_30d_pct": 19.41,
-    "volume_24h_usd": 455845,
-    "volume_vs_7d_avg": 0.65,
-    "volatility_atr_1h_pct": 2.35,
-    "spread_pct": 0.216
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $455,845 24h volume",
+     "Low liquidity: $169,978 24h volume",
      "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
     ]
    }
   },
   {
-   "rank": 26,
-   "ticker": "FARTCOIN",
-   "narrative": "Meme",
+   "rank": 10,
+   "ticker": "STRK",
+   "narrative": "Layer 2",
    "signal": "HOLD",
-   "confidence": 66.5,
-   "entry": 0.0679,
-   "stop_loss": 0.0657902,
-   "target_1": 0.07134,
-   "target_2": 0.0763393,
-   "risk_reward": 2.82,
-   "stop_distance_pct": 3.11,
+   "confidence": 71.1,
+   "entry": 0.04564,
+   "stop_loss": 0.0425562,
+   "target_1": 0.0518077,
+   "target_2": 0.0579754,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 6.76,
    "scores": {
-    "trend": 60.0,
+    "trend": 100.0,
     "relative_strength": 81.6,
-    "narrative": 63.6,
-    "volume_expansion": 72.0,
-    "risk_profile": 45.5,
-    "composite": 66.5
+    "narrative": 55.3,
+    "volume_expansion": 41.1,
+    "risk_profile": 34.3,
+    "composite": 71.1
    },
    "relative_strength_pct": {
-    "vs_BTC": 13.83,
-    "vs_ETH": 8.61,
-    "vs_SOL": 9.41,
-    "vs_sector": 7.62
+    "vs_BTC": 15.12,
+    "vs_ETH": 10.48,
+    "vs_SOL": 9.85,
+    "vs_sector": 9.36
    },
    "market": {
-    "price": 0.0679,
-    "change_24h_pct": 0.67,
-    "change_7d_pct": 24.91,
-    "change_30d_pct": -19.04,
-    "volume_24h_usd": 1312337,
-    "volume_vs_7d_avg": 1.58,
-    "volatility_atr_1h_pct": 1.55,
-    "spread_pct": 0.074
+    "price": 0.04564,
+    "change_24h_pct": 6.81,
+    "change_7d_pct": 19.76,
+    "change_30d_pct": 43.93,
+    "volume_24h_usd": 3066388,
+    "volume_vs_7d_avg": 0.83,
+    "volatility_atr_1h_pct": 2.77,
+    "spread_pct": -0.885
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $1,312,337 24h volume"
+     "Low liquidity: $3,066,388 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 11,
+   "ticker": "UNI",
+   "narrative": "DeFi",
+   "signal": "BUY",
+   "confidence": 71.0,
+   "entry": 4.4986,
+   "stop_loss": 4.08806,
+   "target_1": 5.31969,
+   "target_2": 6.14077,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 9.13,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 77.6,
+    "narrative": 64.7,
+    "volume_expansion": 70.4,
+    "risk_profile": 56.2,
+    "composite": 71.0
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 14.76,
+    "vs_ETH": 10.13,
+    "vs_SOL": 9.49,
+    "vs_sector": 4.43
+   },
+   "market": {
+    "price": 4.4986,
+    "change_24h_pct": 8.81,
+    "change_7d_pct": 17.84,
+    "change_30d_pct": -8.69,
+    "volume_24h_usd": 5651926,
+    "volume_vs_7d_avg": 1.53,
+    "volatility_atr_1h_pct": 1.24,
+    "spread_pct": 0.067
+   },
+   "risk_filter": {
+    "passed": true,
+    "reasons": []
+   }
+  },
+  {
+   "rank": 12,
+   "ticker": "TRUST",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 70.9,
+   "entry": 0.07843,
+   "stop_loss": 0.0690184,
+   "target_1": 0.09062,
+   "target_2": 0.116076,
+   "risk_reward": 2.65,
+   "stop_distance_pct": 12.0,
+   "scores": {
+    "trend": 100.0,
+    "relative_strength": 71.4,
+    "narrative": 50.0,
+    "volume_expansion": 82.3,
+    "risk_profile": 7.1,
+    "composite": 70.9
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 11.17,
+    "vs_ETH": 6.53,
+    "vs_SOL": 5.9,
+    "vs_sector": 3.9
+   },
+   "market": {
+    "price": 0.07843,
+    "change_24h_pct": 18.91,
+    "change_7d_pct": 5.12,
+    "change_30d_pct": 39.88,
+    "volume_24h_usd": 931824,
+    "volume_vs_7d_avg": 1.96,
+    "volatility_atr_1h_pct": 2.71,
+    "spread_pct": 1.768
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $931,824 24h volume",
+     "Wide spread: 1.77%"
+    ]
+   }
+  },
+  {
+   "rank": 13,
+   "ticker": "WLD",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 70.8,
+   "entry": 0.2596,
+   "stop_loss": 0.228448,
+   "target_1": 0.321904,
+   "target_2": 0.384208,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 12.0,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 94.9,
+    "narrative": 50.0,
+    "volume_expansion": 89.4,
+    "risk_profile": 11.4,
+    "composite": 70.8
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 24.04,
+    "vs_ETH": 19.4,
+    "vs_SOL": 18.77,
+    "vs_sector": 16.77
+   },
+   "market": {
+    "price": 0.2596,
+    "change_24h_pct": 16.46,
+    "change_7d_pct": 28.2,
+    "change_30d_pct": 2.57,
+    "volume_24h_usd": 3258985,
+    "volume_vs_7d_avg": 2.27,
+    "volatility_atr_1h_pct": 2.05,
+    "spread_pct": 1.346
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $3,258,985 24h volume",
+     "Wide spread: 1.35%"
+    ]
+   }
+  },
+  {
+   "rank": 14,
+   "ticker": "ENA",
+   "narrative": "DeFi",
+   "signal": "HOLD",
+   "confidence": 70.2,
+   "entry": 0.12535,
+   "stop_loss": 0.113798,
+   "target_1": 0.148454,
+   "target_2": 0.171557,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 9.22,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 91.8,
+    "narrative": 64.7,
+    "volume_expansion": 47.0,
+    "risk_profile": 47.1,
+    "composite": 70.2
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 19.78,
+    "vs_ETH": 15.14,
+    "vs_SOL": 14.51,
+    "vs_sector": 9.44
+   },
+   "market": {
+    "price": 0.12535,
+    "change_24h_pct": 9.27,
+    "change_7d_pct": 25.89,
+    "change_30d_pct": 19.6,
+    "volume_24h_usd": 2051295,
+    "volume_vs_7d_avg": 0.94,
+    "volatility_atr_1h_pct": 1.62,
+    "spread_pct": -0.04
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $2,051,295 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 15,
+   "ticker": "L3",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 69.7,
+   "entry": 0.001149,
+   "stop_loss": 0.00101112,
+   "target_1": 0.00142476,
+   "target_2": 0.00170052,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 12.0,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 86.7,
+    "narrative": 50.0,
+    "volume_expansion": 82.1,
+    "risk_profile": 32.1,
+    "composite": 69.7
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 16.89,
+    "vs_ETH": 12.25,
+    "vs_SOL": 11.62,
+    "vs_sector": 9.62
+   },
+   "market": {
+    "price": 0.001149,
+    "change_24h_pct": 23.55,
+    "change_7d_pct": 11.55,
+    "change_30d_pct": -23.91,
+    "volume_24h_usd": 186809,
+    "volume_vs_7d_avg": 1.95,
+    "volatility_atr_1h_pct": 5.96,
+    "spread_pct": -7.42
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $186,809 24h volume",
+     "Abnormal selling: 2 heavy-volume dump bar(s) in 24h"
+    ]
+   }
+  },
+  {
+   "rank": 16,
+   "ticker": "VET",
+   "narrative": "Layer 1",
+   "signal": "HOLD",
+   "confidence": 68.8,
+   "entry": 0.004448,
+   "stop_loss": 0.00396508,
+   "target_1": 0.00541385,
+   "target_2": 0.0063797,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 10.86,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 74.5,
+    "narrative": 45.0,
+    "volume_expansion": 94.9,
+    "risk_profile": 44.3,
+    "composite": 68.8
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 12.48,
+    "vs_ETH": 7.84,
+    "vs_SOL": 7.21,
+    "vs_sector": 7.0
+   },
+   "market": {
+    "price": 0.004448,
+    "change_24h_pct": 10.95,
+    "change_7d_pct": 12.61,
+    "change_30d_pct": -6.48,
+    "volume_24h_usd": 295534,
+    "volume_vs_7d_avg": 2.55,
+    "volatility_atr_1h_pct": 1.44,
+    "spread_pct": 0.114
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $295,534 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 17,
+   "ticker": "USELESS",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 68.4,
+   "entry": 0.10185,
+   "stop_loss": 0.089628,
+   "target_1": 0.126294,
+   "target_2": 0.150738,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 12.0,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 93.9,
+    "narrative": 50.0,
+    "volume_expansion": 75.9,
+    "risk_profile": 10.7,
+    "composite": 68.4
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 23.79,
+    "vs_ETH": 19.15,
+    "vs_SOL": 18.52,
+    "vs_sector": 16.52
+   },
+   "market": {
+    "price": 0.10185,
+    "change_24h_pct": 14.32,
+    "change_7d_pct": 29.2,
+    "change_30d_pct": 2.74,
+    "volume_24h_usd": 2545012,
+    "volume_vs_7d_avg": 1.71,
+    "volatility_atr_1h_pct": 2.08,
+    "spread_pct": 2.367
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $2,545,012 24h volume",
+     "Wide spread: 2.37%"
+    ]
+   }
+  },
+  {
+   "rank": 18,
+   "ticker": "AERO",
+   "narrative": "DeFi",
+   "signal": "HOLD",
+   "confidence": 67.8,
+   "entry": 0.40133,
+   "stop_loss": 0.355712,
+   "target_1": 0.492565,
+   "target_2": 0.5838,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 11.37,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 79.6,
+    "narrative": 64.7,
+    "volume_expansion": 63.8,
+    "risk_profile": 28.6,
+    "composite": 67.8
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 15.48,
+    "vs_ETH": 10.85,
+    "vs_SOL": 10.22,
+    "vs_sector": 5.15
+   },
+   "market": {
+    "price": 0.40133,
+    "change_24h_pct": 11.13,
+    "change_7d_pct": 17.49,
+    "change_30d_pct": -3.08,
+    "volume_24h_usd": 3641667,
+    "volume_vs_7d_avg": 1.33,
+    "volatility_atr_1h_pct": 1.34,
+    "spread_pct": 0.518
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $3,641,667 24h volume",
+     "Wide spread: 0.52%"
+    ]
+   }
+  },
+  {
+   "rank": 19,
+   "ticker": "PUMP",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 67.4,
+   "entry": 0.002883,
+   "stop_loss": 0.00263675,
+   "target_1": 0.0033755,
+   "target_2": 0.003868,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 8.54,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 88.8,
+    "narrative": 50.0,
+    "volume_expansion": 62.2,
+    "risk_profile": 33.6,
+    "composite": 67.4
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 17.41,
+    "vs_ETH": 12.77,
+    "vs_SOL": 12.14,
+    "vs_sector": 10.14
+   },
+   "market": {
+    "price": 0.002883,
+    "change_24h_pct": 8.47,
+    "change_7d_pct": 22.47,
+    "change_30d_pct": 9.04,
+    "volume_24h_usd": 1732698,
+    "volume_vs_7d_avg": 1.29,
+    "volatility_atr_1h_pct": 1.24,
+    "spread_pct": 0.556
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $1,732,698 24h volume",
+     "Wide spread: 0.56%"
+    ]
+   }
+  },
+  {
+   "rank": 20,
+   "ticker": "ICNT",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 67.3,
+   "entry": 0.5152,
+   "stop_loss": 0.486982,
+   "target_1": 0.5671,
+   "target_2": 0.628073,
+   "risk_reward": 2.92,
+   "stop_distance_pct": 5.48,
+   "scores": {
+    "trend": 85.0,
+    "relative_strength": 100.0,
+    "narrative": 50.0,
+    "volume_expansion": 31.2,
+    "risk_profile": 20.7,
+    "composite": 67.3
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 62.49,
+    "vs_ETH": 57.86,
+    "vs_SOL": 57.22,
+    "vs_sector": 55.22
+   },
+   "market": {
+    "price": 0.5152,
+    "change_24h_pct": -2.39,
+    "change_7d_pct": 104.85,
+    "change_30d_pct": 20.91,
+    "volume_24h_usd": 406578,
+    "volume_vs_7d_avg": 0.68,
+    "volatility_atr_1h_pct": 2.74,
+    "spread_pct": 0.157
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $406,578 24h volume",
+     "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
+    ]
+   }
+  },
+  {
+   "rank": 21,
+   "ticker": "SKY",
+   "narrative": "DeFi",
+   "signal": "HOLD",
+   "confidence": 67.0,
+   "entry": 0.04929,
+   "stop_loss": 0.0442278,
+   "target_1": 0.0594145,
+   "target_2": 0.069539,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 10.27,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 78.6,
+    "narrative": 64.7,
+    "volume_expansion": 44.5,
+    "risk_profile": 52.9,
+    "composite": 67.0
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 14.94,
+    "vs_ETH": 10.3,
+    "vs_SOL": 9.67,
+    "vs_sector": 4.61
+   },
+   "market": {
+    "price": 0.04929,
+    "change_24h_pct": 5.55,
+    "change_7d_pct": 20.31,
+    "change_30d_pct": 5.05,
+    "volume_24h_usd": 214068,
+    "volume_vs_7d_avg": 0.89,
+    "volatility_atr_1h_pct": 1.51,
+    "spread_pct": -0.041
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $214,068 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 22,
+   "ticker": "LIGHTER",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 66.9,
+   "entry": 2.551,
+   "stop_loss": 2.45367,
+   "target_1": 2.74566,
+   "target_2": 2.94032,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 3.82,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 90.8,
+    "narrative": 50.0,
+    "volume_expansion": 60.1,
+    "risk_profile": 27.1,
+    "composite": 66.9
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 18.86,
+    "vs_ETH": 14.23,
+    "vs_SOL": 13.59,
+    "vs_sector": 11.59
+   },
+   "market": {
+    "price": 2.551,
+    "change_24h_pct": 3.53,
+    "change_7d_pct": 28.19,
+    "change_30d_pct": -7.47,
+    "volume_24h_usd": 1433510,
+    "volume_vs_7d_avg": 1.24,
+    "volatility_atr_1h_pct": 1.37,
+    "spread_pct": 1.437
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $1,433,510 24h volume",
+     "Wide spread: 1.44%"
+    ]
+   }
+  },
+  {
+   "rank": 23,
+   "ticker": "PEPE",
+   "narrative": "Meme",
+   "signal": "HOLD",
+   "confidence": 66.9,
+   "entry": 4.13e-06,
+   "stop_loss": 3.7611e-06,
+   "target_1": 4.8678e-06,
+   "target_2": 5.6056e-06,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 8.93,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 72.4,
+    "narrative": 62.6,
+    "volume_expansion": 78.1,
+    "risk_profile": 20.0,
+    "composite": 66.9
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 11.72,
+    "vs_ETH": 7.08,
+    "vs_SOL": 6.45,
+    "vs_sector": 4.29
+   },
+   "market": {
+    "price": 4.13e-06,
+    "change_24h_pct": 8.68,
+    "change_7d_pct": 12.84,
+    "change_30d_pct": 11.32,
+    "volume_24h_usd": 4034032,
+    "volume_vs_7d_avg": 1.8,
+    "volatility_atr_1h_pct": 1.57,
+    "spread_pct": 0.966
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $4,034,032 24h volume",
+     "Wide spread: 0.97%"
+    ]
+   }
+  },
+  {
+   "rank": 24,
+   "ticker": "ALLO",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 65.2,
+   "entry": 0.1756,
+   "stop_loss": 0.155121,
+   "target_1": 0.2138,
+   "target_2": 0.257518,
+   "risk_reward": 2.93,
+   "stop_distance_pct": 11.66,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 92.9,
+    "narrative": 50.0,
+    "volume_expansion": 54.2,
+    "risk_profile": 13.6,
+    "composite": 65.2
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 22.24,
+    "vs_ETH": 17.6,
+    "vs_SOL": 16.97,
+    "vs_sector": 14.97
+   },
+   "market": {
+    "price": 0.1756,
+    "change_24h_pct": 11.99,
+    "change_7d_pct": 28.18,
+    "change_30d_pct": 23.57,
+    "volume_24h_usd": 240152,
+    "volume_vs_7d_avg": 1.09,
+    "volatility_atr_1h_pct": 1.91,
+    "spread_pct": 1.235
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $240,152 24h volume",
+     "Wide spread: 1.23%"
+    ]
+   }
+  },
+  {
+   "rank": 25,
+   "ticker": "APT",
+   "narrative": "Layer 1",
+   "signal": "HOLD",
+   "confidence": 65.2,
+   "entry": 0.3772,
+   "stop_loss": 0.350638,
+   "target_1": 0.430324,
+   "target_2": 0.483448,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 7.04,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 68.4,
+    "narrative": 45.0,
+    "volume_expansion": 83.5,
+    "risk_profile": 40.7,
+    "composite": 65.2
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 10.08,
+    "vs_ETH": 5.45,
+    "vs_SOL": 4.81,
+    "vs_sector": 4.6
+   },
+   "market": {
+    "price": 0.3772,
+    "change_24h_pct": 6.76,
+    "change_7d_pct": 11.4,
+    "change_30d_pct": -8.42,
+    "volume_24h_usd": 319068,
+    "volume_vs_7d_avg": 2.01,
+    "volatility_atr_1h_pct": 1.08,
+    "spread_pct": 1.288
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $319,068 24h volume",
+     "Wide spread: 1.29%"
+    ]
+   }
+  },
+  {
+   "rank": 26,
+   "ticker": "YFI",
+   "narrative": "DeFi",
+   "signal": "HOLD",
+   "confidence": 64.7,
+   "entry": 1495.46,
+   "stop_loss": 1403.46,
+   "target_1": 1679.47,
+   "target_2": 1863.47,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 6.15,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 44.9,
+    "narrative": 64.7,
+    "volume_expansion": 87.2,
+    "risk_profile": 49.3,
+    "composite": 64.7
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 6.57,
+    "vs_ETH": 1.93,
+    "vs_SOL": 1.3,
+    "vs_sector": -3.76
+   },
+   "market": {
+    "price": 1495.46,
+    "change_24h_pct": 5.83,
+    "change_7d_pct": 6.17,
+    "change_30d_pct": -11.03,
+    "volume_24h_usd": 192129,
+    "volume_vs_7d_avg": 2.17,
+    "volatility_atr_1h_pct": 0.96,
+    "spread_pct": 1.976
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $192,129 24h volume",
+     "Wide spread: 1.98%"
     ]
    }
   },
   {
    "rank": 27,
-   "ticker": "SPX",
-   "narrative": "Meme",
+   "ticker": "ETC",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 66.4,
-   "entry": 0.2558,
-   "stop_loss": 0.234024,
-   "target_1": 0.299352,
-   "target_2": 0.342904,
+   "confidence": 63.8,
+   "entry": 5.029,
+   "stop_loss": 4.73421,
+   "target_1": 5.61858,
+   "target_2": 6.20816,
    "risk_reward": 3.0,
-   "stop_distance_pct": 8.51,
+   "stop_distance_pct": 5.86,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 64.3,
-    "narrative": 63.6,
-    "volume_expansion": 64.5,
-    "risk_profile": 54.4,
-    "composite": 66.4
+    "relative_strength": 62.2,
+    "narrative": 45.0,
+    "volume_expansion": 48.3,
+    "risk_profile": 95.0,
+    "composite": 63.8
    },
    "relative_strength_pct": {
-    "vs_BTC": 7.49,
-    "vs_ETH": 2.27,
-    "vs_SOL": 3.07,
-    "vs_sector": 1.28
+    "vs_BTC": 7.54,
+    "vs_ETH": 2.9,
+    "vs_SOL": 2.27,
+    "vs_sector": 2.05
    },
    "market": {
-    "price": 0.2558,
-    "change_24h_pct": 8.17,
-    "change_7d_pct": 9.33,
-    "change_30d_pct": -15.82,
-    "volume_24h_usd": 255566,
-    "volume_vs_7d_avg": 1.35,
-    "volatility_atr_1h_pct": 1.14,
-    "spread_pct": 0.156
+    "price": 5.029,
+    "change_24h_pct": 5.56,
+    "change_7d_pct": 7.96,
+    "change_30d_pct": -13.35,
+    "volume_24h_usd": 293400,
+    "volume_vs_7d_avg": 0.96,
+    "volatility_atr_1h_pct": 0.84,
+    "spread_pct": -0.823
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $255,566 24h volume"
+     "Low liquidity: $293,400 24h volume"
     ]
    }
   },
   {
    "rank": 28,
-   "ticker": "LINK",
-   "narrative": "Real World Assets",
-   "signal": "BUY",
-   "confidence": 65.0,
-   "entry": 8.019,
-   "stop_loss": 7.45653,
-   "target_1": 9.14394,
-   "target_2": 10.2689,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 7.01,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 71.4,
-    "narrative": 41.7,
-    "volume_expansion": 57.1,
-    "risk_profile": 77.5,
-    "composite": 65.0
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 8.15,
-    "vs_ETH": 2.93,
-    "vs_SOL": 3.73,
-    "vs_sector": 4.36
-   },
-   "market": {
-    "price": 8.019,
-    "change_24h_pct": 6.53,
-    "change_7d_pct": 11.54,
-    "change_30d_pct": -10.89,
-    "volume_24h_usd": 5051792,
-    "volume_vs_7d_avg": 1.16,
-    "volatility_atr_1h_pct": 1.0,
-    "spread_pct": 0.025
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 29,
-   "ticker": "IRYS",
+   "ticker": "MON",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 64.7,
-   "entry": 0.01311,
-   "stop_loss": 0.0119798,
-   "target_1": 0.0153704,
-   "target_2": 0.0176308,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 8.62,
+   "confidence": 63.6,
+   "entry": 0.008735,
+   "stop_loss": 0.0083506,
+   "target_1": 0.009472,
+   "target_2": 0.0102726,
+   "risk_reward": 2.96,
+   "stop_distance_pct": 4.4,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 69.4,
+    "trend": 60.0,
+    "relative_strength": 95.9,
     "narrative": 50.0,
-    "volume_expansion": 84.0,
-    "risk_profile": 22.8,
-    "composite": 64.7
+    "volume_expansion": 51.1,
+    "risk_profile": 39.3,
+    "composite": 63.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 8.31,
-    "vs_ETH": 3.09,
-    "vs_SOL": 3.89,
-    "vs_sector": 2.98
+    "vs_BTC": 24.15,
+    "vs_ETH": 19.51,
+    "vs_SOL": 18.88,
+    "vs_sector": 16.88
    },
    "market": {
-    "price": 0.01311,
-    "change_24h_pct": 7.39,
-    "change_7d_pct": 11.22,
-    "change_30d_pct": -42.27,
-    "volume_24h_usd": 231701,
-    "volume_vs_7d_avg": 2.03,
-    "volatility_atr_1h_pct": 1.72,
-    "spread_pct": 0.229
+    "price": 0.008735,
+    "change_24h_pct": 0.78,
+    "change_7d_pct": 38.83,
+    "change_30d_pct": -36.2,
+    "volume_24h_usd": 2969832,
+    "volume_vs_7d_avg": 1.02,
+    "volatility_atr_1h_pct": 2.2,
+    "spread_pct": 0.0
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $231,701 24h volume"
+     "Low liquidity: $2,969,832 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 29,
+   "ticker": "DOGE",
+   "narrative": "Meme",
+   "signal": "HOLD",
+   "confidence": 63.0,
+   "entry": 0.0502,
+   "stop_loss": 0.0465163,
+   "target_1": 0.0575675,
+   "target_2": 0.064935,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 7.34,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 45.9,
+    "narrative": 62.6,
+    "volume_expansion": 59.7,
+    "risk_profile": 75.1,
+    "composite": 63.0
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 6.11,
+    "vs_ETH": 1.47,
+    "vs_SOL": 0.84,
+    "vs_sector": -1.32
+   },
+   "market": {
+    "price": 0.0502,
+    "change_24h_pct": 6.76,
+    "change_7d_pct": 4.78,
+    "change_30d_pct": -13.72,
+    "volume_24h_usd": 4301230,
+    "volume_vs_7d_avg": 1.22,
+    "volatility_atr_1h_pct": 0.98,
+    "spread_pct": 0.02
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $4,301,230 24h volume"
     ]
    }
   },
   {
    "rank": 30,
-   "ticker": "FIL",
-   "narrative": "DePIN",
+   "ticker": "FARTCOIN",
+   "narrative": "Meme",
    "signal": "HOLD",
-   "confidence": 64.6,
-   "entry": 0.4649,
-   "stop_loss": 0.418696,
-   "target_1": 0.557308,
-   "target_2": 0.649716,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 9.94,
+   "confidence": 62.9,
+   "entry": 0.06798,
+   "stop_loss": 0.0661437,
+   "target_1": 0.07134,
+   "target_2": 0.0753254,
+   "risk_reward": 2.91,
+   "stop_distance_pct": 2.7,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 83.7,
-    "narrative": 39.7,
-    "volume_expansion": 55.2,
-    "risk_profile": 50.0,
-    "composite": 64.6
+    "trend": 60.0,
+    "relative_strength": 75.5,
+    "narrative": 62.6,
+    "volume_expansion": 71.5,
+    "risk_profile": 27.9,
+    "composite": 62.9
    },
    "relative_strength_pct": {
-    "vs_BTC": 13.34,
-    "vs_ETH": 8.13,
-    "vs_SOL": 8.92,
-    "vs_sector": 11.88
+    "vs_BTC": 13.25,
+    "vs_ETH": 8.62,
+    "vs_SOL": 7.98,
+    "vs_sector": 5.82
    },
    "market": {
-    "price": 0.4649,
-    "change_24h_pct": 9.18,
-    "change_7d_pct": 18.42,
-    "change_30d_pct": -19.05,
-    "volume_24h_usd": 574414,
-    "volume_vs_7d_avg": 1.11,
-    "volatility_atr_1h_pct": 1.32,
-    "spread_pct": 0.086
+    "price": 0.06798,
+    "change_24h_pct": -1.25,
+    "change_7d_pct": 22.02,
+    "change_30d_pct": -18.95,
+    "volume_24h_usd": 1228262,
+    "volume_vs_7d_avg": 1.57,
+    "volatility_atr_1h_pct": 1.35,
+    "spread_pct": 1.64
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $574,414 24h volume"
+     "Low liquidity: $1,228,262 24h volume",
+     "Wide spread: 1.64%"
     ]
    }
   },
   {
    "rank": 31,
-   "ticker": "DOGE",
-   "narrative": "Meme",
+   "ticker": "LINK",
+   "narrative": "Real World Assets",
    "signal": "HOLD",
-   "confidence": 64.2,
-   "entry": 0.0501,
-   "stop_loss": 0.0450835,
-   "target_1": 0.0601331,
-   "target_2": 0.0701662,
+   "confidence": 62.5,
+   "entry": 7.954,
+   "stop_loss": 7.63265,
+   "target_1": 8.59671,
+   "target_2": 9.23942,
    "risk_reward": 3.0,
-   "stop_distance_pct": 10.01,
+   "stop_distance_pct": 4.04,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 48.0,
-    "narrative": 63.6,
-    "volume_expansion": 67.6,
-    "risk_profile": 69.0,
-    "composite": 64.2
+    "relative_strength": 65.3,
+    "narrative": 39.4,
+    "volume_expansion": 45.8,
+    "risk_profile": 89.3,
+    "composite": 62.5
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.67,
-    "vs_ETH": 0.45,
-    "vs_SOL": 1.25,
-    "vs_sector": -0.54
+    "vs_BTC": 7.75,
+    "vs_ETH": 3.11,
+    "vs_SOL": 2.48,
+    "vs_sector": 4.45
    },
    "market": {
-    "price": 0.0501,
-    "change_24h_pct": 10.31,
-    "change_7d_pct": 4.88,
-    "change_30d_pct": -13.89,
-    "volume_24h_usd": 5296753,
-    "volume_vs_7d_avg": 1.44,
-    "volatility_atr_1h_pct": 1.06,
-    "spread_pct": 0.06
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 32,
-   "ticker": "YFI",
-   "narrative": "DeFi",
-   "signal": "HOLD",
-   "confidence": 63.7,
-   "entry": 1477.4,
-   "stop_loss": 1371.27,
-   "target_1": 1689.66,
-   "target_2": 1901.92,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 7.18,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 35.7,
-    "narrative": 65.7,
-    "volume_expansion": 88.4,
-    "risk_profile": 58.7,
-    "composite": 63.7
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 4.52,
-    "vs_ETH": -0.7,
-    "vs_SOL": 0.1,
-    "vs_sector": -4.64
-   },
-   "market": {
-    "price": 1477.4,
-    "change_24h_pct": 7.18,
-    "change_7d_pct": 5.05,
-    "change_30d_pct": -12.11,
-    "volume_24h_usd": 210580,
-    "volume_vs_7d_avg": 2.23,
-    "volatility_atr_1h_pct": 0.99,
-    "spread_pct": 0.22
+    "price": 7.954,
+    "change_24h_pct": 2.33,
+    "change_7d_pct": 10.47,
+    "change_30d_pct": -11.57,
+    "volume_24h_usd": 3915817,
+    "volume_vs_7d_avg": 0.92,
+    "volatility_atr_1h_pct": 0.88,
+    "spread_pct": -0.732
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $210,580 24h volume"
+     "Low liquidity: $3,915,817 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 32,
+   "ticker": "IRYS",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 62.4,
+   "entry": 0.01305,
+   "stop_loss": 0.0122086,
+   "target_1": 0.01399,
+   "target_2": 0.0164154,
+   "risk_reward": 2.56,
+   "stop_distance_pct": 6.45,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 63.3,
+    "narrative": 50.0,
+    "volume_expansion": 77.9,
+    "risk_profile": 24.3,
+    "composite": 62.4
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 8.32,
+    "vs_ETH": 3.68,
+    "vs_SOL": 3.05,
+    "vs_sector": 1.04
+   },
+   "market": {
+    "price": 0.01305,
+    "change_24h_pct": 6.18,
+    "change_7d_pct": 8.84,
+    "change_30d_pct": -42.54,
+    "volume_24h_usd": 202501,
+    "volume_vs_7d_avg": 1.79,
+    "volatility_atr_1h_pct": 1.48,
+    "spread_pct": 0.458
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $202,501 24h volume",
+     "Wide spread: 0.46%"
     ]
    }
   },
   {
    "rank": 33,
-   "ticker": "ALGO",
-   "narrative": "Layer 1",
+   "ticker": "FIL",
+   "narrative": "DePIN",
    "signal": "HOLD",
-   "confidence": 62.5,
-   "entry": 0.10632,
-   "stop_loss": 0.0996194,
-   "target_1": 0.119721,
-   "target_2": 0.133122,
+   "confidence": 61.9,
+   "entry": 0.4656,
+   "stop_loss": 0.430934,
+   "target_1": 0.534931,
+   "target_2": 0.604262,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.3,
+   "stop_distance_pct": 7.45,
    "scores": {
-    "trend": 100.0,
-    "relative_strength": 63.3,
-    "narrative": 46.6,
-    "volume_expansion": 25.4,
-    "risk_profile": 35.1,
-    "composite": 62.5
+    "trend": 75.0,
+    "relative_strength": 80.6,
+    "narrative": 38.5,
+    "volume_expansion": 53.9,
+    "risk_profile": 34.3,
+    "composite": 61.9
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.73,
-    "vs_ETH": 1.52,
-    "vs_SOL": 2.31,
-    "vs_sector": 1.87
+    "vs_BTC": 14.35,
+    "vs_ETH": 9.71,
+    "vs_SOL": 9.08,
+    "vs_sector": 11.65
    },
    "market": {
-    "price": 0.10632,
-    "change_24h_pct": 5.36,
-    "change_7d_pct": 9.95,
-    "change_30d_pct": 38.78,
-    "volume_24h_usd": 1671146,
-    "volume_vs_7d_avg": 0.6,
-    "volatility_atr_1h_pct": 1.72,
-    "spread_pct": 0.113
+    "price": 0.4656,
+    "change_24h_pct": 7.45,
+    "change_7d_pct": 18.05,
+    "change_30d_pct": -18.94,
+    "volume_24h_usd": 500410,
+    "volume_vs_7d_avg": 1.08,
+    "volatility_atr_1h_pct": 1.22,
+    "spread_pct": 0.712
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $1,671,146 24h volume"
+     "Low liquidity: $500,410 24h volume",
+     "Wide spread: 0.71%"
     ]
    }
   },
   {
    "rank": 34,
-   "ticker": "ETC",
+   "ticker": "ADA",
    "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 62.3,
-   "entry": 5.015,
-   "stop_loss": 4.66655,
-   "target_1": 5.7119,
-   "target_2": 6.4088,
+   "confidence": 61.1,
+   "entry": 0.13403,
+   "stop_loss": 0.127738,
+   "target_1": 0.146614,
+   "target_2": 0.159198,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.95,
+   "stop_distance_pct": 4.69,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 57.1,
-    "narrative": 46.6,
-    "volume_expansion": 49.2,
-    "risk_profile": 88.2,
-    "composite": 62.3
+    "relative_strength": 54.1,
+    "narrative": 45.0,
+    "volume_expansion": 49.0,
+    "risk_profile": 87.1,
+    "composite": 61.1
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.27,
-    "vs_ETH": 1.05,
-    "vs_SOL": 1.85,
-    "vs_sector": 1.41
+    "vs_BTC": 6.17,
+    "vs_ETH": 1.53,
+    "vs_SOL": 0.9,
+    "vs_sector": 0.68
    },
    "market": {
-    "price": 5.015,
-    "change_24h_pct": 6.64,
-    "change_7d_pct": 8.32,
-    "change_30d_pct": -13.59,
-    "volume_24h_usd": 328491,
+    "price": 0.13403,
+    "change_24h_pct": 3.72,
+    "change_7d_pct": 6.91,
+    "change_30d_pct": -11.68,
+    "volume_24h_usd": 6312606,
     "volume_vs_7d_avg": 0.98,
-    "volatility_atr_1h_pct": 0.87,
-    "spread_pct": 0.04
+    "volatility_atr_1h_pct": 0.89,
+    "spread_pct": -13.796
    },
    "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $328,491 24h volume"
-    ]
+    "passed": true,
+    "reasons": []
    }
   },
   {
    "rank": 35,
-   "ticker": "SKR",
-   "narrative": "Other",
+   "ticker": "LTC",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 61.9,
-   "entry": 0.009358,
-   "stop_loss": 0.00902664,
-   "target_1": 0.0100207,
-   "target_2": 0.0106834,
+   "confidence": 60.6,
+   "entry": 43.258,
+   "stop_loss": 40.7094,
+   "target_1": 48.3551,
+   "target_2": 53.4523,
    "risk_reward": 3.0,
-   "stop_distance_pct": 3.54,
+   "stop_distance_pct": 5.89,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 52.0,
-    "narrative": 50.0,
-    "volume_expansion": 82.8,
-    "risk_profile": 39.3,
-    "composite": 61.9
+    "relative_strength": 64.3,
+    "narrative": 45.0,
+    "volume_expansion": 38.1,
+    "risk_profile": 73.6,
+    "composite": 60.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.8,
-    "vs_ETH": 0.59,
-    "vs_SOL": 1.38,
-    "vs_sector": 0.47
+    "vs_BTC": 8.15,
+    "vs_ETH": 3.51,
+    "vs_SOL": 2.88,
+    "vs_sector": 2.66
    },
    "market": {
-    "price": 0.009358,
-    "change_24h_pct": 1.19,
-    "change_7d_pct": 11.18,
-    "change_30d_pct": -6.91,
-    "volume_24h_usd": 395805,
-    "volume_vs_7d_avg": 1.98,
-    "volatility_atr_1h_pct": 1.15,
-    "spread_pct": 0.418
+    "price": 43.258,
+    "change_24h_pct": 5.24,
+    "change_7d_pct": 9.18,
+    "change_30d_pct": 2.29,
+    "volume_24h_usd": 5675286,
+    "volume_vs_7d_avg": 0.78,
+    "volatility_atr_1h_pct": 1.05,
+    "spread_pct": -18.773
    },
    "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $395,805 24h volume",
-     "Wide spread: 0.42%"
-    ]
+    "passed": true,
+    "reasons": []
    }
   },
   {
    "rank": 36,
-   "ticker": "AAVE",
-   "narrative": "DeFi",
+   "ticker": "SKR",
+   "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 61.5,
-   "entry": 95.92,
-   "stop_loss": 91.8982,
-   "target_1": 103.964,
-   "target_2": 112.007,
+   "confidence": 60.6,
+   "entry": 0.009452,
+   "stop_loss": 0.00902664,
+   "target_1": 0.0103027,
+   "target_2": 0.0111534,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.19,
+   "stop_distance_pct": 4.5,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 40.8,
-    "narrative": 65.7,
-    "volume_expansion": 56.4,
-    "risk_profile": 72.0,
-    "composite": 61.5
+    "relative_strength": 50.0,
+    "narrative": 50.0,
+    "volume_expansion": 83.2,
+    "risk_profile": 31.4,
+    "composite": 60.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.29,
-    "vs_ETH": 0.07,
-    "vs_SOL": 0.86,
-    "vs_sector": -3.87
+    "vs_BTC": 6.37,
+    "vs_ETH": 1.73,
+    "vs_SOL": 1.1,
+    "vs_sector": -0.9
    },
    "market": {
-    "price": 95.92,
-    "change_24h_pct": 3.57,
-    "change_7d_pct": 8.73,
-    "change_30d_pct": -8.32,
-    "volume_24h_usd": 3509865,
-    "volume_vs_7d_avg": 1.14,
-    "volatility_atr_1h_pct": 1.01,
-    "spread_pct": 0.073
+    "price": 0.009452,
+    "change_24h_pct": 0.8,
+    "change_7d_pct": 9.18,
+    "change_30d_pct": -5.98,
+    "volume_24h_usd": 378146,
+    "volume_vs_7d_avg": 2.0,
+    "volatility_atr_1h_pct": 1.27,
+    "spread_pct": 0.909
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $3,509,865 24h volume"
+     "Low liquidity: $378,146 24h volume",
+     "Wide spread: 0.91%"
     ]
    }
   },
   {
    "rank": 37,
-   "ticker": "ADA",
-   "narrative": "Layer 1",
+   "ticker": "ARB",
+   "narrative": "Layer 2",
    "signal": "HOLD",
-   "confidence": 61.4,
-   "entry": 0.134,
-   "stop_loss": 0.124295,
-   "target_1": 0.153409,
-   "target_2": 0.172818,
+   "confidence": 60.6,
+   "entry": 0.1091,
+   "stop_loss": 0.106465,
+   "target_1": 0.11437,
+   "target_2": 0.11964,
    "risk_reward": 3.0,
-   "stop_distance_pct": 7.24,
+   "stop_distance_pct": 2.42,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 51.0,
-    "narrative": 46.6,
-    "volume_expansion": 58.4,
-    "risk_profile": 80.6,
-    "composite": 61.4
+    "trend": 60.0,
+    "relative_strength": 61.2,
+    "narrative": 55.3,
+    "volume_expansion": 83.1,
+    "risk_profile": 37.9,
+    "composite": 60.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.59,
-    "vs_ETH": 0.37,
-    "vs_SOL": 1.17,
-    "vs_sector": 0.72
+    "vs_BTC": 7.55,
+    "vs_ETH": 2.91,
+    "vs_SOL": 2.28,
+    "vs_sector": 1.8
    },
    "market": {
-    "price": 0.134,
-    "change_24h_pct": 6.82,
-    "change_7d_pct": 7.07,
-    "change_30d_pct": -11.64,
-    "volume_24h_usd": 8385565,
-    "volume_vs_7d_avg": 1.19,
-    "volatility_atr_1h_pct": 0.96,
-    "spread_pct": 0.03
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 38,
-   "ticker": "SPK",
-   "narrative": "Other",
-   "signal": "HOLD",
-   "confidence": 61.2,
-   "entry": 0.01452,
-   "stop_loss": 0.0139002,
-   "target_1": 0.0157597,
-   "target_2": 0.0169994,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 4.27,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 73.5,
-    "narrative": 50.0,
-    "volume_expansion": 42.4,
-    "risk_profile": 39.8,
-    "composite": 61.2
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 9.38,
-    "vs_ETH": 4.16,
-    "vs_SOL": 4.95,
-    "vs_sector": 4.04
-   },
-   "market": {
-    "price": 0.01452,
-    "change_24h_pct": 2.91,
-    "change_7d_pct": 15.99,
-    "change_30d_pct": 7.72,
-    "volume_24h_usd": 359386,
-    "volume_vs_7d_avg": 0.85,
-    "volatility_atr_1h_pct": 1.53,
-    "spread_pct": 0.138
+    "price": 0.1091,
+    "change_24h_pct": 1.98,
+    "change_7d_pct": 10.37,
+    "change_30d_pct": -10.65,
+    "volume_24h_usd": 871591,
+    "volume_vs_7d_avg": 1.99,
+    "volatility_atr_1h_pct": 1.11,
+    "spread_pct": 0.678
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $359,386 24h volume"
+     "Low liquidity: $871,591 24h volume",
+     "Wide spread: 0.68%"
+    ]
+   }
+  },
+  {
+   "rank": 38,
+   "ticker": "SPX",
+   "narrative": "Meme",
+   "signal": "HOLD",
+   "confidence": 60.1,
+   "entry": 0.2543,
+   "stop_loss": 0.24278,
+   "target_1": 0.2723,
+   "target_2": 0.30038,
+   "risk_reward": 2.78,
+   "stop_distance_pct": 4.53,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 49.0,
+    "narrative": 62.6,
+    "volume_expansion": 56.9,
+    "risk_profile": 42.9,
+    "composite": 60.1
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 6.36,
+    "vs_ETH": 1.72,
+    "vs_SOL": 1.09,
+    "vs_sector": -1.07
+   },
+   "market": {
+    "price": 0.2543,
+    "change_24h_pct": 3.0,
+    "change_7d_pct": 7.71,
+    "change_30d_pct": -16.18,
+    "volume_24h_usd": 211958,
+    "volume_vs_7d_avg": 1.15,
+    "volatility_atr_1h_pct": 1.05,
+    "spread_pct": 2.584
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $211,958 24h volume",
+     "Wide spread: 2.58%"
     ]
    }
   },
   {
    "rank": 39,
-   "ticker": "WIF",
+   "ticker": "PENGU",
    "narrative": "Meme",
    "signal": "HOLD",
-   "confidence": 60.9,
-   "entry": 0.12041,
-   "stop_loss": 0.110336,
-   "target_1": 0.13266,
-   "target_2": 0.160708,
-   "risk_reward": 2.61,
-   "stop_distance_pct": 8.37,
+   "confidence": 59.0,
+   "entry": 0.003417,
+   "stop_loss": 0.00323873,
+   "target_1": 0.003619,
+   "target_2": 0.0041301,
+   "risk_reward": 2.57,
+   "stop_distance_pct": 5.22,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 53.1,
-    "narrative": 63.6,
-    "volume_expansion": 48.9,
-    "risk_profile": 50.6,
-    "composite": 60.9
+    "trend": 55.0,
+    "relative_strength": 48.0,
+    "narrative": 62.6,
+    "volume_expansion": 60.9,
+    "risk_profile": 88.6,
+    "composite": 59.0
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.04,
-    "vs_ETH": 0.82,
-    "vs_SOL": 1.62,
-    "vs_sector": -0.17
+    "vs_BTC": 6.34,
+    "vs_ETH": 1.71,
+    "vs_SOL": 1.08,
+    "vs_sector": -1.09
    },
    "market": {
-    "price": 0.12041,
-    "change_24h_pct": 7.87,
-    "change_7d_pct": 7.12,
-    "change_30d_pct": -8.45,
-    "volume_24h_usd": 678602,
-    "volume_vs_7d_avg": 0.98,
-    "volatility_atr_1h_pct": 1.26,
-    "spread_pct": 0.108
+    "price": 0.003417,
+    "change_24h_pct": 4.94,
+    "change_7d_pct": 6.38,
+    "change_30d_pct": -25.59,
+    "volume_24h_usd": 393754,
+    "volume_vs_7d_avg": 1.25,
+    "volatility_atr_1h_pct": 0.88,
+    "spread_pct": -0.354
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $678,602 24h volume"
+     "Low liquidity: $393,754 24h volume"
     ]
    }
   },
   {
    "rank": 40,
-   "ticker": "BNKR",
+   "ticker": "PYTH",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 60.6,
-   "entry": 0.000176,
-   "stop_loss": 0.00015488,
-   "target_1": 0.00021824,
-   "target_2": 0.00026048,
+   "confidence": 58.4,
+   "entry": 0.04407,
+   "stop_loss": 0.0408945,
+   "target_1": 0.050421,
+   "target_2": 0.056772,
    "risk_reward": 3.0,
-   "stop_distance_pct": 12.0,
+   "stop_distance_pct": 7.21,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 59.2,
+    "relative_strength": 55.1,
     "narrative": 50.0,
-    "volume_expansion": 77.7,
-    "risk_profile": 16.6,
-    "composite": 60.6
+    "volume_expansion": 55.3,
+    "risk_profile": 38.6,
+    "composite": 58.4
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.57,
-    "vs_ETH": 1.36,
-    "vs_SOL": 2.15,
-    "vs_sector": 1.24
+    "vs_BTC": 6.88,
+    "vs_ETH": 2.25,
+    "vs_SOL": 1.61,
+    "vs_sector": -0.39
    },
    "market": {
-    "price": 0.000176,
-    "change_24h_pct": 14.05,
-    "change_7d_pct": 3.89,
-    "change_30d_pct": -18.01,
-    "volume_24h_usd": 210988,
-    "volume_vs_7d_avg": 1.78,
-    "volatility_atr_1h_pct": 1.72,
-    "spread_pct": 0.284
+    "price": 0.04407,
+    "change_24h_pct": 6.19,
+    "change_7d_pct": 6.45,
+    "change_30d_pct": -17.27,
+    "volume_24h_usd": 170942,
+    "volume_vs_7d_avg": 1.12,
+    "volatility_atr_1h_pct": 1.1,
+    "spread_pct": 2.258
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $210,988 24h volume"
+     "Low liquidity: $170,942 24h volume",
+     "Wide spread: 2.26%"
     ]
    }
   },
   {
    "rank": 41,
-   "ticker": "PYTH",
-   "narrative": "Other",
+   "ticker": "WIF",
+   "narrative": "Meme",
    "signal": "HOLD",
-   "confidence": 60.6,
-   "entry": 0.04383,
-   "stop_loss": 0.0395612,
-   "target_1": 0.0523676,
-   "target_2": 0.0609052,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 9.74,
+   "confidence": 58.4,
+   "entry": 0.12023,
+   "stop_loss": 0.111828,
+   "target_1": 0.13266,
+   "target_2": 0.153838,
+   "risk_reward": 2.74,
+   "stop_distance_pct": 6.99,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 56.1,
-    "narrative": 50.0,
-    "volume_expansion": 62.3,
-    "risk_profile": 47.0,
-    "composite": 60.6
+    "relative_strength": 53.1,
+    "narrative": 62.6,
+    "volume_expansion": 43.3,
+    "risk_profile": 36.4,
+    "composite": 58.4
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.31,
-    "vs_ETH": 1.1,
-    "vs_SOL": 1.89,
-    "vs_sector": 0.98
+    "vs_BTC": 6.57,
+    "vs_ETH": 1.93,
+    "vs_SOL": 1.3,
+    "vs_sector": -0.86
    },
    "market": {
-    "price": 0.04383,
-    "change_24h_pct": 9.66,
-    "change_7d_pct": 6.38,
-    "change_30d_pct": -17.72,
-    "volume_24h_usd": 196076,
-    "volume_vs_7d_avg": 1.29,
-    "volatility_atr_1h_pct": 1.24,
-    "spread_pct": 0.159
+    "price": 0.12023,
+    "change_24h_pct": 6.11,
+    "change_7d_pct": 5.98,
+    "change_30d_pct": -8.58,
+    "volume_24h_usd": 530175,
+    "volume_vs_7d_avg": 0.87,
+    "volatility_atr_1h_pct": 1.16,
+    "spread_pct": 1.033
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $196,076 24h volume"
+     "Low liquidity: $530,175 24h volume",
+     "Wide spread: 1.03%"
     ]
    }
   },
   {
    "rank": 42,
-   "ticker": "SUI",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 60.3,
-   "entry": 0.6123,
-   "stop_loss": 0.564862,
-   "target_1": 0.707177,
-   "target_2": 0.802054,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 7.75,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 43.9,
-    "narrative": 46.6,
-    "volume_expansion": 66.4,
-    "risk_profile": 75.3,
-    "composite": 60.3
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 4.39,
-    "vs_ETH": -0.83,
-    "vs_SOL": -0.03,
-    "vs_sector": -0.47
-   },
-   "market": {
-    "price": 0.6123,
-    "change_24h_pct": 7.69,
-    "change_7d_pct": 4.49,
-    "change_30d_pct": -13.67,
-    "volume_24h_usd": 5531132,
-    "volume_vs_7d_avg": 1.41,
-    "volatility_atr_1h_pct": 1.02,
-    "spread_pct": 0.033
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 43,
-   "ticker": "LTC",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 60.2,
-   "entry": 43.262,
-   "stop_loss": 40.1453,
-   "target_1": 49.4955,
-   "target_2": 55.7289,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 7.2,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 61.2,
-    "narrative": 46.6,
-    "volume_expansion": 41.3,
-    "risk_profile": 68.9,
-    "composite": 60.2
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 6.56,
-    "vs_ETH": 1.34,
-    "vs_SOL": 2.14,
-    "vs_sector": 1.7
-   },
-   "market": {
-    "price": 43.262,
-    "change_24h_pct": 5.91,
-    "change_7d_pct": 9.29,
-    "change_30d_pct": 2.24,
-    "volume_24h_usd": 6832943,
-    "volume_vs_7d_avg": 0.83,
-    "volatility_atr_1h_pct": 1.07,
-    "spread_pct": 0.046
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 44,
-   "ticker": "PONS",
+   "ticker": "ZRO",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 60.2,
-   "entry": 0.151,
-   "stop_loss": 0.139002,
-   "target_1": 0.1638,
-   "target_2": 0.198994,
-   "risk_reward": 2.53,
-   "stop_distance_pct": 7.95,
+   "confidence": 57.7,
+   "entry": 0.7295,
+   "stop_loss": 0.657894,
+   "target_1": 0.872712,
+   "target_2": 1.01592,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 9.82,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 66.3,
+    "trend": 55.0,
+    "relative_strength": 70.4,
     "narrative": 50.0,
-    "volume_expansion": 60.9,
-    "risk_profile": 19.6,
-    "composite": 60.2
+    "volume_expansion": 55.9,
+    "risk_profile": 52.1,
+    "composite": 57.7
    },
    "relative_strength_pct": {
-    "vs_BTC": 7.76,
-    "vs_ETH": 2.55,
-    "vs_SOL": 3.34,
-    "vs_sector": 2.43
+    "vs_BTC": 11.14,
+    "vs_ETH": 6.51,
+    "vs_SOL": 5.87,
+    "vs_sector": 3.87
    },
    "market": {
-    "price": 0.151,
-    "change_24h_pct": 5.96,
-    "change_7d_pct": 11.27,
-    "change_30d_pct": 32.23,
-    "volume_24h_usd": 2126587,
-    "volume_vs_7d_avg": 1.25,
-    "volatility_atr_1h_pct": 2.96,
-    "spread_pct": 0.132
+    "price": 0.7295,
+    "change_24h_pct": 8.99,
+    "change_7d_pct": 11.68,
+    "change_30d_pct": -44.26,
+    "volume_24h_usd": 595054,
+    "volume_vs_7d_avg": 1.13,
+    "volatility_atr_1h_pct": 1.54,
+    "spread_pct": -0.362
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $2,126,587 24h volume"
+     "Low liquidity: $595,054 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 43,
+   "ticker": "WLFI",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 57.4,
+   "entry": 0.00746,
+   "stop_loss": 0.00657695,
+   "target_1": 0.0092261,
+   "target_2": 0.0109922,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 11.84,
+   "scores": {
+    "trend": 55.0,
+    "relative_strength": 76.5,
+    "narrative": 50.0,
+    "volume_expansion": 48.4,
+    "risk_profile": 45.0,
+    "composite": 57.4
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 13.75,
+    "vs_ETH": 9.11,
+    "vs_SOL": 8.48,
+    "vs_sector": 6.47
+   },
+   "market": {
+    "price": 0.00746,
+    "change_24h_pct": 12.18,
+    "change_7d_pct": 13.89,
+    "change_30d_pct": -83.94,
+    "volume_24h_usd": 848249,
+    "volume_vs_7d_avg": 0.97,
+    "volatility_atr_1h_pct": 1.77,
+    "spread_pct": -0.981
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $848,249 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 44,
+   "ticker": "SPK",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 56.9,
+   "entry": 0.01451,
+   "stop_loss": 0.0140394,
+   "target_1": 0.0154511,
+   "target_2": 0.0163922,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 3.24,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 67.3,
+    "narrative": 50.0,
+    "volume_expansion": 31.1,
+    "risk_profile": 29.3,
+    "composite": 56.9
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 10.47,
+    "vs_ETH": 5.84,
+    "vs_SOL": 5.2,
+    "vs_sector": 3.2
+   },
+   "market": {
+    "price": 0.01451,
+    "change_24h_pct": 1.82,
+    "change_7d_pct": 15.34,
+    "change_30d_pct": 7.72,
+    "volume_24h_usd": 282262,
+    "volume_vs_7d_avg": 0.68,
+    "volatility_atr_1h_pct": 1.29,
+    "spread_pct": 6.563
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $282,262 24h volume",
+     "Wide spread: 6.56%"
     ]
    }
   },
   {
    "rank": 45,
-   "ticker": "HYPE",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 60.1,
-   "entry": 65.99,
-   "stop_loss": 62.7049,
-   "target_1": 72.5602,
-   "target_2": 79.1304,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 4.98,
-   "scores": {
-    "trend": 75.0,
-    "relative_strength": 54.1,
-    "narrative": 46.6,
-    "volume_expansion": 51.6,
-    "risk_profile": 69.8,
-    "composite": 60.1
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 6.05,
-    "vs_ETH": 0.83,
-    "vs_SOL": 1.63,
-    "vs_sector": 1.19
-   },
-   "market": {
-    "price": 65.99,
-    "change_24h_pct": 4.04,
-    "change_7d_pct": 9.69,
-    "change_30d_pct": -1.03,
-    "volume_24h_usd": 30720337,
-    "volume_vs_7d_avg": 1.03,
-    "volatility_atr_1h_pct": 1.08,
-    "spread_pct": 0.03
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 46,
-   "ticker": "ZRO",
+   "ticker": "ASTER",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 58.8,
-   "entry": 0.7305,
-   "stop_loss": 0.651526,
-   "target_1": 0.888448,
-   "target_2": 1.0464,
+   "confidence": 56.7,
+   "entry": 0.4097,
+   "stop_loss": 0.395214,
+   "target_1": 0.438672,
+   "target_2": 0.467644,
    "risk_reward": 3.0,
-   "stop_distance_pct": 10.81,
+   "stop_distance_pct": 3.54,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 78.6,
+    "relative_strength": 33.7,
     "narrative": 50.0,
-    "volume_expansion": 59.1,
-    "risk_profile": 38.4,
-    "composite": 58.8
+    "volume_expansion": 82.1,
+    "risk_profile": 94.3,
+    "composite": 56.7
    },
    "relative_strength_pct": {
-    "vs_BTC": 12.1,
-    "vs_ETH": 6.88,
-    "vs_SOL": 7.68,
-    "vs_sector": 6.76
+    "vs_BTC": 3.79,
+    "vs_ETH": -0.85,
+    "vs_SOL": -1.48,
+    "vs_sector": -3.48
    },
    "market": {
-    "price": 0.7305,
-    "change_24h_pct": 11.09,
-    "change_7d_pct": 15.08,
-    "change_30d_pct": -44.23,
-    "volume_24h_usd": 782591,
-    "volume_vs_7d_avg": 1.21,
-    "volatility_atr_1h_pct": 1.61,
-    "spread_pct": 0.123
+    "price": 0.4097,
+    "change_24h_pct": 2.71,
+    "change_7d_pct": 3.62,
+    "change_30d_pct": -19.96,
+    "volume_24h_usd": 175369,
+    "volume_vs_7d_avg": 1.95,
+    "volatility_atr_1h_pct": 0.84,
+    "spread_pct": -1.258
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $782,591 24h volume"
+     "Low liquidity: $175,369 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 46,
+   "ticker": "BNKR",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 56.1,
+   "entry": 0.0001765,
+   "stop_loss": 0.000160394,
+   "target_1": 0.000208712,
+   "target_2": 0.000240924,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 9.13,
+   "scores": {
+    "trend": 75.0,
+    "relative_strength": 42.9,
+    "narrative": 50.0,
+    "volume_expansion": 71.7,
+    "risk_profile": 21.4,
+    "composite": 56.1
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 5.64,
+    "vs_ETH": 1.01,
+    "vs_SOL": 0.38,
+    "vs_sector": -1.63
+   },
+   "market": {
+    "price": 0.0001765,
+    "change_24h_pct": 8.22,
+    "change_7d_pct": 3.04,
+    "change_30d_pct": -17.87,
+    "volume_24h_usd": 178477,
+    "volume_vs_7d_avg": 1.57,
+    "volatility_atr_1h_pct": 1.54,
+    "spread_pct": 0.339
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $178,477 24h volume",
+     "Wide spread: 0.34%"
     ]
    }
   },
@@ -2297,42 +2326,42 @@
    "ticker": "DRV",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 57.2,
-   "entry": 0.35131,
-   "stop_loss": 0.344668,
-   "target_1": 0.364594,
-   "target_2": 0.377878,
+   "confidence": 56.1,
+   "entry": 0.34912,
+   "stop_loss": 0.342826,
+   "target_1": 0.361708,
+   "target_2": 0.374297,
    "risk_reward": 3.0,
-   "stop_distance_pct": 1.89,
+   "stop_distance_pct": 1.8,
    "scores": {
     "trend": 60.0,
-    "relative_strength": 75.5,
+    "relative_strength": 73.5,
     "narrative": 50.0,
-    "volume_expansion": 29.4,
-    "risk_profile": 58.6,
-    "composite": 57.2
+    "volume_expansion": 28.0,
+    "risk_profile": 55.0,
+    "composite": 56.1
    },
    "relative_strength_pct": {
-    "vs_BTC": 10.65,
-    "vs_ETH": 5.43,
-    "vs_SOL": 6.22,
-    "vs_sector": 5.31
+    "vs_BTC": 11.77,
+    "vs_ETH": 7.13,
+    "vs_SOL": 6.5,
+    "vs_sector": 4.5
    },
    "market": {
-    "price": 0.35131,
-    "change_24h_pct": 0.89,
-    "change_7d_pct": 19.45,
-    "change_30d_pct": 34.43,
-    "volume_24h_usd": 373616,
-    "volume_vs_7d_avg": 0.65,
+    "price": 0.34912,
+    "change_24h_pct": -0.09,
+    "change_7d_pct": 18.78,
+    "change_30d_pct": 34.06,
+    "volume_24h_usd": 321069,
+    "volume_vs_7d_avg": 0.63,
     "volatility_atr_1h_pct": 0.9,
-    "spread_pct": 0.345
+    "spread_pct": 1.011
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $373,616 24h volume",
-     "Wide spread: 0.35%"
+     "Low liquidity: $321,069 24h volume",
+     "Wide spread: 1.01%"
     ]
    }
   },
@@ -2341,1501 +2370,1523 @@
    "ticker": "DOT",
    "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 56.8,
-   "entry": 0.5921,
-   "stop_loss": 0.567349,
-   "target_1": 0.641602,
-   "target_2": 0.691104,
+   "confidence": 56.0,
+   "entry": 0.5933,
+   "stop_loss": 0.57511,
+   "target_1": 0.62968,
+   "target_2": 0.66606,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.18,
+   "stop_distance_pct": 3.07,
    "scores": {
     "trend": 75.0,
-    "relative_strength": 49.0,
-    "narrative": 46.6,
-    "volume_expansion": 29.0,
-    "risk_profile": 84.2,
-    "composite": 56.8
+    "relative_strength": 57.1,
+    "narrative": 45.0,
+    "volume_expansion": 26.8,
+    "risk_profile": 62.1,
+    "composite": 56.0
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.37,
-    "vs_ETH": 0.16,
-    "vs_SOL": 0.95,
-    "vs_sector": 0.51
+    "vs_BTC": 6.92,
+    "vs_ETH": 2.28,
+    "vs_SOL": 1.65,
+    "vs_sector": 1.43
    },
    "market": {
-    "price": 0.5921,
-    "change_24h_pct": 3.1,
-    "change_7d_pct": 9.19,
-    "change_30d_pct": -17.2,
-    "volume_24h_usd": 636199,
-    "volume_vs_7d_avg": 0.65,
-    "volatility_atr_1h_pct": 0.89,
-    "spread_pct": 0.051
+    "price": 0.5933,
+    "change_24h_pct": 2.28,
+    "change_7d_pct": 9.12,
+    "change_30d_pct": -16.96,
+    "volume_24h_usd": 552952,
+    "volume_vs_7d_avg": 0.62,
+    "volatility_atr_1h_pct": 0.86,
+    "spread_pct": 1.534
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $636,199 24h volume"
+     "Low liquidity: $552,952 24h volume",
+     "Wide spread: 1.53%"
     ]
    }
   },
   {
    "rank": 49,
-   "ticker": "PENGU",
-   "narrative": "Meme",
+   "ticker": "AVAX",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 56.8,
-   "entry": 0.00341,
-   "stop_loss": 0.00321584,
-   "target_1": 0.003619,
-   "target_2": 0.00418664,
-   "risk_reward": 2.54,
-   "stop_distance_pct": 5.69,
+   "confidence": 55.9,
+   "entry": 6.128,
+   "stop_loss": 5.92224,
+   "target_1": 6.53952,
+   "target_2": 6.95104,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 3.36,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 41.8,
-    "narrative": 63.6,
-    "volume_expansion": 59.7,
-    "risk_profile": 81.2,
-    "composite": 56.8
+    "trend": 75.0,
+    "relative_strength": 40.8,
+    "narrative": 45.0,
+    "volume_expansion": 29.6,
+    "risk_profile": 97.9,
+    "composite": 55.9
    },
    "relative_strength_pct": {
-    "vs_BTC": 4.59,
-    "vs_ETH": -0.63,
-    "vs_SOL": 0.17,
-    "vs_sector": -1.62
+    "vs_BTC": 4.89,
+    "vs_ETH": 0.26,
+    "vs_SOL": -0.38,
+    "vs_sector": -0.59
    },
    "market": {
-    "price": 0.00341,
-    "change_24h_pct": 4.83,
-    "change_7d_pct": 6.73,
-    "change_30d_pct": -25.72,
-    "volume_24h_usd": 522580,
-    "volume_vs_7d_avg": 1.22,
-    "volatility_atr_1h_pct": 0.89,
-    "spread_pct": 0.088
+    "price": 6.128,
+    "change_24h_pct": 2.27,
+    "change_7d_pct": 5.75,
+    "change_30d_pct": -12.27,
+    "volume_24h_usd": 1232713,
+    "volume_vs_7d_avg": 0.65,
+    "volatility_atr_1h_pct": 0.71,
+    "spread_pct": -0.803
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $522,580 24h volume"
+     "Low liquidity: $1,232,713 24h volume"
     ]
    }
   },
   {
    "rank": 50,
-   "ticker": "AVAX",
-   "narrative": "Layer 1",
+   "ticker": "AAVE",
+   "narrative": "DeFi",
    "signal": "HOLD",
-   "confidence": 55.9,
-   "entry": 6.157,
-   "stop_loss": 5.87946,
-   "target_1": 6.71209,
-   "target_2": 7.26718,
+   "confidence": 55.3,
+   "entry": 95.73,
+   "stop_loss": 93.6992,
+   "target_1": 99.7917,
+   "target_2": 103.853,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.51,
+   "stop_distance_pct": 2.12,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 38.8,
-    "narrative": 46.6,
-    "volume_expansion": 32.5,
-    "risk_profile": 95.3,
-    "composite": 55.9
+    "trend": 60.0,
+    "relative_strength": 36.7,
+    "narrative": 64.7,
+    "volume_expansion": 47.1,
+    "risk_profile": 80.7,
+    "composite": 55.3
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.83,
-    "vs_ETH": -1.39,
-    "vs_SOL": -0.59,
-    "vs_sector": -1.03
+    "vs_BTC": 5.3,
+    "vs_ETH": 0.66,
+    "vs_SOL": 0.03,
+    "vs_sector": -5.04
    },
    "market": {
-    "price": 6.157,
-    "change_24h_pct": 3.9,
-    "change_7d_pct": 6.09,
-    "change_30d_pct": -11.94,
-    "volume_24h_usd": 1620212,
-    "volume_vs_7d_avg": 0.69,
-    "volatility_atr_1h_pct": 0.7,
-    "spread_pct": 0.032
+    "price": 95.73,
+    "change_24h_pct": 0.53,
+    "change_7d_pct": 7.59,
+    "change_30d_pct": -8.5,
+    "volume_24h_usd": 2679049,
+    "volume_vs_7d_avg": 0.94,
+    "volatility_atr_1h_pct": 0.94,
+    "spread_pct": -0.273
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $1,620,212 24h volume"
+     "Low liquidity: $2,679,049 24h volume"
     ]
    }
   },
   {
    "rank": 51,
-   "ticker": "CRV",
-   "narrative": "DeFi",
+   "ticker": "VTHO",
+   "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 55.8,
-   "entry": 0.1357,
-   "stop_loss": 0.127061,
-   "target_1": 0.152977,
-   "target_2": 0.170254,
+   "confidence": 54.7,
+   "entry": 0.00037039,
+   "stop_loss": 0.000352986,
+   "target_1": 0.000405198,
+   "target_2": 0.000440005,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.37,
+   "stop_distance_pct": 4.7,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 42.9,
-    "narrative": 65.7,
-    "volume_expansion": 50.0,
-    "risk_profile": 79.1,
-    "composite": 55.8
+    "trend": 75.0,
+    "relative_strength": 58.2,
+    "narrative": 50.0,
+    "volume_expansion": 9.5,
+    "risk_profile": 62.9,
+    "composite": 54.7
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.42,
-    "vs_ETH": 0.2,
-    "vs_SOL": 1.0,
-    "vs_sector": -3.74
+    "vs_BTC": 7.44,
+    "vs_ETH": 2.8,
+    "vs_SOL": 2.17,
+    "vs_sector": 0.16
    },
    "market": {
-    "price": 0.1357,
-    "change_24h_pct": 5.94,
-    "change_7d_pct": 7.37,
-    "change_30d_pct": -29.54,
-    "volume_24h_usd": 570757,
-    "volume_vs_7d_avg": 1.0,
-    "volatility_atr_1h_pct": 0.93,
-    "spread_pct": 0.074
+    "price": 0.00037039,
+    "change_24h_pct": 4.38,
+    "change_7d_pct": 8.58,
+    "change_30d_pct": -15.08,
+    "volume_24h_usd": 209374,
+    "volume_vs_7d_avg": 0.43,
+    "volatility_atr_1h_pct": 0.86,
+    "spread_pct": 0.701
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $570,757 24h volume"
+     "Low liquidity: $209,374 24h volume",
+     "Wide spread: 0.70%"
     ]
    }
   },
   {
    "rank": 52,
-   "ticker": "DATA",
-   "narrative": "Other",
+   "ticker": "SHIB",
+   "narrative": "Meme",
    "signal": "HOLD",
-   "confidence": 55.8,
-   "entry": 0.0618,
-   "stop_loss": 0.0560185,
-   "target_1": 0.073363,
-   "target_2": 0.084926,
+   "confidence": 54.7,
+   "entry": 3.31e-06,
+   "stop_loss": 3.1641e-06,
+   "target_1": 3.6018e-06,
+   "target_2": 3.8936e-06,
    "risk_reward": 3.0,
-   "stop_distance_pct": 9.36,
+   "stop_distance_pct": 4.41,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 77.6,
-    "narrative": 50.0,
-    "volume_expansion": 48.0,
-    "risk_profile": 26.7,
-    "composite": 55.8
+    "relative_strength": 27.6,
+    "narrative": 62.6,
+    "volume_expansion": 60.9,
+    "risk_profile": 96.4,
+    "composite": 54.7
    },
    "relative_strength_pct": {
-    "vs_BTC": 11.32,
-    "vs_ETH": 6.1,
-    "vs_SOL": 6.89,
-    "vs_sector": 5.98
+    "vs_BTC": 3.34,
+    "vs_ETH": -1.3,
+    "vs_SOL": -1.93,
+    "vs_sector": -4.09
    },
    "market": {
-    "price": 0.0618,
-    "change_24h_pct": 9.4,
-    "change_7d_pct": 14.9,
-    "change_30d_pct": -31.1,
-    "volume_24h_usd": 395353,
-    "volume_vs_7d_avg": 0.96,
-    "volatility_atr_1h_pct": 1.84,
-    "spread_pct": 0.162
+    "price": 3.31e-06,
+    "change_24h_pct": 3.76,
+    "change_7d_pct": 2.16,
+    "change_30d_pct": -12.43,
+    "volume_24h_usd": 234806,
+    "volume_vs_7d_avg": 1.25,
+    "volatility_atr_1h_pct": 0.81,
+    "spread_pct": -27.128
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $395,353 24h volume"
+     "Low liquidity: $234,806 24h volume"
     ]
    }
   },
   {
    "rank": 53,
-   "ticker": "JASMY",
+   "ticker": "FIGHT",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 55.7,
-   "entry": 0.0028607,
-   "stop_loss": 0.00273307,
-   "target_1": 0.00311597,
-   "target_2": 0.00337124,
+   "confidence": 53.9,
+   "entry": 0.0365,
+   "stop_loss": 0.0333325,
+   "target_1": 0.042835,
+   "target_2": 0.04917,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.46,
+   "stop_distance_pct": 8.68,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 32.7,
+    "trend": 60.0,
+    "relative_strength": 89.8,
     "narrative": 50.0,
-    "volume_expansion": 64.5,
-    "risk_profile": 53.7,
-    "composite": 55.7
+    "volume_expansion": 21.2,
+    "risk_profile": 2.9,
+    "composite": 53.9
    },
    "relative_strength_pct": {
-    "vs_BTC": 2.8,
-    "vs_ETH": -2.42,
-    "vs_SOL": -1.62,
-    "vs_sector": -2.53
+    "vs_BTC": 18.66,
+    "vs_ETH": 14.03,
+    "vs_SOL": 13.39,
+    "vs_sector": 11.39
    },
    "market": {
-    "price": 0.0028607,
-    "change_24h_pct": 3.84,
-    "change_7d_pct": 4.41,
-    "change_30d_pct": -10.04,
-    "volume_24h_usd": 214094,
-    "volume_vs_7d_avg": 1.35,
-    "volatility_atr_1h_pct": 1.04,
-    "spread_pct": 0.227
+    "price": 0.0365,
+    "change_24h_pct": -1.27,
+    "change_7d_pct": 31.06,
+    "change_30d_pct": 1133.11,
+    "volume_24h_usd": 577679,
+    "volume_vs_7d_avg": 0.55,
+    "volatility_atr_1h_pct": 3.21,
+    "spread_pct": 0.793
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $214,094 24h volume"
+     "Low liquidity: $577,679 24h volume",
+     "Wide spread: 0.79%"
     ]
    }
   },
   {
    "rank": 54,
-   "ticker": "OP",
-   "narrative": "Layer 2",
+   "ticker": "TRUMP",
+   "narrative": "Meme",
    "signal": "HOLD",
-   "confidence": 55.0,
-   "entry": 0.06483,
-   "stop_loss": 0.0635706,
-   "target_1": 0.0673489,
-   "target_2": 0.0698678,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 1.94,
+   "confidence": 53.5,
+   "entry": 0.7956,
+   "stop_loss": 0.747942,
+   "target_1": 0.8584,
+   "target_2": 0.986234,
+   "risk_reward": 2.66,
+   "stop_distance_pct": 5.99,
    "scores": {
-    "trend": 40.0,
-    "relative_strength": 34.7,
-    "narrative": 57.7,
-    "volume_expansion": 100.0,
-    "risk_profile": 78.0,
-    "composite": 55.0
+    "trend": 75.0,
+    "relative_strength": 59.2,
+    "narrative": 62.6,
+    "volume_expansion": 3.0,
+    "risk_profile": 32.1,
+    "composite": 53.5
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.19,
-    "vs_ETH": -2.03,
-    "vs_SOL": -1.23,
-    "vs_sector": -3.11
+    "vs_BTC": 7.53,
+    "vs_ETH": 2.89,
+    "vs_SOL": 2.26,
+    "vs_sector": 0.1
    },
    "market": {
-    "price": 0.06483,
-    "change_24h_pct": 0.98,
-    "change_7d_pct": 6.96,
-    "change_30d_pct": -13.35,
-    "volume_24h_usd": 527780,
-    "volume_vs_7d_avg": 3.57,
-    "volatility_atr_1h_pct": 0.94,
-    "spread_pct": 0.077
+    "price": 0.7956,
+    "change_24h_pct": 5.69,
+    "change_7d_pct": 7.86,
+    "change_30d_pct": -16.31,
+    "volume_24h_usd": 577351,
+    "volume_vs_7d_avg": 0.38,
+    "volatility_atr_1h_pct": 1.25,
+    "spread_pct": 0.466
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $527,780 24h volume"
+     "Low liquidity: $577,351 24h volume",
+     "Wide spread: 0.47%"
     ]
    }
   },
   {
    "rank": 55,
-   "ticker": "SEI",
-   "narrative": "Layer 1",
+   "ticker": "CRV",
+   "narrative": "DeFi",
    "signal": "HOLD",
-   "confidence": 53.7,
-   "entry": 0.0314,
-   "stop_loss": 0.0294321,
-   "target_1": 0.0353358,
-   "target_2": 0.0392716,
+   "confidence": 53.0,
+   "entry": 0.1359,
+   "stop_loss": 0.129848,
+   "target_1": 0.148005,
+   "target_2": 0.16011,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.27,
+   "stop_distance_pct": 4.45,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 45.9,
-    "narrative": 46.6,
-    "volume_expansion": 59.4,
-    "risk_profile": 74.7,
-    "composite": 53.7
+    "relative_strength": 41.8,
+    "narrative": 64.7,
+    "volume_expansion": 49.5,
+    "risk_profile": 56.4,
+    "composite": 53.0
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.1,
-    "vs_ETH": -0.11,
-    "vs_SOL": 0.68,
-    "vs_sector": 0.24
+    "vs_BTC": 6.22,
+    "vs_ETH": 1.58,
+    "vs_SOL": 0.95,
+    "vs_sector": -4.12
    },
    "market": {
-    "price": 0.0314,
-    "change_24h_pct": 5.42,
-    "change_7d_pct": 7.19,
-    "change_30d_pct": -17.63,
-    "volume_24h_usd": 261384,
-    "volume_vs_7d_avg": 1.22,
-    "volatility_atr_1h_pct": 0.96,
-    "spread_pct": 0.096
+    "price": 0.1359,
+    "change_24h_pct": 3.82,
+    "change_7d_pct": 6.92,
+    "change_30d_pct": -29.33,
+    "volume_24h_usd": 540029,
+    "volume_vs_7d_avg": 0.99,
+    "volatility_atr_1h_pct": 0.9,
+    "spread_pct": 0.443
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $261,384 24h volume"
+     "Low liquidity: $540,029 24h volume",
+     "Wide spread: 0.44%"
     ]
    }
   },
   {
    "rank": 56,
-   "ticker": "JTO",
-   "narrative": "DeFi",
+   "ticker": "OP",
+   "narrative": "Layer 2",
    "signal": "HOLD",
-   "confidence": 53.6,
-   "entry": 0.158,
-   "stop_loss": 0.148553,
-   "target_1": 0.176893,
-   "target_2": 0.195786,
+   "confidence": 52.8,
+   "entry": 0.06402,
+   "stop_loss": 0.0628225,
+   "target_1": 0.066415,
+   "target_2": 0.06881,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.98,
+   "stop_distance_pct": 1.87,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 30.6,
-    "narrative": 65.7,
-    "volume_expansion": 71.7,
-    "risk_profile": 55.9,
-    "composite": 53.6
+    "trend": 40.0,
+    "relative_strength": 26.5,
+    "narrative": 55.3,
+    "volume_expansion": 100.0,
+    "risk_profile": 81.4,
+    "composite": 52.8
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.43,
-    "vs_ETH": -1.79,
-    "vs_SOL": -0.99,
-    "vs_sector": -5.73
+    "vs_BTC": 2.68,
+    "vs_ETH": -1.96,
+    "vs_SOL": -2.59,
+    "vs_sector": -3.08
    },
    "market": {
-    "price": 0.158,
-    "change_24h_pct": 5.48,
-    "change_7d_pct": 4.37,
-    "change_30d_pct": -37.22,
-    "volume_24h_usd": 427589,
-    "volume_vs_7d_avg": 1.57,
-    "volatility_atr_1h_pct": 1.16,
-    "spread_pct": 0.127
+    "price": 0.06402,
+    "change_24h_pct": -1.51,
+    "change_7d_pct": 4.57,
+    "change_30d_pct": -14.55,
+    "volume_24h_usd": 562664,
+    "volume_vs_7d_avg": 3.85,
+    "volatility_atr_1h_pct": 0.94,
+    "spread_pct": -0.345
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $427,589 24h volume"
+     "Low liquidity: $562,664 24h volume"
     ]
    }
   },
   {
    "rank": 57,
-   "ticker": "VTHO",
-   "narrative": "Other",
+   "ticker": "HYPE",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 53.6,
-   "entry": 0.00036891,
-   "stop_loss": 0.000348897,
-   "target_1": 0.000408937,
-   "target_2": 0.000448963,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 5.42,
+   "confidence": 52.6,
+   "entry": 65.68,
+   "stop_loss": 64.3466,
+   "target_1": 67.2,
+   "target_2": 71.0134,
+   "risk_reward": 2.57,
+   "stop_distance_pct": 2.03,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 50.0,
-    "narrative": 50.0,
-    "volume_expansion": 6.6,
-    "risk_profile": 75.7,
-    "composite": 53.6
+    "trend": 60.0,
+    "relative_strength": 56.1,
+    "narrative": 45.0,
+    "volume_expansion": 44.9,
+    "risk_profile": 48.6,
+    "composite": 52.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.63,
-    "vs_ETH": 0.41,
-    "vs_SOL": 1.21,
-    "vs_sector": 0.29
+    "vs_BTC": 6.87,
+    "vs_ETH": 2.23,
+    "vs_SOL": 1.6,
+    "vs_sector": 1.38
    },
    "market": {
-    "price": 0.00036891,
-    "change_24h_pct": 4.82,
-    "change_7d_pct": 8.47,
-    "change_30d_pct": -15.68,
-    "volume_24h_usd": 209019,
-    "volume_vs_7d_avg": 0.4,
-    "volatility_atr_1h_pct": 0.85,
-    "spread_pct": 0.179
+    "price": 65.68,
+    "change_24h_pct": 0.86,
+    "change_7d_pct": 9.98,
+    "change_30d_pct": -1.56,
+    "volume_24h_usd": 27892296,
+    "volume_vs_7d_avg": 0.9,
+    "volatility_atr_1h_pct": 0.96,
+    "spread_pct": 0.349
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $209,019 24h volume"
+     "Wide spread: 0.35%"
     ]
    }
   },
   {
    "rank": 58,
-   "ticker": "TRUMP",
-   "narrative": "Meme",
+   "ticker": "DATA",
+   "narrative": "Other",
    "signal": "HOLD",
    "confidence": 52.6,
-   "entry": 0.7874,
-   "stop_loss": 0.735007,
-   "target_1": 0.8584,
-   "target_2": 0.996974,
-   "risk_reward": 2.68,
-   "stop_distance_pct": 6.65,
+   "entry": 0.0616,
+   "stop_loss": 0.0574115,
+   "target_1": 0.069977,
+   "target_2": 0.078354,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 6.8,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 46.9,
-    "narrative": 63.6,
-    "volume_expansion": 8.3,
-    "risk_profile": 44.4,
+    "trend": 55.0,
+    "relative_strength": 69.4,
+    "narrative": 50.0,
+    "volume_expansion": 46.1,
+    "risk_profile": 18.6,
     "composite": 52.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 5.56,
-    "vs_ETH": 0.35,
-    "vs_SOL": 1.14,
-    "vs_sector": -0.64
+    "vs_BTC": 11.07,
+    "vs_ETH": 6.43,
+    "vs_SOL": 5.8,
+    "vs_sector": 3.79
    },
    "market": {
-    "price": 0.7874,
-    "change_24h_pct": 6.26,
-    "change_7d_pct": 7.4,
-    "change_30d_pct": -17.12,
-    "volume_24h_usd": 660897,
-    "volume_vs_7d_avg": 0.42,
-    "volatility_atr_1h_pct": 1.38,
-    "spread_pct": 0.127
+    "price": 0.0616,
+    "change_24h_pct": 5.84,
+    "change_7d_pct": 13.65,
+    "change_30d_pct": -31.33,
+    "volume_24h_usd": 365989,
+    "volume_vs_7d_avg": 0.92,
+    "volatility_atr_1h_pct": 1.58,
+    "spread_pct": 1.299
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $660,897 24h volume"
+     "Low liquidity: $365,989 24h volume",
+     "Wide spread: 1.30%"
     ]
    }
   },
   {
    "rank": 59,
-   "ticker": "INJ",
+   "ticker": "ALGO",
    "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 52.5,
-   "entry": 5.03,
-   "stop_loss": 4.66158,
-   "target_1": 5.624,
-   "target_2": 6.5037,
-   "risk_reward": 2.81,
-   "stop_distance_pct": 7.32,
+   "confidence": 52.6,
+   "entry": 0.10517,
+   "stop_loss": 0.101846,
+   "target_1": 0.111818,
+   "target_2": 0.118465,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 3.16,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 36.7,
-    "narrative": 46.6,
-    "volume_expansion": 67.5,
-    "risk_profile": 73.5,
-    "composite": 52.5
+    "trend": 85.0,
+    "relative_strength": 52.0,
+    "narrative": 45.0,
+    "volume_expansion": 21.1,
+    "risk_profile": 19.3,
+    "composite": 52.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.56,
-    "vs_ETH": -1.66,
-    "vs_SOL": -0.86,
-    "vs_sector": -1.31
+    "vs_BTC": 6.08,
+    "vs_ETH": 1.44,
+    "vs_SOL": 0.81,
+    "vs_sector": 0.59
    },
    "market": {
-    "price": 5.03,
-    "change_24h_pct": 6.97,
-    "change_7d_pct": 3.58,
-    "change_30d_pct": -29.03,
-    "volume_24h_usd": 1125095,
-    "volume_vs_7d_avg": 1.44,
-    "volatility_atr_1h_pct": 0.99,
-    "spread_pct": 0.08
+    "price": 0.10517,
+    "change_24h_pct": 1.5,
+    "change_7d_pct": 8.23,
+    "change_30d_pct": 37.28,
+    "volume_24h_usd": 1376907,
+    "volume_vs_7d_avg": 0.55,
+    "volatility_atr_1h_pct": 1.58,
+    "spread_pct": 0.314
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $1,125,095 24h volume"
+     "Low liquidity: $1,376,907 24h volume",
+     "Wide spread: 0.31%"
     ]
    }
   },
   {
    "rank": 60,
-   "ticker": "BCH",
+   "ticker": "SUI",
    "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 51.9,
-   "entry": 184.25,
-   "stop_loss": 172.662,
-   "target_1": 207.425,
-   "target_2": 230.601,
+   "confidence": 52.5,
+   "entry": 0.6007,
+   "stop_loss": 0.57511,
+   "target_1": 0.65188,
+   "target_2": 0.70306,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.29,
+   "stop_distance_pct": 4.26,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 22.4,
-    "narrative": 46.6,
-    "volume_expansion": 85.3,
-    "risk_profile": 76.9,
-    "composite": 51.9
+    "trend": 60.0,
+    "relative_strength": 34.7,
+    "narrative": 45.0,
+    "volume_expansion": 63.8,
+    "risk_profile": 72.1,
+    "composite": 52.5
    },
    "relative_strength_pct": {
-    "vs_BTC": 0.61,
-    "vs_ETH": -4.61,
-    "vs_SOL": -3.82,
-    "vs_sector": -4.26
+    "vs_BTC": 3.58,
+    "vs_ETH": -1.06,
+    "vs_SOL": -1.69,
+    "vs_sector": -1.91
    },
    "market": {
-    "price": 184.25,
-    "change_24h_pct": 5.84,
-    "change_7d_pct": -0.58,
-    "change_30d_pct": -10.68,
-    "volume_24h_usd": 3006635,
-    "volume_vs_7d_avg": 2.08,
-    "volatility_atr_1h_pct": 0.96,
-    "spread_pct": 0.06
+    "price": 0.6007,
+    "change_24h_pct": 3.73,
+    "change_7d_pct": 2.58,
+    "change_30d_pct": -15.36,
+    "volume_24h_usd": 4787484,
+    "volume_vs_7d_avg": 1.33,
+    "volatility_atr_1h_pct": 1.06,
+    "spread_pct": -0.1
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $3,006,635 24h volume"
+     "Low liquidity: $4,787,484 24h volume"
     ]
    }
   },
   {
    "rank": 61,
-   "ticker": "NMR",
-   "narrative": "Other",
+   "ticker": "SEI",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 51.3,
-   "entry": 9.2336,
-   "stop_loss": 8.92006,
-   "target_1": 9.60974,
-   "target_2": 10.4878,
-   "risk_reward": 2.6,
-   "stop_distance_pct": 3.4,
+   "confidence": 52.1,
+   "entry": 0.03125,
+   "stop_loss": 0.0301684,
+   "target_1": 0.03296,
+   "target_2": 0.0355764,
+   "risk_reward": 2.79,
+   "stop_distance_pct": 3.46,
    "scores": {
-    "trend": 75.0,
-    "relative_strength": 65.3,
-    "narrative": 50.0,
-    "volume_expansion": 0.0,
-    "risk_profile": 24.7,
-    "composite": 51.3
+    "trend": 55.0,
+    "relative_strength": 43.9,
+    "narrative": 45.0,
+    "volume_expansion": 54.2,
+    "risk_profile": 75.4,
+    "composite": 52.1
    },
    "relative_strength_pct": {
-    "vs_BTC": 7.66,
-    "vs_ETH": 2.44,
-    "vs_SOL": 3.24,
-    "vs_sector": 2.32
+    "vs_BTC": 5.3,
+    "vs_ETH": 0.66,
+    "vs_SOL": 0.03,
+    "vs_sector": -0.19
    },
    "market": {
-    "price": 9.2336,
-    "change_24h_pct": 3.12,
-    "change_7d_pct": 12.99,
-    "change_30d_pct": 17.03,
-    "volume_24h_usd": 197059,
-    "volume_vs_7d_avg": 0.35,
-    "volatility_atr_1h_pct": 1.68,
-    "spread_pct": 0.225
+    "price": 0.03125,
+    "change_24h_pct": 3.0,
+    "change_7d_pct": 5.93,
+    "change_30d_pct": -17.76,
+    "volume_24h_usd": 206271,
+    "volume_vs_7d_avg": 1.09,
+    "volatility_atr_1h_pct": 0.87,
+    "spread_pct": 0.161
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $197,059 24h volume"
+     "Low liquidity: $206,271 24h volume"
     ]
    }
   },
   {
    "rank": 62,
-   "ticker": "SHIB",
-   "narrative": "Meme",
+   "ticker": "NMR",
+   "narrative": "Other",
    "signal": "HOLD",
    "confidence": 51.2,
-   "entry": 3.31e-06,
-   "stop_loss": 3.11435e-06,
-   "target_1": 3.7013e-06,
-   "target_2": 4.0926e-06,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 5.91,
+   "entry": 9.24163,
+   "stop_loss": 8.954,
+   "target_1": 9.60974,
+   "target_2": 10.3921,
+   "risk_reward": 2.64,
+   "stop_distance_pct": 3.11,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 27.6,
-    "narrative": 63.6,
-    "volume_expansion": 57.1,
-    "risk_profile": 65.7,
+    "trend": 75.0,
+    "relative_strength": 66.3,
+    "narrative": 50.0,
+    "volume_expansion": 0.0,
+    "risk_profile": 20.7,
     "composite": 51.2
    },
    "relative_strength_pct": {
-    "vs_BTC": 2.08,
-    "vs_ETH": -3.14,
-    "vs_SOL": -2.34,
-    "vs_sector": -4.13
+    "vs_BTC": 9.57,
+    "vs_ETH": 4.93,
+    "vs_SOL": 4.3,
+    "vs_sector": 2.29
    },
    "market": {
-    "price": 3.31e-06,
-    "change_24h_pct": 5.41,
-    "change_7d_pct": 2.16,
-    "change_30d_pct": -12.43,
-    "volume_24h_usd": 262342,
-    "volume_vs_7d_avg": 1.16,
-    "volatility_atr_1h_pct": 0.82,
-    "spread_pct": 0.302
+    "price": 9.24163,
+    "change_24h_pct": 1.22,
+    "change_7d_pct": 14.24,
+    "change_30d_pct": 17.13,
+    "volume_24h_usd": 167579,
+    "volume_vs_7d_avg": 0.35,
+    "volatility_atr_1h_pct": 1.56,
+    "spread_pct": 2.4
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $262,342 24h volume",
-     "Wide spread: 0.30%"
+     "Low liquidity: $167,579 24h volume",
+     "Wide spread: 2.40%"
     ]
    }
   },
   {
    "rank": 63,
-   "ticker": "TIA",
-   "narrative": "Layer 1",
+   "ticker": "ONDO",
+   "narrative": "Real World Assets",
    "signal": "HOLD",
-   "confidence": 51.1,
-   "entry": 0.2551,
-   "stop_loss": 0.239596,
-   "target_1": 0.286108,
-   "target_2": 0.317116,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 6.08,
+   "confidence": 50.4,
+   "entry": 0.22156,
+   "stop_loss": 0.20898,
+   "target_1": 0.2393,
+   "target_2": 0.271881,
+   "risk_reward": 2.71,
+   "stop_distance_pct": 5.68,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 58.2,
-    "narrative": 46.6,
-    "volume_expansion": 31.9,
-    "risk_profile": 59.7,
-    "composite": 51.1
+    "relative_strength": 39.8,
+    "narrative": 39.4,
+    "volume_expansion": 54.0,
+    "risk_profile": 80.0,
+    "composite": 50.4
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.36,
-    "vs_ETH": 1.15,
-    "vs_SOL": 1.94,
-    "vs_sector": 1.5
+    "vs_BTC": 4.02,
+    "vs_ETH": -0.62,
+    "vs_SOL": -1.25,
+    "vs_sector": 0.71
    },
    "market": {
-    "price": 0.2551,
-    "change_24h_pct": 5.36,
-    "change_7d_pct": 9.33,
-    "change_30d_pct": -25.93,
-    "volume_24h_usd": 302304,
-    "volume_vs_7d_avg": 0.69,
-    "volatility_atr_1h_pct": 1.11,
-    "spread_pct": 0.118
+    "price": 0.22156,
+    "change_24h_pct": 5.55,
+    "change_7d_pct": 2.1,
+    "change_30d_pct": -25.56,
+    "volume_24h_usd": 2125508,
+    "volume_vs_7d_avg": 1.09,
+    "volatility_atr_1h_pct": 0.96,
+    "spread_pct": -0.702
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $302,304 24h volume"
+     "Low liquidity: $2,125,508 24h volume"
     ]
    }
   },
   {
    "rank": 64,
-   "ticker": "ONDO",
-   "narrative": "Real World Assets",
+   "ticker": "XRP",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 51.0,
-   "entry": 0.22198,
-   "stop_loss": 0.201478,
-   "target_1": 0.262985,
-   "target_2": 0.30399,
+   "confidence": 50.4,
+   "entry": 0.796,
+   "stop_loss": 0.757195,
+   "target_1": 0.87361,
+   "target_2": 0.95122,
    "risk_reward": 3.0,
-   "stop_distance_pct": 9.24,
+   "stop_distance_pct": 4.88,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 39.8,
-    "narrative": 41.7,
-    "volume_expansion": 60.9,
-    "risk_profile": 70.3,
-    "composite": 51.0
+    "relative_strength": 28.6,
+    "narrative": 45.0,
+    "volume_expansion": 54.3,
+    "risk_profile": 95.7,
+    "composite": 50.4
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.84,
-    "vs_ETH": -1.38,
-    "vs_SOL": -0.58,
-    "vs_sector": 0.05
+    "vs_BTC": 2.9,
+    "vs_ETH": -1.74,
+    "vs_SOL": -2.37,
+    "vs_sector": -2.58
    },
    "market": {
-    "price": 0.22198,
-    "change_24h_pct": 9.04,
-    "change_7d_pct": 2.67,
-    "change_30d_pct": -25.53,
-    "volume_24h_usd": 2816637,
-    "volume_vs_7d_avg": 1.25,
-    "volatility_atr_1h_pct": 1.06,
-    "spread_pct": 0.054
+    "price": 0.796,
+    "change_24h_pct": 3.98,
+    "change_7d_pct": 1.29,
+    "change_30d_pct": -17.01,
+    "volume_24h_usd": 50725922,
+    "volume_vs_7d_avg": 1.09,
+    "volatility_atr_1h_pct": 0.83,
+    "spread_pct": -1.68
    },
    "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $2,816,637 24h volume"
-    ]
+    "passed": true,
+    "reasons": []
    }
   },
   {
    "rank": 65,
-   "ticker": "QNT",
+   "ticker": "HBAR",
    "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 50.5,
-   "entry": 122.65,
-   "stop_loss": 114.783,
-   "target_1": 132.87,
-   "target_2": 154.117,
-   "risk_reward": 2.65,
-   "stop_distance_pct": 6.41,
+   "confidence": 50.1,
+   "entry": 0.04837,
+   "stop_loss": 0.0464367,
+   "target_1": 0.0522367,
+   "target_2": 0.0561034,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 4.0,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 62.2,
-    "narrative": 46.6,
-    "volume_expansion": 13.6,
-    "risk_profile": 70.5,
-    "composite": 50.5
+    "relative_strength": 32.7,
+    "narrative": 45.0,
+    "volume_expansion": 49.5,
+    "risk_profile": 90.0,
+    "composite": 50.1
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.61,
-    "vs_ETH": 1.4,
-    "vs_SOL": 2.19,
-    "vs_sector": 1.75
+    "vs_BTC": 3.27,
+    "vs_ETH": -1.36,
+    "vs_SOL": -2.0,
+    "vs_sector": -2.21
    },
    "market": {
-    "price": 122.65,
-    "change_24h_pct": 5.76,
-    "change_7d_pct": 9.48,
-    "change_30d_pct": -17.97,
-    "volume_24h_usd": 1628688,
-    "volume_vs_7d_avg": 0.47,
-    "volatility_atr_1h_pct": 1.02,
-    "spread_pct": 0.073
+    "price": 0.04837,
+    "change_24h_pct": 3.02,
+    "change_7d_pct": 2.54,
+    "change_30d_pct": -9.96,
+    "volume_24h_usd": 2082044,
+    "volume_vs_7d_avg": 0.99,
+    "volatility_atr_1h_pct": 0.88,
+    "spread_pct": -0.706
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $1,628,688 24h volume"
+     "Low liquidity: $2,082,044 24h volume"
     ]
    }
   },
   {
    "rank": 66,
-   "ticker": "HBAR",
-   "narrative": "Layer 1",
+   "ticker": "JTO",
+   "narrative": "DeFi",
    "signal": "HOLD",
-   "confidence": 49.8,
-   "entry": 0.04838,
-   "stop_loss": 0.046178,
-   "target_1": 0.0527841,
-   "target_2": 0.0571882,
+   "confidence": 50.0,
+   "entry": 0.1586,
+   "stop_loss": 0.152036,
+   "target_1": 0.171728,
+   "target_2": 0.184856,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.55,
+   "stop_distance_pct": 4.14,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 28.6,
-    "narrative": 46.6,
-    "volume_expansion": 54.4,
-    "risk_profile": 86.6,
-    "composite": 49.8
+    "relative_strength": 24.5,
+    "narrative": 64.7,
+    "volume_expansion": 69.9,
+    "risk_profile": 40.0,
+    "composite": 50.0
    },
    "relative_strength_pct": {
-    "vs_BTC": 1.81,
-    "vs_ETH": -3.4,
-    "vs_SOL": -2.61,
-    "vs_sector": -3.05
+    "vs_BTC": 3.39,
+    "vs_ETH": -1.24,
+    "vs_SOL": -1.88,
+    "vs_sector": -6.94
    },
    "market": {
-    "price": 0.04838,
-    "change_24h_pct": 3.81,
-    "change_7d_pct": 2.78,
-    "change_30d_pct": -9.83,
-    "volume_24h_usd": 3263773,
-    "volume_vs_7d_avg": 1.1,
-    "volatility_atr_1h_pct": 0.88,
-    "spread_pct": 0.041
+    "price": 0.1586,
+    "change_24h_pct": 3.46,
+    "change_7d_pct": 2.45,
+    "change_30d_pct": -36.94,
+    "volume_24h_usd": 396330,
+    "volume_vs_7d_avg": 1.51,
+    "volatility_atr_1h_pct": 1.09,
+    "spread_pct": 1.984
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $3,263,773 24h volume"
+     "Low liquidity: $396,330 24h volume",
+     "Wide spread: 1.98%"
     ]
    }
   },
   {
    "rank": 67,
-   "ticker": "WLFI",
-   "narrative": "Other",
+   "ticker": "ATOM",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 49.7,
-   "entry": 0.00704,
-   "stop_loss": 0.0064874,
-   "target_1": 0.00803,
-   "target_2": 0.0092504,
-   "risk_reward": 2.9,
-   "stop_distance_pct": 7.85,
+   "confidence": 50.0,
+   "entry": 0.9975,
+   "stop_loss": 0.92933,
+   "target_1": 1.1014,
+   "target_2": 1.27018,
+   "risk_reward": 2.76,
+   "stop_distance_pct": 6.83,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 55.1,
-    "narrative": 50.0,
-    "volume_expansion": 49.5,
-    "risk_profile": 20.2,
-    "composite": 49.7
+    "relative_strength": 25.5,
+    "narrative": 45.0,
+    "volume_expansion": 56.3,
+    "risk_profile": 97.1,
+    "composite": 50.0
    },
    "relative_strength_pct": {
-    "vs_BTC": 6.29,
-    "vs_ETH": 1.07,
-    "vs_SOL": 1.86,
-    "vs_sector": 0.95
+    "vs_BTC": 2.5,
+    "vs_ETH": -2.14,
+    "vs_SOL": -2.77,
+    "vs_sector": -2.99
    },
    "market": {
-    "price": 0.00704,
-    "change_24h_pct": 7.47,
-    "change_7d_pct": 7.8,
-    "change_30d_pct": -84.83,
-    "volume_24h_usd": 882286,
-    "volume_vs_7d_avg": 0.99,
-    "volatility_atr_1h_pct": 1.65,
-    "spread_pct": 0.284
+    "price": 0.9975,
+    "change_24h_pct": 6.49,
+    "change_7d_pct": -1.06,
+    "change_30d_pct": -20.91,
+    "volume_24h_usd": 538565,
+    "volume_vs_7d_avg": 1.14,
+    "volatility_atr_1h_pct": 0.8,
+    "spread_pct": -0.615
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $882,286 24h volume"
+     "Low liquidity: $538,565 24h volume"
     ]
    }
   },
   {
    "rank": 68,
-   "ticker": "TON",
+   "ticker": "INJ",
    "narrative": "Layer 1",
    "signal": "HOLD",
    "confidence": 49.7,
-   "entry": 0.7644,
-   "stop_loss": 0.733713,
-   "target_1": 0.8184,
-   "target_2": 0.887148,
-   "risk_reward": 2.88,
-   "stop_distance_pct": 4.01,
+   "entry": 5.078,
+   "stop_loss": 4.80884,
+   "target_1": 5.61633,
+   "target_2": 6.15466,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 5.3,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 16.3,
-    "narrative": 46.6,
-    "volume_expansion": 85.1,
-    "risk_profile": 70.4,
+    "relative_strength": 37.8,
+    "narrative": 45.0,
+    "volume_expansion": 60.1,
+    "risk_profile": 57.9,
     "composite": 49.7
    },
    "relative_strength_pct": {
-    "vs_BTC": -1.04,
-    "vs_ETH": -6.25,
-    "vs_SOL": -5.46,
-    "vs_sector": -5.9
+    "vs_BTC": 4.23,
+    "vs_ETH": -0.4,
+    "vs_SOL": -1.03,
+    "vs_sector": -1.25
    },
    "market": {
-    "price": 0.7644,
-    "change_24h_pct": 2.42,
-    "change_7d_pct": -1.04,
-    "change_30d_pct": -25.13,
-    "volume_24h_usd": 811962,
-    "volume_vs_7d_avg": 2.08,
-    "volatility_atr_1h_pct": 0.99,
-    "spread_pct": 0.118
+    "price": 5.078,
+    "change_24h_pct": 4.14,
+    "change_7d_pct": 3.4,
+    "change_30d_pct": -28.38,
+    "volume_24h_usd": 824858,
+    "volume_vs_7d_avg": 1.23,
+    "volatility_atr_1h_pct": 0.89,
+    "spread_pct": 1.226
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $811,962 24h volume"
+     "Low liquidity: $824,858 24h volume",
+     "Wide spread: 1.23%"
     ]
    }
   },
   {
    "rank": 69,
-   "ticker": "FET",
-   "narrative": "Artificial Intelligence",
+   "ticker": "BCH",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 49.6,
-   "entry": 0.09019,
-   "stop_loss": 0.0856197,
-   "target_1": 0.0993305,
-   "target_2": 0.108471,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 5.07,
+   "confidence": 49.7,
+   "entry": 184.31,
+   "stop_loss": 176.344,
+   "target_1": 193.99,
+   "target_2": 216.175,
+   "risk_reward": 2.61,
+   "stop_distance_pct": 4.32,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 18.4,
-    "narrative": 73.5,
-    "volume_expansion": 69.3,
-    "risk_profile": 34.3,
-    "composite": 49.6
+    "relative_strength": 17.3,
+    "narrative": 45.0,
+    "volume_expansion": 86.2,
+    "risk_profile": 69.3,
+    "composite": 49.7
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.12,
-    "vs_ETH": -2.1,
-    "vs_SOL": -1.3,
-    "vs_sector": -14.97
+    "vs_BTC": 1.12,
+    "vs_ETH": -3.51,
+    "vs_SOL": -4.15,
+    "vs_sector": -4.36
    },
    "market": {
-    "price": 0.09019,
-    "change_24h_pct": 1.96,
-    "change_7d_pct": 6.2,
-    "change_30d_pct": -28.05,
-    "volume_24h_usd": 1519380,
-    "volume_vs_7d_avg": 1.5,
-    "volatility_atr_1h_pct": 1.78,
-    "spread_pct": 0.1
+    "price": 184.31,
+    "change_24h_pct": 3.84,
+    "change_7d_pct": -1.58,
+    "change_30d_pct": -10.6,
+    "volume_24h_usd": 2667407,
+    "volume_vs_7d_avg": 2.13,
+    "volatility_atr_1h_pct": 1.01,
+    "spread_pct": 0.071
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $1,519,380 24h volume"
+     "Low liquidity: $2,667,407 24h volume"
     ]
    }
   },
   {
    "rank": 70,
-   "ticker": "XRP",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 49.5,
-   "entry": 0.7944,
-   "stop_loss": 0.753414,
-   "target_1": 0.876372,
-   "target_2": 0.958344,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 5.16,
-   "scores": {
-    "trend": 55.0,
-    "relative_strength": 24.5,
-    "narrative": 46.6,
-    "volume_expansion": 57.2,
-    "risk_profile": 90.2,
-    "composite": 49.5
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 1.13,
-    "vs_ETH": -4.08,
-    "vs_SOL": -3.29,
-    "vs_sector": -3.73
-   },
-   "market": {
-    "price": 0.7944,
-    "change_24h_pct": 4.41,
-    "change_7d_pct": 1.25,
-    "change_30d_pct": -17.21,
-    "volume_24h_usd": 59230835,
-    "volume_vs_7d_avg": 1.16,
-    "volatility_atr_1h_pct": 0.87,
-    "spread_pct": 0.013
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 71,
-   "ticker": "ASTER",
+   "ticker": "BNB",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 49.0,
-   "entry": 0.4076,
-   "stop_loss": 0.395214,
-   "target_1": 0.432372,
-   "target_2": 0.457144,
+   "confidence": 48.3,
+   "entry": 455.5,
+   "stop_loss": 437.233,
+   "target_1": 492.034,
+   "target_2": 528.569,
    "risk_reward": 3.0,
-   "stop_distance_pct": 3.04,
+   "stop_distance_pct": 4.01,
    "scores": {
-    "trend": 40.0,
-    "relative_strength": 26.5,
+    "trend": 55.0,
+    "relative_strength": 22.4,
     "narrative": 50.0,
-    "volume_expansion": 75.7,
-    "risk_profile": 89.8,
-    "composite": 49.0
+    "volume_expansion": 42.0,
+    "risk_profile": 99.3,
+    "composite": 48.3
    },
    "relative_strength_pct": {
-    "vs_BTC": 1.78,
-    "vs_ETH": -3.44,
-    "vs_SOL": -2.64,
-    "vs_sector": -3.55
+    "vs_BTC": 2.43,
+    "vs_ETH": -2.2,
+    "vs_SOL": -2.84,
+    "vs_sector": -4.84
    },
    "market": {
-    "price": 0.4076,
-    "change_24h_pct": 1.77,
-    "change_7d_pct": 4.09,
-    "change_30d_pct": -20.41,
-    "volume_24h_usd": 209143,
-    "volume_vs_7d_avg": 1.71,
-    "volatility_atr_1h_pct": 0.75,
-    "spread_pct": 0.074
+    "price": 455.5,
+    "change_24h_pct": 3.26,
+    "change_7d_pct": 0.99,
+    "change_30d_pct": -21.45,
+    "volume_24h_usd": 779215,
+    "volume_vs_7d_avg": 0.85,
+    "volatility_atr_1h_pct": 0.64,
+    "spread_pct": -0.937
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $209,143 24h volume"
+     "Low liquidity: $779,215 24h volume"
+    ]
+   }
+  },
+  {
+   "rank": 71,
+   "ticker": "STX",
+   "narrative": "Other",
+   "signal": "HOLD",
+   "confidence": 48.3,
+   "entry": 0.2008,
+   "stop_loss": 0.187458,
+   "target_1": 0.2234,
+   "target_2": 0.254168,
+   "risk_reward": 2.85,
+   "stop_distance_pct": 6.64,
+   "scores": {
+    "trend": 55.0,
+    "relative_strength": 23.5,
+    "narrative": 50.0,
+    "volume_expansion": 88.3,
+    "risk_profile": 26.4,
+    "composite": 48.3
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 2.57,
+    "vs_ETH": -2.06,
+    "vs_SOL": -2.7,
+    "vs_sector": -4.7
+   },
+   "market": {
+    "price": 0.2008,
+    "change_24h_pct": 5.46,
+    "change_7d_pct": -0.25,
+    "change_30d_pct": -23.91,
+    "volume_24h_usd": 188817,
+    "volume_vs_7d_avg": 2.22,
+    "volatility_atr_1h_pct": 1.44,
+    "spread_pct": 1.697
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $188,817 24h volume",
+     "Wide spread: 1.70%"
     ]
    }
   },
   {
    "rank": 72,
-   "ticker": "BNB",
-   "narrative": "Other",
+   "ticker": "HNT",
+   "narrative": "DePIN",
    "signal": "HOLD",
-   "confidence": 48.7,
-   "entry": 455.27,
-   "stop_loss": 432.964,
-   "target_1": 499.881,
-   "target_2": 544.493,
+   "confidence": 47.6,
+   "entry": 0.185,
+   "stop_loss": 0.176911,
+   "target_1": 0.201178,
+   "target_2": 0.217356,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.9,
+   "stop_distance_pct": 4.37,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 23.5,
-    "narrative": 50.0,
-    "volume_expansion": 43.8,
-    "risk_profile": 97.1,
-    "composite": 48.7
+    "relative_strength": 30.6,
+    "narrative": 38.5,
+    "volume_expansion": 93.0,
+    "risk_profile": 17.9,
+    "composite": 47.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 0.99,
-    "vs_ETH": -4.23,
-    "vs_SOL": -3.43,
-    "vs_sector": -4.34
+    "vs_BTC": 2.3,
+    "vs_ETH": -2.34,
+    "vs_SOL": -2.97,
+    "vs_sector": -0.4
    },
    "market": {
-    "price": 455.27,
-    "change_24h_pct": 4.8,
-    "change_7d_pct": 0.75,
-    "change_30d_pct": -21.58,
-    "volume_24h_usd": 912089,
-    "volume_vs_7d_avg": 0.88,
-    "volatility_atr_1h_pct": 0.68,
-    "spread_pct": 0.022
+    "price": 0.185,
+    "change_24h_pct": 3.76,
+    "change_7d_pct": 0.43,
+    "change_30d_pct": -17.52,
+    "volume_24h_usd": 260138,
+    "volume_vs_7d_avg": 2.45,
+    "volatility_atr_1h_pct": 1.59,
+    "spread_pct": 4.664
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $912,089 24h volume"
+     "Low liquidity: $260,138 24h volume",
+     "Wide spread: 4.66%",
+     "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
     ]
    }
   },
   {
    "rank": 73,
-   "ticker": "ICP",
+   "ticker": "TIA",
    "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 48.3,
-   "entry": 1.5333,
-   "stop_loss": 1.4321,
-   "target_1": 1.6854,
-   "target_2": 1.93809,
-   "risk_reward": 2.75,
-   "stop_distance_pct": 6.6,
+   "confidence": 47.6,
+   "entry": 0.2569,
+   "stop_loss": 0.246462,
+   "target_1": 0.277777,
+   "target_2": 0.298654,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 4.06,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 31.6,
-    "narrative": 46.6,
-    "volume_expansion": 59.6,
-    "risk_profile": 56.6,
-    "composite": 48.3
+    "relative_strength": 51.0,
+    "narrative": 45.0,
+    "volume_expansion": 32.0,
+    "risk_profile": 45.0,
+    "composite": 47.6
    },
    "relative_strength_pct": {
-    "vs_BTC": 2.37,
-    "vs_ETH": -2.84,
-    "vs_SOL": -2.05,
-    "vs_sector": -2.49
+    "vs_BTC": 6.03,
+    "vs_ETH": 1.39,
+    "vs_SOL": 0.76,
+    "vs_sector": 0.54
    },
    "market": {
-    "price": 1.5333,
-    "change_24h_pct": 6.13,
-    "change_7d_pct": 2.17,
-    "change_30d_pct": -29.28,
-    "volume_24h_usd": 2047750,
-    "volume_vs_7d_avg": 1.22,
-    "volatility_atr_1h_pct": 1.2,
-    "spread_pct": 0.091
+    "price": 0.2569,
+    "change_24h_pct": 3.51,
+    "change_7d_pct": 6.82,
+    "change_30d_pct": -25.49,
+    "volume_24h_usd": 277707,
+    "volume_vs_7d_avg": 0.69,
+    "volatility_atr_1h_pct": 1.02,
+    "spread_pct": 0.353
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $2,047,750 24h volume"
+     "Low liquidity: $277,707 24h volume",
+     "Wide spread: 0.35%"
     ]
    }
   },
   {
    "rank": 74,
-   "ticker": "PLUME",
-   "narrative": "Real World Assets",
+   "ticker": "FET",
+   "narrative": "Artificial Intelligence",
    "signal": "HOLD",
-   "confidence": 48.1,
-   "entry": 0.00858,
-   "stop_loss": 0.0078406,
-   "target_1": 0.0100588,
-   "target_2": 0.0115376,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 8.62,
+   "confidence": 47.3,
+   "entry": 0.09123,
+   "stop_loss": 0.0856197,
+   "target_1": 0.10232,
+   "target_2": 0.113671,
+   "risk_reward": 2.99,
+   "stop_distance_pct": 6.15,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 44.9,
-    "narrative": 41.7,
-    "volume_expansion": 50.7,
-    "risk_profile": 44.5,
-    "composite": 48.1
+    "relative_strength": 18.4,
+    "narrative": 73.4,
+    "volume_expansion": 66.6,
+    "risk_profile": 15.7,
+    "composite": 47.3
    },
    "relative_strength_pct": {
-    "vs_BTC": 4.75,
-    "vs_ETH": -0.47,
-    "vs_SOL": 0.33,
-    "vs_sector": 0.96
+    "vs_BTC": 4.84,
+    "vs_ETH": 0.2,
+    "vs_SOL": -0.43,
+    "vs_sector": -13.55
    },
    "market": {
-    "price": 0.00858,
-    "change_24h_pct": 8.35,
-    "change_7d_pct": 4.65,
-    "change_30d_pct": -25.11,
-    "volume_24h_usd": 213261,
-    "volume_vs_7d_avg": 1.01,
-    "volatility_atr_1h_pct": 1.17,
-    "spread_pct": 0.233
+    "price": 0.09123,
+    "change_24h_pct": 1.69,
+    "change_7d_pct": 6.04,
+    "change_30d_pct": -27.18,
+    "volume_24h_usd": 1436018,
+    "volume_vs_7d_avg": 1.41,
+    "volatility_atr_1h_pct": 1.71,
+    "spread_pct": 0.521
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $213,261 24h volume"
+     "Low liquidity: $1,436,018 24h volume",
+     "Wide spread: 0.52%"
     ]
    }
   },
   {
    "rank": 75,
-   "ticker": "SYRUP",
-   "narrative": "Real World Assets",
+   "ticker": "TON",
+   "narrative": "Layer 1",
    "signal": "HOLD",
-   "confidence": 47.6,
-   "entry": 0.06846,
-   "stop_loss": 0.0641078,
-   "target_1": 0.0771643,
-   "target_2": 0.0858686,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 6.36,
+   "confidence": 46.1,
+   "entry": 0.7651,
+   "stop_loss": 0.733713,
+   "target_1": 0.8184,
+   "target_2": 0.890648,
+   "risk_reward": 2.85,
+   "stop_distance_pct": 4.1,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 21.4,
-    "narrative": 41.7,
-    "volume_expansion": 76.8,
-    "risk_profile": 59.2,
-    "composite": 47.6
+    "relative_strength": 14.3,
+    "narrative": 45.0,
+    "volume_expansion": 81.8,
+    "risk_profile": 47.9,
+    "composite": 46.1
    },
    "relative_strength_pct": {
-    "vs_BTC": 0.29,
-    "vs_ETH": -4.93,
-    "vs_SOL": -4.14,
-    "vs_sector": -3.51
+    "vs_BTC": 0.74,
+    "vs_ETH": -3.9,
+    "vs_SOL": -4.53,
+    "vs_sector": -4.75
    },
    "market": {
-    "price": 0.06846,
-    "change_24h_pct": 4.3,
-    "change_7d_pct": -0.09,
-    "change_30d_pct": -28.95,
-    "volume_24h_usd": 502780,
-    "volume_vs_7d_avg": 1.75,
-    "volatility_atr_1h_pct": 1.26,
-    "spread_pct": 0.029
+    "price": 0.7651,
+    "change_24h_pct": 1.63,
+    "change_7d_pct": -0.75,
+    "change_30d_pct": -24.77,
+    "volume_24h_usd": 517873,
+    "volume_vs_7d_avg": 1.94,
+    "volatility_atr_1h_pct": 0.96,
+    "spread_pct": 1.548
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $502,780 24h volume"
+     "Low liquidity: $517,873 24h volume",
+     "Wide spread: 1.55%"
     ]
    }
   },
   {
    "rank": 76,
-   "ticker": "ATOM",
-   "narrative": "Layer 1",
+   "ticker": "RENDER",
+   "narrative": "DePIN",
    "signal": "HOLD",
-   "confidence": 47.0,
-   "entry": 0.9876,
-   "stop_loss": 0.926843,
-   "target_1": 1.1014,
-   "target_2": 1.23063,
-   "risk_reward": 2.94,
-   "stop_distance_pct": 6.15,
+   "confidence": 45.2,
+   "entry": 1.0911,
+   "stop_loss": 1.04266,
+   "target_1": 1.1414,
+   "target_2": 1.28486,
+   "risk_reward": 2.52,
+   "stop_distance_pct": 4.44,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 17.3,
-    "narrative": 46.6,
-    "volume_expansion": 56.4,
-    "risk_profile": 83.9,
-    "composite": 47.0
+    "relative_strength": 35.7,
+    "narrative": 38.5,
+    "volume_expansion": 24.5,
+    "risk_profile": 83.6,
+    "composite": 45.2
    },
    "relative_strength_pct": {
-    "vs_BTC": -0.36,
-    "vs_ETH": -5.58,
-    "vs_SOL": -4.78,
-    "vs_sector": -5.22
+    "vs_BTC": 3.1,
+    "vs_ETH": -1.53,
+    "vs_SOL": -2.17,
+    "vs_sector": 0.4
    },
    "market": {
-    "price": 0.9876,
-    "change_24h_pct": 5.73,
-    "change_7d_pct": -2.12,
-    "change_30d_pct": -21.75,
-    "volume_24h_usd": 596133,
-    "volume_vs_7d_avg": 1.14,
-    "volatility_atr_1h_pct": 0.83,
-    "spread_pct": 0.111
+    "price": 1.0911,
+    "change_24h_pct": 3.63,
+    "change_7d_pct": 1.86,
+    "change_30d_pct": -21.11,
+    "volume_24h_usd": 382132,
+    "volume_vs_7d_avg": 0.59,
+    "volatility_atr_1h_pct": 0.92,
+    "spread_pct": -1.909
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $596,133 24h volume"
+     "Low liquidity: $382,132 24h volume"
     ]
    }
   },
   {
    "rank": 77,
-   "ticker": "XLM",
-   "narrative": "Layer 1",
-   "signal": "HOLD",
-   "confidence": 45.7,
-   "entry": 0.120272,
-   "stop_loss": 0.113498,
-   "target_1": 0.12794,
-   "target_2": 0.147369,
-   "risk_reward": 2.57,
-   "stop_distance_pct": 5.63,
-   "scores": {
-    "trend": 55.0,
-    "relative_strength": 15.3,
-    "narrative": 46.6,
-    "volume_expansion": 57.4,
-    "risk_profile": 74.0,
-    "composite": 45.7
-   },
-   "relative_strength_pct": {
-    "vs_BTC": -1.11,
-    "vs_ETH": -6.32,
-    "vs_SOL": -5.53,
-    "vs_sector": -5.97
-   },
-   "market": {
-    "price": 0.120272,
-    "change_24h_pct": 5.11,
-    "change_7d_pct": -2.95,
-    "change_30d_pct": -9.42,
-    "volume_24h_usd": 5221619,
-    "volume_vs_7d_avg": 1.17,
-    "volatility_atr_1h_pct": 1.02,
-    "spread_pct": 0.032
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 78,
    "ticker": "DASH",
    "narrative": "Other",
    "signal": "HOLD",
-   "confidence": 45.5,
-   "entry": 29.2,
-   "stop_loss": 27.7605,
+   "confidence": 45.0,
+   "entry": 29.21,
+   "stop_loss": 28.0789,
    "target_1": 30.73,
-   "target_2": 34.958,
-   "risk_reward": 2.53,
-   "stop_distance_pct": 4.93,
+   "target_2": 33.7344,
+   "risk_reward": 2.67,
+   "stop_distance_pct": 3.87,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 25.5,
+    "relative_strength": 29.6,
     "narrative": 50.0,
-    "volume_expansion": 25.7,
-    "risk_profile": 87.6,
-    "composite": 45.5
+    "volume_expansion": 28.4,
+    "risk_profile": 68.6,
+    "composite": 45.0
    },
    "relative_strength_pct": {
-    "vs_BTC": 1.58,
-    "vs_ETH": -3.63,
-    "vs_SOL": -2.84,
-    "vs_sector": -3.75
+    "vs_BTC": 3.35,
+    "vs_ETH": -1.28,
+    "vs_SOL": -1.92,
+    "vs_sector": -3.92
    },
    "market": {
-    "price": 29.2,
-    "change_24h_pct": 4.26,
-    "change_7d_pct": 2.1,
-    "change_30d_pct": -20.4,
-    "volume_24h_usd": 206176,
-    "volume_vs_7d_avg": 0.6,
-    "volatility_atr_1h_pct": 0.74,
-    "spread_pct": 0.103
+    "price": 29.21,
+    "change_24h_pct": 3.03,
+    "change_7d_pct": 2.67,
+    "change_30d_pct": -20.23,
+    "volume_24h_usd": 169185,
+    "volume_vs_7d_avg": 0.64,
+    "volatility_atr_1h_pct": 0.71,
+    "spread_pct": 0.786
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $206,176 24h volume"
+     "Low liquidity: $169,185 24h volume",
+     "Wide spread: 0.79%"
+    ]
+   }
+  },
+  {
+   "rank": 78,
+   "ticker": "ICP",
+   "narrative": "Layer 1",
+   "signal": "HOLD",
+   "confidence": 45.0,
+   "entry": 1.5368,
+   "stop_loss": 1.4536,
+   "target_1": 1.6854,
+   "target_2": 1.86962,
+   "risk_reward": 2.89,
+   "stop_distance_pct": 5.41,
+   "scores": {
+    "trend": 55.0,
+    "relative_strength": 31.6,
+    "narrative": 45.0,
+    "volume_expansion": 51.0,
+    "risk_profile": 39.3,
+    "composite": 45.0
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 3.12,
+    "vs_ETH": -1.52,
+    "vs_SOL": -2.15,
+    "vs_sector": -2.37
+   },
+   "market": {
+    "price": 1.5368,
+    "change_24h_pct": 4.65,
+    "change_7d_pct": 1.2,
+    "change_30d_pct": -29.28,
+    "volume_24h_usd": 1768601,
+    "volume_vs_7d_avg": 1.02,
+    "volatility_atr_1h_pct": 1.1,
+    "spread_pct": 1.271
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $1,768,601 24h volume",
+     "Wide spread: 1.27%"
     ]
    }
   },
   {
    "rank": 79,
-   "ticker": "RENDER",
-   "narrative": "DePIN",
-   "signal": "HOLD",
-   "confidence": 45.3,
-   "entry": 1.0892,
-   "stop_loss": 1.02863,
-   "target_1": 1.21034,
-   "target_2": 1.33148,
+   "ticker": "POL",
+   "narrative": "Layer 2",
+   "signal": "REDUCE",
+   "confidence": 44.3,
+   "entry": 0.06045,
+   "stop_loss": 0.0589537,
+   "target_1": 0.0634425,
+   "target_2": 0.066435,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.56,
+   "stop_distance_pct": 2.48,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 33.7,
-    "narrative": 39.7,
-    "volume_expansion": 33.2,
-    "risk_profile": 74.9,
-    "composite": 45.3
+    "relative_strength": 11.2,
+    "narrative": 55.3,
+    "volume_expansion": 50.6,
+    "risk_profile": 63.6,
+    "composite": 44.3
    },
    "relative_strength_pct": {
-    "vs_BTC": 1.88,
-    "vs_ETH": -3.34,
-    "vs_SOL": -2.55,
-    "vs_sector": 0.41
+    "vs_BTC": -0.73,
+    "vs_ETH": -5.37,
+    "vs_SOL": -6.0,
+    "vs_sector": -6.49
    },
    "market": {
-    "price": 1.0892,
-    "change_24h_pct": 4.53,
-    "change_7d_pct": 2.41,
-    "change_30d_pct": -21.24,
-    "volume_24h_usd": 587850,
-    "volume_vs_7d_avg": 0.7,
-    "volatility_atr_1h_pct": 0.94,
-    "spread_pct": 0.101
+    "price": 0.06045,
+    "change_24h_pct": 1.7,
+    "change_7d_pct": -3.25,
+    "change_30d_pct": -24.13,
+    "volume_24h_usd": 295095,
+    "volume_vs_7d_avg": 1.01,
+    "volatility_atr_1h_pct": 0.85,
+    "spread_pct": 0.43
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $587,850 24h volume"
+     "Low liquidity: $295,095 24h volume",
+     "Wide spread: 0.43%"
     ]
    }
   },
   {
    "rank": 80,
-   "ticker": "XPL",
+   "ticker": "ALEO",
    "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 44.9,
-   "entry": 0.02575,
-   "stop_loss": 0.0242183,
-   "target_1": 0.02865,
-   "target_2": 0.0318768,
-   "risk_reward": 2.95,
-   "stop_distance_pct": 5.95,
+   "confidence": 43.7,
+   "entry": 0.017545,
+   "stop_loss": 0.0170832,
+   "target_1": 0.0184687,
+   "target_2": 0.0193924,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 2.63,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 37.8,
+    "relative_strength": 9.2,
     "narrative": 50.0,
-    "volume_expansion": 24.3,
-    "risk_profile": 52.6,
-    "composite": 44.9
+    "volume_expansion": 62.5,
+    "risk_profile": 55.7,
+    "composite": 43.7
    },
    "relative_strength_pct": {
-    "vs_BTC": 3.73,
-    "vs_ETH": -1.49,
-    "vs_SOL": -0.69,
-    "vs_sector": -1.6
+    "vs_BTC": -1.85,
+    "vs_ETH": -6.48,
+    "vs_SOL": -7.11,
+    "vs_sector": -9.12
    },
    "market": {
-    "price": 0.02575,
-    "change_24h_pct": 5.19,
-    "change_7d_pct": 5.06,
-    "change_30d_pct": -45.16,
-    "volume_24h_usd": 320633,
-    "volume_vs_7d_avg": 0.59,
-    "volatility_atr_1h_pct": 1.23,
-    "spread_pct": 0.116
+    "price": 0.017545,
+    "change_24h_pct": 2.26,
+    "change_7d_pct": -5.48,
+    "change_30d_pct": -38.38,
+    "volume_24h_usd": 360527,
+    "volume_vs_7d_avg": 1.3,
+    "volatility_atr_1h_pct": 0.9,
+    "spread_pct": 3.787
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $320,633 24h volume"
+     "Low liquidity: $360,527 24h volume",
+     "Wide spread: 3.79%"
     ]
    }
   },
   {
    "rank": 81,
-   "ticker": "AKT",
-   "narrative": "DePIN",
+   "ticker": "FLR",
+   "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 44.7,
-   "entry": 0.3814,
-   "stop_loss": 0.356907,
-   "target_1": 0.430387,
-   "target_2": 0.479374,
+   "confidence": 43.4,
+   "entry": 0.00425,
+   "stop_loss": 0.00397303,
+   "target_1": 0.00480393,
+   "target_2": 0.00535786,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.42,
+   "stop_distance_pct": 6.52,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 29.6,
-    "narrative": 39.7,
-    "volume_expansion": 52.1,
-    "risk_profile": 50.7,
-    "composite": 44.7
+    "relative_strength": 19.4,
+    "narrative": 50.0,
+    "volume_expansion": 39.6,
+    "risk_profile": 60.7,
+    "composite": 43.4
    },
    "relative_strength_pct": {
-    "vs_BTC": 1.06,
-    "vs_ETH": -4.16,
-    "vs_SOL": -3.37,
-    "vs_sector": -0.41
+    "vs_BTC": 2.2,
+    "vs_ETH": -2.43,
+    "vs_SOL": -3.07,
+    "vs_sector": -5.07
    },
    "market": {
-    "price": 0.3814,
-    "change_24h_pct": 5.3,
-    "change_7d_pct": 0.53,
-    "change_30d_pct": -28.56,
-    "volume_24h_usd": 214580,
-    "volume_vs_7d_avg": 1.05,
-    "volatility_atr_1h_pct": 1.18,
-    "spread_pct": 0.158
+    "price": 0.00425,
+    "change_24h_pct": 6.01,
+    "change_7d_pct": -1.23,
+    "change_30d_pct": -15.03,
+    "volume_24h_usd": 184275,
+    "volume_vs_7d_avg": 0.81,
+    "volatility_atr_1h_pct": 0.88,
+    "spread_pct": 2.554
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $214,580 24h volume"
+     "Low liquidity: $184,275 24h volume",
+     "Wide spread: 2.55%"
     ]
    }
   },
   {
    "rank": 82,
-   "ticker": "FIGHT",
+   "ticker": "XPL",
    "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 44.6,
-   "entry": 0.03555,
-   "stop_loss": 0.0333124,
-   "target_1": 0.0400252,
-   "target_2": 0.0445003,
+   "confidence": 42.9,
+   "entry": 0.02592,
+   "stop_loss": 0.0246461,
+   "target_1": 0.0284677,
+   "target_2": 0.0310154,
    "risk_reward": 3.0,
-   "stop_distance_pct": 6.29,
+   "stop_distance_pct": 4.91,
    "scores": {
-    "trend": 45.0,
-    "relative_strength": 67.3,
+    "trend": 55.0,
+    "relative_strength": 38.8,
     "narrative": 50.0,
-    "volume_expansion": 27.1,
-    "risk_profile": 2.1,
-    "composite": 44.6
+    "volume_expansion": 20.9,
+    "risk_profile": 35.7,
+    "composite": 42.9
    },
    "relative_strength_pct": {
-    "vs_BTC": 7.82,
-    "vs_ETH": 2.61,
-    "vs_SOL": 3.4,
-    "vs_sector": 2.49
+    "vs_BTC": 4.85,
+    "vs_ETH": 0.21,
+    "vs_SOL": -0.42,
+    "vs_sector": -2.42
    },
    "market": {
-    "price": 0.03555,
-    "change_24h_pct": -4.78,
-    "change_7d_pct": 18.53,
-    "change_30d_pct": 1087.84,
-    "volume_24h_usd": 693241,
-    "volume_vs_7d_avg": 0.62,
-    "volatility_atr_1h_pct": 3.15,
-    "spread_pct": 0.31
+    "price": 0.02592,
+    "change_24h_pct": 4.01,
+    "change_7d_pct": 4.52,
+    "change_30d_pct": -44.78,
+    "volume_24h_usd": 255969,
+    "volume_vs_7d_avg": 0.55,
+    "volatility_atr_1h_pct": 1.19,
+    "spread_pct": 1.707
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $693,241 24h volume",
-     "Wide spread: 0.31%"
+     "Low liquidity: $255,969 24h volume",
+     "Wide spread: 1.71%"
     ]
    }
   },
@@ -3844,439 +3895,271 @@
    "ticker": "BILL",
    "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 44.2,
-   "entry": 0.0036696,
-   "stop_loss": 0.00345225,
-   "target_1": 0.0041043,
-   "target_2": 0.00453899,
+   "confidence": 41.9,
+   "entry": 0.00375,
+   "stop_loss": 0.00357533,
+   "target_1": 0.00409933,
+   "target_2": 0.00444867,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.92,
+   "stop_distance_pct": 4.66,
    "scores": {
     "trend": 55.0,
-    "relative_strength": 13.3,
+    "relative_strength": 15.3,
     "narrative": 50.0,
-    "volume_expansion": 62.7,
-    "risk_profile": 49.6,
-    "composite": 44.2
+    "volume_expansion": 56.7,
+    "risk_profile": 30.7,
+    "composite": 41.9
    },
    "relative_strength_pct": {
-    "vs_BTC": -1.26,
-    "vs_ETH": -6.48,
-    "vs_SOL": -5.69,
-    "vs_sector": -6.6
+    "vs_BTC": 1.29,
+    "vs_ETH": -3.35,
+    "vs_SOL": -3.98,
+    "vs_sector": -5.98
    },
    "market": {
-    "price": 0.0036696,
-    "change_24h_pct": 5.09,
-    "change_7d_pct": -3.2,
-    "change_30d_pct": -17.19,
-    "volume_24h_usd": 243016,
-    "volume_vs_7d_avg": 1.3,
-    "volatility_atr_1h_pct": 1.3,
-    "spread_pct": 0.104
+    "price": 0.00375,
+    "change_24h_pct": 4.24,
+    "change_7d_pct": -1.57,
+    "change_30d_pct": -15.35,
+    "volume_24h_usd": 218238,
+    "volume_vs_7d_avg": 1.15,
+    "volatility_atr_1h_pct": 1.28,
+    "spread_pct": 2.397
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $243,016 24h volume"
+     "Low liquidity: $218,238 24h volume",
+     "Wide spread: 2.40%"
     ]
    }
   },
   {
    "rank": 84,
-   "ticker": "FLR",
-   "narrative": "Other",
+   "ticker": "QNT",
+   "narrative": "Layer 1",
    "signal": "REDUCE",
-   "confidence": 43.4,
-   "entry": 0.0042,
-   "stop_loss": 0.00397303,
-   "target_1": 0.00465393,
-   "target_2": 0.00510786,
+   "confidence": 41.7,
+   "entry": 122.2,
+   "stop_loss": 118.574,
+   "target_1": 129.452,
+   "target_2": 136.703,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.4,
+   "stop_distance_pct": 2.97,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 14.3,
-    "narrative": 50.0,
-    "volume_expansion": 43.3,
-    "risk_profile": 68.1,
-    "composite": 43.4
+    "trend": 40.0,
+    "relative_strength": 46.9,
+    "narrative": 45.0,
+    "volume_expansion": 3.9,
+    "risk_profile": 84.3,
+    "composite": 41.7
    },
    "relative_strength_pct": {
-    "vs_BTC": -1.07,
-    "vs_ETH": -6.29,
-    "vs_SOL": -5.49,
-    "vs_sector": -6.41
+    "vs_BTC": 5.79,
+    "vs_ETH": 1.15,
+    "vs_SOL": 0.52,
+    "vs_sector": 0.3
    },
    "market": {
-    "price": 0.0042,
-    "change_24h_pct": 5.11,
-    "change_7d_pct": -2.89,
-    "change_30d_pct": -16.03,
-    "volume_24h_usd": 254464,
-    "volume_vs_7d_avg": 0.87,
-    "volatility_atr_1h_pct": 0.84,
-    "spread_pct": 0.262
+    "price": 122.2,
+    "change_24h_pct": 2.23,
+    "change_7d_pct": 7.27,
+    "change_30d_pct": -18.23,
+    "volume_24h_usd": 1230978,
+    "volume_vs_7d_avg": 0.38,
+    "volatility_atr_1h_pct": 0.91,
+    "spread_pct": -0.156
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $254,464 24h volume"
+     "Low liquidity: $1,230,978 24h volume"
     ]
    }
   },
   {
    "rank": 85,
-   "ticker": "MANTLE",
+   "ticker": "PONS",
    "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 42.5,
-   "entry": 0.2065,
-   "stop_loss": 0.183876,
-   "target_1": 0.251748,
-   "target_2": 0.296996,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 10.96,
+   "confidence": 41.3,
+   "entry": 0.1502,
+   "stop_loss": 0.139002,
+   "target_1": 0.1638,
+   "target_2": 0.194994,
+   "risk_reward": 2.61,
+   "stop_distance_pct": 7.46,
    "scores": {
-    "trend": 55.0,
-    "relative_strength": 8.2,
+    "trend": 60.0,
+    "relative_strength": 13.3,
     "narrative": 50.0,
-    "volume_expansion": 81.0,
-    "risk_profile": 18.5,
-    "composite": 42.5
+    "volume_expansion": 56.8,
+    "risk_profile": 14.8,
+    "composite": 41.3
    },
    "relative_strength_pct": {
-    "vs_BTC": -3.64,
-    "vs_ETH": -8.86,
-    "vs_SOL": -8.07,
-    "vs_sector": -8.98
+    "vs_BTC": 1.11,
+    "vs_ETH": -3.53,
+    "vs_SOL": -4.16,
+    "vs_sector": -6.17
    },
    "market": {
-    "price": 0.2065,
-    "change_24h_pct": 10.09,
-    "change_7d_pct": -10.5,
-    "change_30d_pct": -47.24,
-    "volume_24h_usd": 808435,
-    "volume_vs_7d_avg": 1.91,
-    "volatility_atr_1h_pct": 2.35,
-    "spread_pct": 0.194
+    "price": 0.1502,
+    "change_24h_pct": 2.81,
+    "change_7d_pct": -0.92,
+    "change_30d_pct": 31.18,
+    "volume_24h_usd": 1799633,
+    "volume_vs_7d_avg": 1.15,
+    "volatility_atr_1h_pct": 2.75,
+    "spread_pct": 0.202
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $808,435 24h volume"
+     "Low liquidity: $1,799,633 24h volume"
     ]
    }
   },
   {
    "rank": 86,
-   "ticker": "POL",
-   "narrative": "Layer 2",
+   "ticker": "XLM",
+   "narrative": "Layer 1",
    "signal": "REDUCE",
-   "confidence": 42.4,
-   "entry": 0.06025,
-   "stop_loss": 0.058307,
-   "target_1": 0.064136,
-   "target_2": 0.068022,
+   "confidence": 40.6,
+   "entry": 0.119345,
+   "stop_loss": 0.115452,
+   "target_1": 0.127131,
+   "target_2": 0.134918,
    "risk_reward": 3.0,
-   "stop_distance_pct": 3.22,
+   "stop_distance_pct": 3.26,
    "scores": {
     "trend": 40.0,
-    "relative_strength": 10.2,
-    "narrative": 57.7,
-    "volume_expansion": 54.3,
-    "risk_profile": 81.2,
-    "composite": 42.4
+    "relative_strength": 12.2,
+    "narrative": 45.0,
+    "volume_expansion": 55.2,
+    "risk_profile": 82.1,
+    "composite": 40.6
    },
    "relative_strength_pct": {
-    "vs_BTC": -2.42,
-    "vs_ETH": -7.63,
-    "vs_SOL": -6.84,
-    "vs_sector": -8.71
+    "vs_BTC": -0.69,
+    "vs_ETH": -5.33,
+    "vs_SOL": -5.96,
+    "vs_sector": -6.18
    },
    "market": {
-    "price": 0.06025,
-    "change_24h_pct": 2.55,
-    "change_7d_pct": -3.43,
-    "change_30d_pct": -24.41,
-    "volume_24h_usd": 334171,
-    "volume_vs_7d_avg": 1.09,
-    "volatility_atr_1h_pct": 0.91,
-    "spread_pct": 0.066
+    "price": 0.119345,
+    "change_24h_pct": 2.25,
+    "change_7d_pct": -3.55,
+    "change_30d_pct": -10.1,
+    "volume_24h_usd": 4301286,
+    "volume_vs_7d_avg": 1.11,
+    "volatility_atr_1h_pct": 0.93,
+    "spread_pct": -5.128
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $334,171 24h volume"
+     "Low liquidity: $4,301,286 24h volume"
     ]
    }
   },
   {
    "rank": 87,
-   "ticker": "HNT",
-   "narrative": "DePIN",
+   "ticker": "MANTLE",
+   "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 41.4,
-   "entry": 0.1809,
-   "stop_loss": 0.171637,
-   "target_1": 0.199425,
-   "target_2": 0.21795,
+   "confidence": 40.3,
+   "entry": 0.2061,
+   "stop_loss": 0.190642,
+   "target_1": 0.237016,
+   "target_2": 0.267932,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.12,
+   "stop_distance_pct": 7.5,
    "scores": {
-    "trend": 40.0,
-    "relative_strength": 20.4,
-    "narrative": 39.7,
-    "volume_expansion": 92.5,
-    "risk_profile": 25.0,
-    "composite": 41.4
+    "trend": 55.0,
+    "relative_strength": 5.1,
+    "narrative": 50.0,
+    "volume_expansion": 76.8,
+    "risk_profile": 10.0,
+    "composite": 40.3
    },
    "relative_strength_pct": {
-    "vs_BTC": -0.49,
-    "vs_ETH": -5.71,
-    "vs_SOL": -4.91,
-    "vs_sector": -1.96
+    "vs_BTC": -5.27,
+    "vs_ETH": -9.9,
+    "vs_SOL": -10.54,
+    "vs_sector": -12.54
    },
    "market": {
-    "price": 0.1809,
-    "change_24h_pct": 4.27,
-    "change_7d_pct": -1.36,
-    "change_30d_pct": -19.35,
-    "volume_24h_usd": 324705,
-    "volume_vs_7d_avg": 2.42,
-    "volatility_atr_1h_pct": 1.46,
-    "spread_pct": 0.552
+    "price": 0.2061,
+    "change_24h_pct": 4.94,
+    "change_7d_pct": -12.96,
+    "change_30d_pct": -47.34,
+    "volume_24h_usd": 757884,
+    "volume_vs_7d_avg": 1.75,
+    "volatility_atr_1h_pct": 2.1,
+    "spread_pct": 4.83
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $324,705 24h volume",
-     "Wide spread: 0.55%",
-     "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
+     "Low liquidity: $757,884 24h volume",
+     "Wide spread: 4.83%"
     ]
    }
   },
   {
    "rank": 88,
-   "ticker": "KAT",
-   "narrative": "Other",
+   "ticker": "COMP",
+   "narrative": "DeFi",
    "signal": "REDUCE",
-   "confidence": 40.4,
-   "entry": 0.002179,
-   "stop_loss": 0.0021094,
-   "target_1": 0.0023182,
-   "target_2": 0.0024574,
+   "confidence": 38.8,
+   "entry": 10.4,
+   "stop_loss": 10.139,
+   "target_1": 10.9219,
+   "target_2": 11.4438,
    "risk_reward": 3.0,
-   "stop_distance_pct": 3.19,
+   "stop_distance_pct": 2.51,
    "scores": {
-    "trend": 40.0,
-    "relative_strength": 9.2,
-    "narrative": 50.0,
-    "volume_expansion": 55.6,
-    "risk_profile": 78.1,
-    "composite": 40.4
+    "trend": 20.0,
+    "relative_strength": 6.1,
+    "narrative": 64.7,
+    "volume_expansion": 81.0,
+    "risk_profile": 61.8,
+    "composite": 38.8
    },
    "relative_strength_pct": {
-    "vs_BTC": -3.2,
-    "vs_ETH": -8.42,
-    "vs_SOL": -7.62,
-    "vs_sector": -8.53
+    "vs_BTC": -4.22,
+    "vs_ETH": -8.86,
+    "vs_SOL": -9.49,
+    "vs_sector": -14.55
    },
    "market": {
-    "price": 0.002179,
-    "change_24h_pct": 2.35,
-    "change_7d_pct": -4.6,
-    "change_30d_pct": -31.2,
-    "volume_24h_usd": 204353,
-    "volume_vs_7d_avg": 1.12,
-    "volatility_atr_1h_pct": 0.76,
-    "spread_pct": 0.184
+    "price": 10.4,
+    "change_24h_pct": 1.86,
+    "change_7d_pct": -9.17,
+    "change_30d_pct": -40.88,
+    "volume_24h_usd": 275045,
+    "volume_vs_7d_avg": 1.91,
+    "volatility_atr_1h_pct": 1.06,
+    "spread_pct": 0.096
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $204,353 24h volume"
+     "Low liquidity: $275,045 24h volume"
     ]
    }
   },
   {
    "rank": 89,
-   "ticker": "ALEO",
-   "narrative": "Other",
-   "signal": "REDUCE",
-   "confidence": 38.7,
-   "entry": 0.017619,
-   "stop_loss": 0.0169976,
-   "target_1": 0.0188618,
-   "target_2": 0.0201047,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 3.53,
-   "scores": {
-    "trend": 40.0,
-    "relative_strength": 7.1,
-    "narrative": 50.0,
-    "volume_expansion": 51.3,
-    "risk_profile": 72.4,
-    "composite": 38.7
-   },
-   "relative_strength_pct": {
-    "vs_BTC": -4.08,
-    "vs_ETH": -9.3,
-    "vs_SOL": -8.51,
-    "vs_sector": -9.42
-   },
-   "market": {
-    "price": 0.017619,
-    "change_24h_pct": 2.09,
-    "change_7d_pct": -5.9,
-    "change_30d_pct": -38.52,
-    "volume_24h_usd": 289148,
-    "volume_vs_7d_avg": 1.03,
-    "volatility_atr_1h_pct": 0.86,
-    "spread_pct": 0.205
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $289,148 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 90,
-   "ticker": "CRO",
-   "narrative": "Other",
-   "signal": "REDUCE",
-   "confidence": 36.8,
-   "entry": 0.0348,
-   "stop_loss": 0.0341616,
-   "target_1": 0.0360768,
-   "target_2": 0.0373535,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 1.83,
-   "scores": {
-    "trend": 40.0,
-    "relative_strength": 19.4,
-    "narrative": 50.0,
-    "volume_expansion": 19.6,
-    "risk_profile": 69.9,
-    "composite": 36.8
-   },
-   "relative_strength_pct": {
-    "vs_BTC": 0.04,
-    "vs_ETH": -5.18,
-    "vs_SOL": -4.38,
-    "vs_sector": -5.29
-   },
-   "market": {
-    "price": 0.0348,
-    "change_24h_pct": 0.2,
-    "change_7d_pct": 2.23,
-    "change_30d_pct": -15.88,
-    "volume_24h_usd": 216111,
-    "volume_vs_7d_avg": 0.53,
-    "volatility_atr_1h_pct": 0.92,
-    "spread_pct": 0.172
-   },
-   "risk_filter": {
-    "passed": false,
-    "reasons": [
-     "Low liquidity: $216,111 24h volume"
-    ]
-   }
-  },
-  {
-   "rank": 91,
-   "ticker": "NEAR",
-   "narrative": "Layer 1",
-   "signal": "REDUCE",
-   "confidence": 34.8,
-   "entry": 2.3859,
-   "stop_loss": 2.21388,
-   "target_1": 2.72995,
-   "target_2": 3.074,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 7.21,
-   "scores": {
-    "trend": 40.0,
-    "relative_strength": 12.2,
-    "narrative": 46.6,
-    "volume_expansion": 29.3,
-    "risk_profile": 60.4,
-    "composite": 34.8
-   },
-   "relative_strength_pct": {
-    "vs_BTC": -2.11,
-    "vs_ETH": -7.33,
-    "vs_SOL": -6.53,
-    "vs_sector": -6.97
-   },
-   "market": {
-    "price": 2.3859,
-    "change_24h_pct": 6.55,
-    "change_7d_pct": -5.58,
-    "change_30d_pct": -25.63,
-    "volume_24h_usd": 7960814,
-    "volume_vs_7d_avg": 0.65,
-    "volatility_atr_1h_pct": 1.22,
-    "spread_pct": 0.046
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 92,
-   "ticker": "ZEC",
-   "narrative": "Other",
-   "signal": "REDUCE",
-   "confidence": 34.2,
-   "entry": 669.17,
-   "stop_loss": 630.382,
-   "target_1": 746.745,
-   "target_2": 824.321,
-   "risk_reward": 3.0,
-   "stop_distance_pct": 5.8,
-   "scores": {
-    "trend": 40.0,
-    "relative_strength": 6.1,
-    "narrative": 50.0,
-    "volume_expansion": 35.4,
-    "risk_profile": 53.7,
-    "composite": 34.2
-   },
-   "relative_strength_pct": {
-    "vs_BTC": -5.06,
-    "vs_ETH": -10.28,
-    "vs_SOL": -9.49,
-    "vs_sector": -10.4
-   },
-   "market": {
-    "price": 669.17,
-    "change_24h_pct": 4.94,
-    "change_7d_pct": -9.43,
-    "change_30d_pct": -25.06,
-    "volume_24h_usd": 54473529,
-    "volume_vs_7d_avg": 0.74,
-    "volatility_atr_1h_pct": 1.42,
-    "spread_pct": 0.027
-   },
-   "risk_filter": {
-    "passed": true,
-    "reasons": []
-   }
-  },
-  {
-   "rank": 93,
    "ticker": "O",
    "narrative": "Other",
    "signal": "REDUCE",
-   "confidence": 33.4,
-   "entry": 0.63243,
-   "stop_loss": 0.556538,
-   "target_1": 0.784213,
-   "target_2": 0.935996,
+   "confidence": 36.4,
+   "entry": 0.62131,
+   "stop_loss": 0.546753,
+   "target_1": 0.770424,
+   "target_2": 0.919539,
    "risk_reward": 3.0,
    "stop_distance_pct": 12.0,
    "scores": {
@@ -4284,246 +4167,419 @@
     "relative_strength": 3.1,
     "narrative": 50.0,
     "volume_expansion": 100.0,
-    "risk_profile": 1.4,
-    "composite": 33.4
+    "risk_profile": 31.4,
+    "composite": 36.4
    },
    "relative_strength_pct": {
-    "vs_BTC": -16.52,
-    "vs_ETH": -21.74,
-    "vs_SOL": -20.94,
-    "vs_sector": -21.85
+    "vs_BTC": -14.29,
+    "vs_ETH": -18.92,
+    "vs_SOL": -19.55,
+    "vs_sector": -21.56
    },
    "market": {
-    "price": 0.63243,
-    "change_24h_pct": -21.95,
-    "change_7d_pct": -10.6,
-    "change_30d_pct": 17.17,
-    "volume_24h_usd": 4252135,
-    "volume_vs_7d_avg": 4.52,
-    "volatility_atr_1h_pct": 7.73,
-    "spread_pct": 0.883
+    "price": 0.62131,
+    "change_24h_pct": -22.3,
+    "change_7d_pct": -9.84,
+    "change_30d_pct": 15.01,
+    "volume_24h_usd": 4203479,
+    "volume_vs_7d_avg": 4.37,
+    "volatility_atr_1h_pct": 7.71,
+    "spread_pct": -3.537
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $4,252,135 24h volume",
-     "Wide spread: 0.88%",
+     "Low liquidity: $4,203,479 24h volume",
      "Abnormal selling: 3 heavy-volume dump bar(s) in 24h"
     ]
    }
   },
   {
-   "rank": 94,
-   "ticker": "PAXG",
-   "narrative": "Other",
+   "rank": 90,
+   "ticker": "AKT",
+   "narrative": "DePIN",
    "signal": "REDUCE",
-   "confidence": 33.1,
-   "entry": 3637.18,
-   "stop_loss": 3582.62,
-   "target_1": 3746.3,
-   "target_2": 3855.41,
+   "confidence": 35.9,
+   "entry": 0.3789,
+   "stop_loss": 0.366459,
+   "target_1": 0.403783,
+   "target_2": 0.428666,
    "risk_reward": 3.0,
-   "stop_distance_pct": 1.5,
+   "stop_distance_pct": 3.28,
    "scores": {
-    "trend": 15.0,
-    "relative_strength": 11.2,
-    "narrative": 50.0,
-    "volume_expansion": 39.8,
-    "risk_profile": 98.7,
-    "composite": 33.1
+    "trend": 40.0,
+    "relative_strength": 20.4,
+    "narrative": 38.5,
+    "volume_expansion": 43.6,
+    "risk_profile": 45.3,
+    "composite": 35.9
    },
    "relative_strength_pct": {
-    "vs_BTC": -2.22,
-    "vs_ETH": -7.44,
-    "vs_SOL": -6.64,
-    "vs_sector": -7.55
+    "vs_BTC": 1.15,
+    "vs_ETH": -3.49,
+    "vs_SOL": -4.12,
+    "vs_sector": -1.55
    },
    "market": {
-    "price": 3637.18,
-    "change_24h_pct": 0.58,
-    "change_7d_pct": -1.78,
-    "change_30d_pct": 1.15,
-    "volume_24h_usd": 814576,
-    "volume_vs_7d_avg": 0.81,
-    "volatility_atr_1h_pct": 0.15,
-    "spread_pct": 0.013
+    "price": 0.3789,
+    "change_24h_pct": 2.52,
+    "change_7d_pct": -0.66,
+    "change_30d_pct": -29.03,
+    "volume_24h_usd": 167549,
+    "volume_vs_7d_avg": 0.87,
+    "volatility_atr_1h_pct": 1.03,
+    "spread_pct": 0.29
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $814,576 24h volume"
+     "Low liquidity: $167,549 24h volume"
     ]
    }
   },
   {
-   "rank": 95,
-   "ticker": "COMP",
-   "narrative": "DeFi",
+   "rank": 91,
+   "ticker": "SYRUP",
+   "narrative": "Real World Assets",
    "signal": "REDUCE",
-   "confidence": 32.2,
-   "entry": 10.48,
-   "stop_loss": 9.92015,
-   "target_1": 11.5997,
-   "target_2": 12.7194,
+   "confidence": 35.4,
+   "entry": 0.0682,
+   "stop_loss": 0.0649635,
+   "target_1": 0.0746729,
+   "target_2": 0.0811458,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.34,
+   "stop_distance_pct": 4.75,
    "scores": {
-    "trend": 0.0,
-    "relative_strength": 5.1,
-    "narrative": 65.7,
-    "volume_expansion": 86.5,
-    "risk_profile": 48.1,
-    "composite": 32.2
+    "trend": 40.0,
+    "relative_strength": 21.4,
+    "narrative": 39.4,
+    "volume_expansion": 44.2,
+    "risk_profile": 35.0,
+    "composite": 35.4
    },
    "relative_strength_pct": {
-    "vs_BTC": -5.06,
-    "vs_ETH": -10.28,
-    "vs_SOL": -9.48,
-    "vs_sector": -14.22
+    "vs_BTC": 1.44,
+    "vs_ETH": -3.2,
+    "vs_SOL": -3.83,
+    "vs_sector": -1.87
    },
    "market": {
-    "price": 10.48,
-    "change_24h_pct": 3.15,
-    "change_7d_pct": -8.24,
-    "change_30d_pct": -40.36,
-    "volume_24h_usd": 324697,
-    "volume_vs_7d_avg": 2.14,
-    "volatility_atr_1h_pct": 1.18,
-    "spread_pct": 0.191
+    "price": 0.0682,
+    "change_24h_pct": 3.77,
+    "change_7d_pct": -1.02,
+    "change_30d_pct": -29.18,
+    "volume_24h_usd": 246479,
+    "volume_vs_7d_avg": 0.89,
+    "volatility_atr_1h_pct": 1.2,
+    "spread_pct": 0.368
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $324,697 24h volume"
+     "Low liquidity: $246,479 24h volume",
+     "Wide spread: 0.37%"
+    ]
+   }
+  },
+  {
+   "rank": 92,
+   "ticker": "CRO",
+   "narrative": "Other",
+   "signal": "REDUCE",
+   "confidence": 34.2,
+   "entry": 0.03472,
+   "stop_loss": 0.0340781,
+   "target_1": 0.0360038,
+   "target_2": 0.0372877,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 1.85,
+   "scores": {
+    "trend": 40.0,
+    "relative_strength": 16.3,
+    "narrative": 50.0,
+    "volume_expansion": 19.0,
+    "risk_profile": 52.9,
+    "composite": 34.2
+   },
+   "relative_strength_pct": {
+    "vs_BTC": 1.33,
+    "vs_ETH": -3.3,
+    "vs_SOL": -3.94,
+    "vs_sector": -5.94
+   },
+   "market": {
+    "price": 0.03472,
+    "change_24h_pct": -0.83,
+    "change_7d_pct": 1.88,
+    "change_30d_pct": -16.07,
+    "volume_24h_usd": 186283,
+    "volume_vs_7d_avg": 0.52,
+    "volatility_atr_1h_pct": 0.92,
+    "spread_pct": 2.459
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $186,283 24h volume",
+     "Wide spread: 2.46%"
+    ]
+   }
+  },
+  {
+   "rank": 93,
+   "ticker": "ZEC",
+   "narrative": "Other",
+   "signal": "REDUCE",
+   "confidence": 34.2,
+   "entry": 665.54,
+   "stop_loss": 648.48,
+   "target_1": 699.66,
+   "target_2": 733.779,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 2.56,
+   "scores": {
+    "trend": 40.0,
+    "relative_strength": 7.1,
+    "narrative": 50.0,
+    "volume_expansion": 29.4,
+    "risk_profile": 60.0,
+    "composite": 34.2
+   },
+   "relative_strength_pct": {
+    "vs_BTC": -4.96,
+    "vs_ETH": -9.6,
+    "vs_SOL": -10.23,
+    "vs_sector": -12.23
+   },
+   "market": {
+    "price": 665.54,
+    "change_24h_pct": -0.08,
+    "change_7d_pct": -9.11,
+    "change_30d_pct": -25.46,
+    "volume_24h_usd": 43933877,
+    "volume_vs_7d_avg": 0.65,
+    "volatility_atr_1h_pct": 1.28,
+    "spread_pct": -0.171
+   },
+   "risk_filter": {
+    "passed": true,
+    "reasons": []
+   }
+  },
+  {
+   "rank": 94,
+   "ticker": "NEAR",
+   "narrative": "Layer 1",
+   "signal": "REDUCE",
+   "confidence": 33.0,
+   "entry": 2.3743,
+   "stop_loss": 2.29935,
+   "target_1": 2.52421,
+   "target_2": 2.67412,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 3.16,
+   "scores": {
+    "trend": 40.0,
+    "relative_strength": 8.2,
+    "narrative": 45.0,
+    "volume_expansion": 21.8,
+    "risk_profile": 67.1,
+    "composite": 33.0
+   },
+   "relative_strength_pct": {
+    "vs_BTC": -2.6,
+    "vs_ETH": -7.24,
+    "vs_SOL": -7.87,
+    "vs_sector": -8.09
+   },
+   "market": {
+    "price": 2.3743,
+    "change_24h_pct": 2.22,
+    "change_7d_pct": -6.71,
+    "change_30d_pct": -25.96,
+    "volume_24h_usd": 6652779,
+    "volume_vs_7d_avg": 0.56,
+    "volatility_atr_1h_pct": 1.13,
+    "spread_pct": -0.682
+   },
+   "risk_filter": {
+    "passed": true,
+    "reasons": []
+   }
+  },
+  {
+   "rank": 95,
+   "ticker": "CAP",
+   "narrative": "Other",
+   "signal": "REDUCE",
+   "confidence": 32.4,
+   "entry": 0.09159,
+   "stop_loss": 0.0876496,
+   "target_1": 0.0994709,
+   "target_2": 0.107352,
+   "risk_reward": 3.0,
+   "stop_distance_pct": 4.3,
+   "scores": {
+    "trend": 40.0,
+    "relative_strength": 2.0,
+    "narrative": 50.0,
+    "volume_expansion": 58.0,
+    "risk_profile": 12.1,
+    "composite": 32.4
+   },
+   "relative_strength_pct": {
+    "vs_BTC": -16.29,
+    "vs_ETH": -20.92,
+    "vs_SOL": -21.56,
+    "vs_sector": -23.56
+   },
+   "market": {
+    "price": 0.09159,
+    "change_24h_pct": -0.02,
+    "change_7d_pct": -28.02,
+    "change_30d_pct": -5.03,
+    "volume_24h_usd": 726753,
+    "volume_vs_7d_avg": 1.18,
+    "volatility_atr_1h_pct": 1.93,
+    "spread_pct": 0.994
+   },
+   "risk_filter": {
+    "passed": false,
+    "reasons": [
+     "Low liquidity: $726,753 24h volume",
+     "Wide spread: 0.99%"
     ]
    }
   },
   {
    "rank": 96,
-   "ticker": "RITUAL",
+   "ticker": "PROS",
    "narrative": "Other",
    "signal": "SELL",
-   "confidence": 29.8,
-   "entry": 0.03425,
-   "stop_loss": 0.0324936,
-   "target_1": 0.0377628,
-   "target_2": 0.0412756,
+   "confidence": 28.3,
+   "entry": 0.5898,
+   "stop_loss": 0.525559,
+   "target_1": 0.718282,
+   "target_2": 0.846764,
    "risk_reward": 3.0,
-   "stop_distance_pct": 5.13,
+   "stop_distance_pct": 10.89,
    "scores": {
     "trend": 40.0,
-    "relative_strength": 1.0,
+    "relative_strength": 4.1,
     "narrative": 50.0,
-    "volume_expansion": 36.3,
-    "risk_profile": 21.1,
-    "composite": 29.8
+    "volume_expansion": 25.5,
+    "risk_profile": 14.3,
+    "composite": 28.3
    },
    "relative_strength_pct": {
-    "vs_BTC": -22.51,
-    "vs_ETH": -27.73,
-    "vs_SOL": -26.93,
-    "vs_sector": -27.85
+    "vs_BTC": -7.29,
+    "vs_ETH": -11.93,
+    "vs_SOL": -12.56,
+    "vs_sector": -14.57
    },
    "market": {
-    "price": 0.03425,
-    "change_24h_pct": 2.76,
-    "change_7d_pct": -37.06,
-    "change_30d_pct": 2.18,
-    "volume_24h_usd": 253732,
-    "volume_vs_7d_avg": 0.75,
-    "volatility_atr_1h_pct": 2.56,
-    "spread_pct": 0.146
+    "price": 0.5898,
+    "change_24h_pct": 6.08,
+    "change_7d_pct": -17.1,
+    "change_30d_pct": 9.04,
+    "volume_24h_usd": 232356,
+    "volume_vs_7d_avg": 0.6,
+    "volatility_atr_1h_pct": 1.81,
+    "spread_pct": 0.561
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $253,732 24h volume"
+     "Low liquidity: $232,356 24h volume",
+     "Wide spread: 0.56%"
     ]
    }
   },
   {
    "rank": 97,
-   "ticker": "PROS",
+   "ticker": "PAXG",
    "narrative": "Other",
    "signal": "SELL",
-   "confidence": 29.8,
-   "entry": 0.5899,
-   "stop_loss": 0.524962,
-   "target_1": 0.719776,
-   "target_2": 0.849652,
+   "confidence": 28.1,
+   "entry": 3635.24,
+   "stop_loss": 3580.71,
+   "target_1": 3744.3,
+   "target_2": 3853.35,
    "risk_reward": 3.0,
-   "stop_distance_pct": 11.01,
+   "stop_distance_pct": 1.5,
    "scores": {
-    "trend": 40.0,
-    "relative_strength": 4.1,
+    "trend": 15.0,
+    "relative_strength": 10.2,
     "narrative": 50.0,
-    "volume_expansion": 27.3,
-    "risk_profile": 26.6,
-    "composite": 29.8
+    "volume_expansion": 27.0,
+    "risk_profile": 70.0,
+    "composite": 28.1
    },
    "relative_strength_pct": {
-    "vs_BTC": -7.43,
-    "vs_ETH": -12.64,
-    "vs_SOL": -11.85,
-    "vs_sector": -12.76
+    "vs_BTC": -0.61,
+    "vs_ETH": -5.25,
+    "vs_SOL": -5.88,
+    "vs_sector": -7.88
    },
    "market": {
-    "price": 0.5899,
-    "change_24h_pct": 8.03,
-    "change_7d_pct": -15.43,
-    "change_30d_pct": 8.91,
-    "volume_24h_usd": 307405,
+    "price": 3635.24,
+    "change_24h_pct": 0.12,
+    "change_7d_pct": -1.99,
+    "change_30d_pct": 1.09,
+    "volume_24h_usd": 536982,
     "volume_vs_7d_avg": 0.62,
-    "volatility_atr_1h_pct": 1.83,
-    "spread_pct": 0.17
+    "volatility_atr_1h_pct": 0.13,
+    "spread_pct": 0.309
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $307,405 24h volume"
+     "Low liquidity: $536,982 24h volume",
+     "Wide spread: 0.31%"
     ]
    }
   },
   {
    "rank": 98,
-   "ticker": "CAP",
+   "ticker": "RITUAL",
    "narrative": "Other",
    "signal": "SELL",
-   "confidence": 29.8,
-   "entry": 0.09107,
-   "stop_loss": 0.0873019,
-   "target_1": 0.0986062,
-   "target_2": 0.106142,
+   "confidence": 24.1,
+   "entry": 0.03419,
+   "stop_loss": 0.0326644,
+   "target_1": 0.0372411,
+   "target_2": 0.0402922,
    "risk_reward": 3.0,
-   "stop_distance_pct": 4.14,
+   "stop_distance_pct": 4.46,
    "scores": {
     "trend": 25.0,
-    "relative_strength": 2.0,
+    "relative_strength": 1.0,
     "narrative": 50.0,
-    "volume_expansion": 52.5,
-    "risk_profile": 38.9,
-    "composite": 29.8
+    "volume_expansion": 36.3,
+    "risk_profile": 8.6,
+    "composite": 24.1
    },
    "relative_strength_pct": {
-    "vs_BTC": -18.34,
-    "vs_ETH": -23.56,
-    "vs_SOL": -22.77,
-    "vs_sector": -23.68
+    "vs_BTC": -21.0,
+    "vs_ETH": -25.64,
+    "vs_SOL": -26.27,
+    "vs_sector": -28.27
    },
    "market": {
-    "price": 0.09107,
-    "change_24h_pct": -0.11,
-    "change_7d_pct": -28.2,
-    "change_30d_pct": -5.6,
-    "volume_24h_usd": 883254,
-    "volume_vs_7d_avg": 1.05,
-    "volatility_atr_1h_pct": 2.07,
-    "spread_pct": 0.011
+    "price": 0.03419,
+    "change_24h_pct": 2.89,
+    "change_7d_pct": -37.83,
+    "change_30d_pct": 2.0,
+    "volume_24h_usd": 176794,
+    "volume_vs_7d_avg": 0.75,
+    "volatility_atr_1h_pct": 2.23,
+    "spread_pct": 4.601
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $883,254 24h volume"
+     "Low liquidity: $176,794 24h volume",
+     "Wide spread: 4.60%"
     ]
    }
   },
@@ -4532,42 +4588,41 @@
    "ticker": "PNUT",
    "narrative": "Other",
    "signal": "SELL",
-   "confidence": 18.7,
-   "entry": 0.00363,
-   "stop_loss": 0.0031944,
-   "target_1": 0.0045012,
-   "target_2": 0.0053724,
+   "confidence": 21.8,
+   "entry": 0.00376,
+   "stop_loss": 0.0033088,
+   "target_1": 0.0046624,
+   "target_2": 0.0055648,
    "risk_reward": 3.0,
    "stop_distance_pct": 12.0,
    "scores": {
     "trend": 0.0,
     "relative_strength": 0.0,
     "narrative": 50.0,
-    "volume_expansion": 58.1,
-    "risk_profile": 0.0,
-    "composite": 18.7
+    "volume_expansion": 58.5,
+    "risk_profile": 30.0,
+    "composite": 21.8
    },
    "relative_strength_pct": {
-    "vs_BTC": -68.39,
-    "vs_ETH": -73.61,
-    "vs_SOL": -72.81,
-    "vs_sector": -73.72
+    "vs_BTC": -65.71,
+    "vs_ETH": -70.35,
+    "vs_SOL": -70.98,
+    "vs_sector": -72.98
    },
    "market": {
-    "price": 0.00363,
-    "change_24h_pct": -42.0,
-    "change_7d_pct": -83.68,
-    "change_30d_pct": -87.26,
-    "volume_24h_usd": 734882,
-    "volume_vs_7d_avg": 1.18,
-    "volatility_atr_1h_pct": 13.24,
-    "spread_pct": 1.368
+    "price": 0.00376,
+    "change_24h_pct": -40.69,
+    "change_7d_pct": -83.28,
+    "change_30d_pct": -86.91,
+    "volume_24h_usd": 717961,
+    "volume_vs_7d_avg": 1.19,
+    "volatility_atr_1h_pct": 12.98,
+    "spread_pct": 0.0
    },
    "risk_filter": {
     "passed": false,
     "reasons": [
-     "Low liquidity: $734,882 24h volume",
-     "Wide spread: 1.37%",
+     "Low liquidity: $717,961 24h volume",
      "Abnormal selling: 3 heavy-volume dump bar(s) in 24h"
     ]
    }
@@ -4575,535 +4630,614 @@
  ],
  "rejected": [
   {
-   "ticker": "VIRTUAL",
-   "reasons": [
-    "Low liquidity: $400,456 24h volume"
-   ]
-  },
-  {
-   "ticker": "MORPHO",
-   "reasons": [
-    "Low liquidity: $1,004,145 24h volume"
-   ]
-  },
-  {
    "ticker": "BIRB",
    "reasons": [
-    "Low liquidity: $516,273 24h volume",
-    "Wide spread: 0.37%"
-   ]
-  },
-  {
-   "ticker": "USELESS",
-   "reasons": [
-    "Low liquidity: $3,252,870 24h volume"
+    "Low liquidity: $597,090 24h volume",
+    "Wide spread: 0.42%"
    ]
   },
   {
    "ticker": "MAMO",
    "reasons": [
-    "Low liquidity: $885,651 24h volume",
-    "Wide spread: 1.82%",
-    "Abnormal selling: 5 heavy-volume dump bar(s) in 24h"
+    "Low liquidity: $894,714 24h volume",
+    "Abnormal selling: 4 heavy-volume dump bar(s) in 24h"
    ]
   },
   {
-   "ticker": "STRK",
+   "ticker": "VIRTUAL",
    "reasons": [
-    "Low liquidity: $3,755,525 24h volume"
+    "Low liquidity: $398,574 24h volume",
+    "Wide spread: 1.10%"
    ]
   },
   {
-   "ticker": "WLD",
+   "ticker": "MORPHO",
    "reasons": [
-    "Low liquidity: $3,364,786 24h volume"
-   ]
-  },
-  {
-   "ticker": "ARB",
-   "reasons": [
-    "Low liquidity: $928,261 24h volume"
+    "Low liquidity: $992,390 24h volume",
+    "Wide spread: 1.56%"
    ]
   },
   {
    "ticker": "ARX",
    "reasons": [
-    "Low liquidity: $367,814 24h volume",
-    "Wide spread: 0.43%"
-   ]
-  },
-  {
-   "ticker": "TRUST",
-   "reasons": [
-    "Low liquidity: $914,725 24h volume"
-   ]
-  },
-  {
-   "ticker": "AERO",
-   "reasons": [
-    "Low liquidity: $3,924,717 24h volume"
-   ]
-  },
-  {
-   "ticker": "PUMP",
-   "reasons": [
-    "Low liquidity: $2,326,859 24h volume"
+    "Low liquidity: $278,414 24h volume"
    ]
   },
   {
    "ticker": "BONK",
    "reasons": [
-    "Low liquidity: $1,005,663 24h volume",
-    "Wide spread: 0.49%"
+    "Low liquidity: $664,683 24h volume"
    ]
   },
   {
-   "ticker": "PEPE",
+   "ticker": "VVV",
    "reasons": [
-    "Low liquidity: $4,728,180 24h volume",
-    "Wide spread: 0.48%"
+    "Wide spread: 0.60%"
    ]
   },
   {
-   "ticker": "APT",
+   "ticker": "PRO",
    "reasons": [
-    "Low liquidity: $403,201 24h volume"
+    "Low liquidity: $169,978 24h volume",
+    "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
+   ]
+  },
+  {
+   "ticker": "STRK",
+   "reasons": [
+    "Low liquidity: $3,066,388 24h volume"
+   ]
+  },
+  {
+   "ticker": "TRUST",
+   "reasons": [
+    "Low liquidity: $931,824 24h volume",
+    "Wide spread: 1.77%"
+   ]
+  },
+  {
+   "ticker": "WLD",
+   "reasons": [
+    "Low liquidity: $3,258,985 24h volume",
+    "Wide spread: 1.35%"
    ]
   },
   {
    "ticker": "ENA",
    "reasons": [
-    "Low liquidity: $2,220,895 24h volume"
+    "Low liquidity: $2,051,295 24h volume"
    ]
   },
   {
-   "ticker": "LIGHTER",
+   "ticker": "L3",
    "reasons": [
-    "Low liquidity: $1,453,751 24h volume"
-   ]
-  },
-  {
-   "ticker": "MON",
-   "reasons": [
-    "Low liquidity: $3,733,931 24h volume"
-   ]
-  },
-  {
-   "ticker": "SKY",
-   "reasons": [
-    "Low liquidity: $308,799 24h volume"
-   ]
-  },
-  {
-   "ticker": "ALLO",
-   "reasons": [
-    "Low liquidity: $379,119 24h volume"
+    "Low liquidity: $186,809 24h volume",
+    "Abnormal selling: 2 heavy-volume dump bar(s) in 24h"
    ]
   },
   {
    "ticker": "VET",
    "reasons": [
-    "Low liquidity: $288,071 24h volume"
+    "Low liquidity: $295,534 24h volume"
+   ]
+  },
+  {
+   "ticker": "USELESS",
+   "reasons": [
+    "Low liquidity: $2,545,012 24h volume",
+    "Wide spread: 2.37%"
+   ]
+  },
+  {
+   "ticker": "AERO",
+   "reasons": [
+    "Low liquidity: $3,641,667 24h volume",
+    "Wide spread: 0.52%"
+   ]
+  },
+  {
+   "ticker": "PUMP",
+   "reasons": [
+    "Low liquidity: $1,732,698 24h volume",
+    "Wide spread: 0.56%"
    ]
   },
   {
    "ticker": "ICNT",
    "reasons": [
-    "Low liquidity: $455,845 24h volume",
+    "Low liquidity: $406,578 24h volume",
     "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
    ]
   },
   {
-   "ticker": "FARTCOIN",
+   "ticker": "SKY",
    "reasons": [
-    "Low liquidity: $1,312,337 24h volume"
+    "Low liquidity: $214,068 24h volume"
    ]
   },
   {
-   "ticker": "SPX",
+   "ticker": "LIGHTER",
    "reasons": [
-    "Low liquidity: $255,566 24h volume"
+    "Low liquidity: $1,433,510 24h volume",
+    "Wide spread: 1.44%"
    ]
   },
   {
-   "ticker": "IRYS",
+   "ticker": "PEPE",
    "reasons": [
-    "Low liquidity: $231,701 24h volume"
+    "Low liquidity: $4,034,032 24h volume",
+    "Wide spread: 0.97%"
    ]
   },
   {
-   "ticker": "FIL",
+   "ticker": "ALLO",
    "reasons": [
-    "Low liquidity: $574,414 24h volume"
+    "Low liquidity: $240,152 24h volume",
+    "Wide spread: 1.23%"
+   ]
+  },
+  {
+   "ticker": "APT",
+   "reasons": [
+    "Low liquidity: $319,068 24h volume",
+    "Wide spread: 1.29%"
    ]
   },
   {
    "ticker": "YFI",
    "reasons": [
-    "Low liquidity: $210,580 24h volume"
-   ]
-  },
-  {
-   "ticker": "ALGO",
-   "reasons": [
-    "Low liquidity: $1,671,146 24h volume"
+    "Low liquidity: $192,129 24h volume",
+    "Wide spread: 1.98%"
    ]
   },
   {
    "ticker": "ETC",
    "reasons": [
-    "Low liquidity: $328,491 24h volume"
+    "Low liquidity: $293,400 24h volume"
+   ]
+  },
+  {
+   "ticker": "MON",
+   "reasons": [
+    "Low liquidity: $2,969,832 24h volume"
+   ]
+  },
+  {
+   "ticker": "DOGE",
+   "reasons": [
+    "Low liquidity: $4,301,230 24h volume"
+   ]
+  },
+  {
+   "ticker": "FARTCOIN",
+   "reasons": [
+    "Low liquidity: $1,228,262 24h volume",
+    "Wide spread: 1.64%"
+   ]
+  },
+  {
+   "ticker": "LINK",
+   "reasons": [
+    "Low liquidity: $3,915,817 24h volume"
+   ]
+  },
+  {
+   "ticker": "IRYS",
+   "reasons": [
+    "Low liquidity: $202,501 24h volume",
+    "Wide spread: 0.46%"
+   ]
+  },
+  {
+   "ticker": "FIL",
+   "reasons": [
+    "Low liquidity: $500,410 24h volume",
+    "Wide spread: 0.71%"
    ]
   },
   {
    "ticker": "SKR",
    "reasons": [
-    "Low liquidity: $395,805 24h volume",
-    "Wide spread: 0.42%"
+    "Low liquidity: $378,146 24h volume",
+    "Wide spread: 0.91%"
    ]
   },
   {
-   "ticker": "AAVE",
+   "ticker": "ARB",
    "reasons": [
-    "Low liquidity: $3,509,865 24h volume"
+    "Low liquidity: $871,591 24h volume",
+    "Wide spread: 0.68%"
    ]
   },
   {
-   "ticker": "SPK",
+   "ticker": "SPX",
    "reasons": [
-    "Low liquidity: $359,386 24h volume"
-   ]
-  },
-  {
-   "ticker": "WIF",
-   "reasons": [
-    "Low liquidity: $678,602 24h volume"
-   ]
-  },
-  {
-   "ticker": "BNKR",
-   "reasons": [
-    "Low liquidity: $210,988 24h volume"
-   ]
-  },
-  {
-   "ticker": "PYTH",
-   "reasons": [
-    "Low liquidity: $196,076 24h volume"
-   ]
-  },
-  {
-   "ticker": "PONS",
-   "reasons": [
-    "Low liquidity: $2,126,587 24h volume"
-   ]
-  },
-  {
-   "ticker": "ZRO",
-   "reasons": [
-    "Low liquidity: $782,591 24h volume"
-   ]
-  },
-  {
-   "ticker": "DRV",
-   "reasons": [
-    "Low liquidity: $373,616 24h volume",
-    "Wide spread: 0.35%"
-   ]
-  },
-  {
-   "ticker": "DOT",
-   "reasons": [
-    "Low liquidity: $636,199 24h volume"
+    "Low liquidity: $211,958 24h volume",
+    "Wide spread: 2.58%"
    ]
   },
   {
    "ticker": "PENGU",
    "reasons": [
-    "Low liquidity: $522,580 24h volume"
+    "Low liquidity: $393,754 24h volume"
    ]
   },
   {
-   "ticker": "AVAX",
+   "ticker": "PYTH",
    "reasons": [
-    "Low liquidity: $1,620,212 24h volume"
+    "Low liquidity: $170,942 24h volume",
+    "Wide spread: 2.26%"
    ]
   },
   {
-   "ticker": "CRV",
+   "ticker": "WIF",
    "reasons": [
-    "Low liquidity: $570,757 24h volume"
+    "Low liquidity: $530,175 24h volume",
+    "Wide spread: 1.03%"
    ]
   },
   {
-   "ticker": "DATA",
+   "ticker": "ZRO",
    "reasons": [
-    "Low liquidity: $395,353 24h volume"
-   ]
-  },
-  {
-   "ticker": "JASMY",
-   "reasons": [
-    "Low liquidity: $214,094 24h volume"
-   ]
-  },
-  {
-   "ticker": "OP",
-   "reasons": [
-    "Low liquidity: $527,780 24h volume"
-   ]
-  },
-  {
-   "ticker": "SEI",
-   "reasons": [
-    "Low liquidity: $261,384 24h volume"
-   ]
-  },
-  {
-   "ticker": "JTO",
-   "reasons": [
-    "Low liquidity: $427,589 24h volume"
-   ]
-  },
-  {
-   "ticker": "VTHO",
-   "reasons": [
-    "Low liquidity: $209,019 24h volume"
-   ]
-  },
-  {
-   "ticker": "TRUMP",
-   "reasons": [
-    "Low liquidity: $660,897 24h volume"
-   ]
-  },
-  {
-   "ticker": "INJ",
-   "reasons": [
-    "Low liquidity: $1,125,095 24h volume"
-   ]
-  },
-  {
-   "ticker": "BCH",
-   "reasons": [
-    "Low liquidity: $3,006,635 24h volume"
-   ]
-  },
-  {
-   "ticker": "NMR",
-   "reasons": [
-    "Low liquidity: $197,059 24h volume"
-   ]
-  },
-  {
-   "ticker": "SHIB",
-   "reasons": [
-    "Low liquidity: $262,342 24h volume",
-    "Wide spread: 0.30%"
-   ]
-  },
-  {
-   "ticker": "TIA",
-   "reasons": [
-    "Low liquidity: $302,304 24h volume"
-   ]
-  },
-  {
-   "ticker": "ONDO",
-   "reasons": [
-    "Low liquidity: $2,816,637 24h volume"
-   ]
-  },
-  {
-   "ticker": "QNT",
-   "reasons": [
-    "Low liquidity: $1,628,688 24h volume"
-   ]
-  },
-  {
-   "ticker": "HBAR",
-   "reasons": [
-    "Low liquidity: $3,263,773 24h volume"
+    "Low liquidity: $595,054 24h volume"
    ]
   },
   {
    "ticker": "WLFI",
    "reasons": [
-    "Low liquidity: $882,286 24h volume"
+    "Low liquidity: $848,249 24h volume"
    ]
   },
   {
-   "ticker": "TON",
+   "ticker": "SPK",
    "reasons": [
-    "Low liquidity: $811,962 24h volume"
-   ]
-  },
-  {
-   "ticker": "FET",
-   "reasons": [
-    "Low liquidity: $1,519,380 24h volume"
+    "Low liquidity: $282,262 24h volume",
+    "Wide spread: 6.56%"
    ]
   },
   {
    "ticker": "ASTER",
    "reasons": [
-    "Low liquidity: $209,143 24h volume"
+    "Low liquidity: $175,369 24h volume"
    ]
   },
   {
-   "ticker": "BNB",
+   "ticker": "BNKR",
    "reasons": [
-    "Low liquidity: $912,089 24h volume"
+    "Low liquidity: $178,477 24h volume",
+    "Wide spread: 0.34%"
    ]
   },
   {
-   "ticker": "ICP",
+   "ticker": "DRV",
    "reasons": [
-    "Low liquidity: $2,047,750 24h volume"
+    "Low liquidity: $321,069 24h volume",
+    "Wide spread: 1.01%"
    ]
   },
   {
-   "ticker": "PLUME",
+   "ticker": "DOT",
    "reasons": [
-    "Low liquidity: $213,261 24h volume"
+    "Low liquidity: $552,952 24h volume",
+    "Wide spread: 1.53%"
    ]
   },
   {
-   "ticker": "SYRUP",
+   "ticker": "AVAX",
    "reasons": [
-    "Low liquidity: $502,780 24h volume"
+    "Low liquidity: $1,232,713 24h volume"
    ]
   },
   {
-   "ticker": "ATOM",
+   "ticker": "AAVE",
    "reasons": [
-    "Low liquidity: $596,133 24h volume"
+    "Low liquidity: $2,679,049 24h volume"
    ]
   },
   {
-   "ticker": "DASH",
+   "ticker": "VTHO",
    "reasons": [
-    "Low liquidity: $206,176 24h volume"
+    "Low liquidity: $209,374 24h volume",
+    "Wide spread: 0.70%"
    ]
   },
   {
-   "ticker": "RENDER",
+   "ticker": "SHIB",
    "reasons": [
-    "Low liquidity: $587,850 24h volume"
-   ]
-  },
-  {
-   "ticker": "XPL",
-   "reasons": [
-    "Low liquidity: $320,633 24h volume"
-   ]
-  },
-  {
-   "ticker": "AKT",
-   "reasons": [
-    "Low liquidity: $214,580 24h volume"
+    "Low liquidity: $234,806 24h volume"
    ]
   },
   {
    "ticker": "FIGHT",
    "reasons": [
-    "Low liquidity: $693,241 24h volume",
+    "Low liquidity: $577,679 24h volume",
+    "Wide spread: 0.79%"
+   ]
+  },
+  {
+   "ticker": "TRUMP",
+   "reasons": [
+    "Low liquidity: $577,351 24h volume",
+    "Wide spread: 0.47%"
+   ]
+  },
+  {
+   "ticker": "CRV",
+   "reasons": [
+    "Low liquidity: $540,029 24h volume",
+    "Wide spread: 0.44%"
+   ]
+  },
+  {
+   "ticker": "OP",
+   "reasons": [
+    "Low liquidity: $562,664 24h volume"
+   ]
+  },
+  {
+   "ticker": "HYPE",
+   "reasons": [
+    "Wide spread: 0.35%"
+   ]
+  },
+  {
+   "ticker": "DATA",
+   "reasons": [
+    "Low liquidity: $365,989 24h volume",
+    "Wide spread: 1.30%"
+   ]
+  },
+  {
+   "ticker": "ALGO",
+   "reasons": [
+    "Low liquidity: $1,376,907 24h volume",
     "Wide spread: 0.31%"
    ]
   },
   {
-   "ticker": "BILL",
+   "ticker": "SUI",
    "reasons": [
-    "Low liquidity: $243,016 24h volume"
+    "Low liquidity: $4,787,484 24h volume"
    ]
   },
   {
-   "ticker": "FLR",
+   "ticker": "SEI",
    "reasons": [
-    "Low liquidity: $254,464 24h volume"
+    "Low liquidity: $206,271 24h volume"
    ]
   },
   {
-   "ticker": "MANTLE",
+   "ticker": "NMR",
    "reasons": [
-    "Low liquidity: $808,435 24h volume"
+    "Low liquidity: $167,579 24h volume",
+    "Wide spread: 2.40%"
    ]
   },
   {
-   "ticker": "POL",
+   "ticker": "ONDO",
    "reasons": [
-    "Low liquidity: $334,171 24h volume"
+    "Low liquidity: $2,125,508 24h volume"
+   ]
+  },
+  {
+   "ticker": "HBAR",
+   "reasons": [
+    "Low liquidity: $2,082,044 24h volume"
+   ]
+  },
+  {
+   "ticker": "JTO",
+   "reasons": [
+    "Low liquidity: $396,330 24h volume",
+    "Wide spread: 1.98%"
+   ]
+  },
+  {
+   "ticker": "ATOM",
+   "reasons": [
+    "Low liquidity: $538,565 24h volume"
+   ]
+  },
+  {
+   "ticker": "INJ",
+   "reasons": [
+    "Low liquidity: $824,858 24h volume",
+    "Wide spread: 1.23%"
+   ]
+  },
+  {
+   "ticker": "BCH",
+   "reasons": [
+    "Low liquidity: $2,667,407 24h volume"
+   ]
+  },
+  {
+   "ticker": "BNB",
+   "reasons": [
+    "Low liquidity: $779,215 24h volume"
+   ]
+  },
+  {
+   "ticker": "STX",
+   "reasons": [
+    "Low liquidity: $188,817 24h volume",
+    "Wide spread: 1.70%"
    ]
   },
   {
    "ticker": "HNT",
    "reasons": [
-    "Low liquidity: $324,705 24h volume",
-    "Wide spread: 0.55%",
+    "Low liquidity: $260,138 24h volume",
+    "Wide spread: 4.66%",
     "Abnormal selling: 1 heavy-volume dump bar(s) in 24h"
    ]
   },
   {
-   "ticker": "KAT",
+   "ticker": "TIA",
    "reasons": [
-    "Low liquidity: $204,353 24h volume"
+    "Low liquidity: $277,707 24h volume",
+    "Wide spread: 0.35%"
+   ]
+  },
+  {
+   "ticker": "FET",
+   "reasons": [
+    "Low liquidity: $1,436,018 24h volume",
+    "Wide spread: 0.52%"
+   ]
+  },
+  {
+   "ticker": "TON",
+   "reasons": [
+    "Low liquidity: $517,873 24h volume",
+    "Wide spread: 1.55%"
+   ]
+  },
+  {
+   "ticker": "RENDER",
+   "reasons": [
+    "Low liquidity: $382,132 24h volume"
+   ]
+  },
+  {
+   "ticker": "DASH",
+   "reasons": [
+    "Low liquidity: $169,185 24h volume",
+    "Wide spread: 0.79%"
+   ]
+  },
+  {
+   "ticker": "ICP",
+   "reasons": [
+    "Low liquidity: $1,768,601 24h volume",
+    "Wide spread: 1.27%"
+   ]
+  },
+  {
+   "ticker": "POL",
+   "reasons": [
+    "Low liquidity: $295,095 24h volume",
+    "Wide spread: 0.43%"
    ]
   },
   {
    "ticker": "ALEO",
    "reasons": [
-    "Low liquidity: $289,148 24h volume"
+    "Low liquidity: $360,527 24h volume",
+    "Wide spread: 3.79%"
    ]
   },
   {
-   "ticker": "CRO",
+   "ticker": "FLR",
    "reasons": [
-    "Low liquidity: $216,111 24h volume"
+    "Low liquidity: $184,275 24h volume",
+    "Wide spread: 2.55%"
    ]
   },
   {
-   "ticker": "O",
+   "ticker": "XPL",
    "reasons": [
-    "Low liquidity: $4,252,135 24h volume",
-    "Wide spread: 0.88%",
-    "Abnormal selling: 3 heavy-volume dump bar(s) in 24h"
+    "Low liquidity: $255,969 24h volume",
+    "Wide spread: 1.71%"
    ]
   },
   {
-   "ticker": "PAXG",
+   "ticker": "BILL",
    "reasons": [
-    "Low liquidity: $814,576 24h volume"
+    "Low liquidity: $218,238 24h volume",
+    "Wide spread: 2.40%"
+   ]
+  },
+  {
+   "ticker": "QNT",
+   "reasons": [
+    "Low liquidity: $1,230,978 24h volume"
+   ]
+  },
+  {
+   "ticker": "PONS",
+   "reasons": [
+    "Low liquidity: $1,799,633 24h volume"
+   ]
+  },
+  {
+   "ticker": "XLM",
+   "reasons": [
+    "Low liquidity: $4,301,286 24h volume"
+   ]
+  },
+  {
+   "ticker": "MANTLE",
+   "reasons": [
+    "Low liquidity: $757,884 24h volume",
+    "Wide spread: 4.83%"
    ]
   },
   {
    "ticker": "COMP",
    "reasons": [
-    "Low liquidity: $324,697 24h volume"
+    "Low liquidity: $275,045 24h volume"
    ]
   },
   {
-   "ticker": "RITUAL",
+   "ticker": "O",
    "reasons": [
-    "Low liquidity: $253,732 24h volume"
+    "Low liquidity: $4,203,479 24h volume",
+    "Abnormal selling: 3 heavy-volume dump bar(s) in 24h"
    ]
   },
   {
-   "ticker": "PROS",
+   "ticker": "AKT",
    "reasons": [
-    "Low liquidity: $307,405 24h volume"
+    "Low liquidity: $167,549 24h volume"
+   ]
+  },
+  {
+   "ticker": "SYRUP",
+   "reasons": [
+    "Low liquidity: $246,479 24h volume",
+    "Wide spread: 0.37%"
+   ]
+  },
+  {
+   "ticker": "CRO",
+   "reasons": [
+    "Low liquidity: $186,283 24h volume",
+    "Wide spread: 2.46%"
    ]
   },
   {
    "ticker": "CAP",
    "reasons": [
-    "Low liquidity: $883,254 24h volume"
+    "Low liquidity: $726,753 24h volume",
+    "Wide spread: 0.99%"
+   ]
+  },
+  {
+   "ticker": "PROS",
+   "reasons": [
+    "Low liquidity: $232,356 24h volume",
+    "Wide spread: 0.56%"
+   ]
+  },
+  {
+   "ticker": "PAXG",
+   "reasons": [
+    "Low liquidity: $536,982 24h volume",
+    "Wide spread: 0.31%"
+   ]
+  },
+  {
+   "ticker": "RITUAL",
+   "reasons": [
+    "Low liquidity: $176,794 24h volume",
+    "Wide spread: 4.60%"
    ]
   },
   {
    "ticker": "PNUT",
    "reasons": [
-    "Low liquidity: $734,882 24h volume",
-    "Wide spread: 1.37%",
+    "Low liquidity: $717,961 24h volume",
     "Abnormal selling: 3 heavy-volume dump bar(s) in 24h"
    ]
   }
@@ -6088,6 +6222,10 @@
   },
   {
    "t": "2026-12-19T14:00:55Z",
+   "equity": 9628.02
+  },
+  {
+   "t": "2026-12-19T18:15:39Z",
    "equity": 9628.02
   }
  ]
