@@ -1,5 +1,5 @@
 {
- "cash": 8729.601956980649,
+ "cash": 7942.331616792186,
  "positions": {
   "VVV": {
    "ticker": "VVV",
@@ -19,10 +19,33 @@
    "highest": 38.9425,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1798639200,
-   "last_price": 35.1903,
-   "atr": 0.725831831934638,
+   "last_bar_t": 1798660800,
+   "last_price": 35.604,
+   "atr": 0.7399843662170957,
    "confidence_at_entry": 81.7
+  },
+  "STRK": {
+   "ticker": "STRK",
+   "narrative": "Layer 2",
+   "opened_at": 1798667920,
+   "entry": 0.07103095999999999,
+   "qty": 11017.37736394669,
+   "initial_qty": 11017.37736394669,
+   "entry_fee": 4.695449345060416,
+   "stop": 0.062444799999999995,
+   "initial_stop": 0.062444799999999995,
+   "r": 0.008586159999999995,
+   "t1": 0.0879904,
+   "t2": 0.1050208,
+   "be_moved": false,
+   "t1_hit": false,
+   "highest": 0.07103095999999999,
+   "realized_pnl": 0.0,
+   "exits": [],
+   "last_bar_t": 1798660800,
+   "last_price": 0.07096,
+   "atr": 0.0029369613157659807,
+   "confidence_at_entry": 82.8
   }
  },
  "closed": [
@@ -1107,8 +1130,12 @@
   {
    "t": 1798646288,
    "equity": 9451.21
+  },
+  {
+   "t": 1798667920,
+   "equity": 9454.22
   }
  ],
  "created_at": 1792358441,
- "last_run": 1798646288
+ "last_run": 1798667920
 }
