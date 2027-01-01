@@ -19,9 +19,9 @@
    "highest": 38.9425,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1798758000,
-   "last_price": 34.88,
-   "atr": 0.6587148089106162,
+   "last_bar_t": 1798786800,
+   "last_price": 35.265,
+   "atr": 0.5491266185426997,
    "confidence_at_entry": 81.7
   },
   "STRK": {
@@ -42,9 +42,9 @@
    "highest": 0.08546,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1798758000,
-   "last_price": 0.07827,
-   "atr": 0.002659425065806143,
+   "last_bar_t": 1798786800,
+   "last_price": 0.07824,
+   "atr": 0.0027694356630854904,
    "confidence_at_entry": 82.8
   }
  },
@@ -1150,8 +1150,12 @@
   {
    "t": 1798762629,
    "equity": 9519.91
+  },
+  {
+   "t": 1798790588,
+   "equity": 9527.47
   }
  ],
  "created_at": 1792358441,
- "last_run": 1798762629
+ "last_run": 1798790588
 }
