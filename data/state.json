@@ -16,12 +16,12 @@
    "t2": 56.79721999999999,
    "be_moved": false,
    "t1_hit": false,
-   "highest": 38.9425,
+   "highest": 39.98,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1798815600,
-   "last_price": 38.8586,
-   "atr": 0.823894132499643,
+   "last_bar_t": 1798837200,
+   "last_price": 36.8249,
+   "atr": 0.8938836140130116,
    "confidence_at_entry": 81.7
   },
   "STRK": {
@@ -42,9 +42,9 @@
    "highest": 0.08546,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1798815600,
-   "last_price": 0.08103,
-   "atr": 0.0030039950981422545,
+   "last_bar_t": 1798837200,
+   "last_price": 0.07468,
+   "atr": 0.002868528472263168,
    "confidence_at_entry": 82.8
   }
  },
@@ -1158,8 +1158,12 @@
   {
    "t": 1798821270,
    "equity": 9631.9
+  },
+  {
+   "t": 1798843147,
+   "equity": 9520.24
   }
  ],
  "created_at": 1792358441,
- "last_run": 1798821270
+ "last_run": 1798843147
 }
