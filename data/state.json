@@ -1,5 +1,5 @@
 {
- "cash": 7942.331616792186,
+ "cash": 8719.433178849029,
  "positions": {
   "VVV": {
    "ticker": "VVV",
@@ -19,33 +19,10 @@
    "highest": 39.98,
    "realized_pnl": 0.0,
    "exits": [],
-   "last_bar_t": 1798837200,
-   "last_price": 36.8249,
-   "atr": 0.8938836140130116,
+   "last_bar_t": 1798855200,
+   "last_price": 36.2017,
+   "atr": 0.9022945829926515,
    "confidence_at_entry": 81.7
-  },
-  "STRK": {
-   "ticker": "STRK",
-   "narrative": "Layer 2",
-   "opened_at": 1798667920,
-   "entry": 0.07103095999999999,
-   "qty": 11017.37736394669,
-   "initial_qty": 11017.37736394669,
-   "entry_fee": 4.695449345060416,
-   "stop": 0.07103095999999999,
-   "initial_stop": 0.062444799999999995,
-   "r": 0.008586159999999995,
-   "t1": 0.0879904,
-   "t2": 0.1050208,
-   "be_moved": true,
-   "t1_hit": false,
-   "highest": 0.08546,
-   "realized_pnl": 0.0,
-   "exits": [],
-   "last_bar_t": 1798837200,
-   "last_price": 0.07468,
-   "atr": 0.002868528472263168,
-   "confidence_at_entry": 82.8
   }
  },
  "closed": [
@@ -132,6 +109,18 @@
    "pnl_pct": -13.3,
    "r_multiple": -1.1,
    "exit_reason": "Stop loss"
+  },
+  {
+   "ticker": "STRK",
+   "narrative": "Layer 2",
+   "opened_at": 1798667920,
+   "closed_at": 1798859909,
+   "entry": 0.07103095999999999,
+   "initial_qty": 11017.37736394669,
+   "pnl_usd": -10.17,
+   "pnl_pct": -1.3,
+   "r_multiple": -0.11,
+   "exit_reason": "Breakeven stop"
   }
  ],
  "equity_history": [
@@ -1162,8 +1151,12 @@
   {
    "t": 1798843147,
    "equity": 9520.24
+  },
+  {
+   "t": 1798859909,
+   "equity": 9461.78
   }
  ],
  "created_at": 1792358441,
- "last_run": 1798843147
+ "last_run": 1798859909
 }
